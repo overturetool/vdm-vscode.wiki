@@ -1,5 +1,10 @@
 # Table of Contents
-* [Home](home)
-* [Getting started](install)
-  
-* [User manual][usermanual]
+- [Home](Home)
+- [Getting Started](Getting-Started)
+  - [Requirements](Getting-Started#Requirements)
+  - [Installation](Getting-Started#Installation)
+  - [Usage](Getting-Started#Usage)
+  - [Settings](Getting-Started#Settings)
+  - [Web Extension](Getting-Started#Web-Extension)
+- [VS Code Live Share](VS-Code-Live-Share)
+  - [VS Code Live Share](VS-Code-Live-Share#Restrictions)
