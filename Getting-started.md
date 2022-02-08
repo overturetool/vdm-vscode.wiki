@@ -8,6 +8,23 @@ Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketpl
 # Usage
 The typical usage is to open a VDM file (`.vdmsl`, `.vdmpp`, or `.vdmrt`) within a folder (single VDM project= or a workspace (multiple VDM projects).
 This will automatically start the language server in the background.
+Some key features are mentioned below:
+
+* Editor features
+  * Syntax Highlighting
+  * Syntax and Type Checking
+  * Code Completion
+  * Quick Navigation
+* Debugging
+* Coverage Reporting
+* Proof Obligation Generation
+* Combinatorial Testing
+* Dependency Graph Generation
+* Translation to other formats/languages
+  * Latex
+  * Word
+  * Java
+
 
 [Click here](USAGE.md) for an overview of how to use the features of the extension.
 
@@ -22,3 +39,10 @@ For language-specific editor settings, see the [official documentation](https://
 
 [Click here](SETTINGS.md) for a detailed overview of the settings.
 
+# Web Extension
+For now, only the following limited feature set is available in the web version of the extension:
+
+* Syntax Highlighting
+* Snippets
+
+Thus, most feature contributions relate to the desktop version of the extension.
