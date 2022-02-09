@@ -1,7 +1,7 @@
 You can translate the specification into different formats/languages, e.g. Latex and Word.
 
 # Translate to Latex
-To use this functionality, right-click on a file or folder and select **DVM > Translate to LaTeX**.
+To use this functionality, right-click on a file or folder and select **VDM > Translate to LaTeX**.
 This generates latex files corresponding to the VDM specification in the project subfolder named `.generated/latex`.
 
 It is possible to use literate programming/specification with VS Code just as you can with Overture and VDMTools. 
@@ -17,7 +17,7 @@ There are some options available for the translate to latex feature, that can be
 | Model Only | Only model part will be included in the Latex translation, i.e., everything enclosed within `\begin{vdm_al}` and `\end{vdm_al}` | Enabled (true) |
 
 # Translate to Word
-To use this functionality, right-click on a file or folder and select **DVM > Translate to Word**.
+To use this functionality, right-click on a file or folder and select **VDM > Translate to Word**.
 This generates word files corresponding to the VDM specification in the project subfolder named `.generated/word`.
 
 # Settings
