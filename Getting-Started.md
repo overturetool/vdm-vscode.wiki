@@ -10,7 +10,7 @@ The typical usage is to open a VDM file (`.vdmsl`, `.vdmpp`, or `.vdmrt`) within
 This will automatically start the language server in the background.
 Some key features are mentioned below:
 
-* Editor features
+* Editor Features
   * Syntax Highlighting
   * Syntax and Type Checking
   * Code Completion
@@ -39,7 +39,7 @@ For language-specific editor settings, see the [official documentation](https://
 
 [Click here](SETTINGS.md) for a detailed overview of the settings.
 
-# Managing projects
+# Managing Projects
 When you open a folder in VS Code the extension will assume that all files within that folder are part of the same project.
 This means that if you want to display multiple projects in the same VS Code window you should set up a workspace.
 See [here](https://code.visualstudio.com/docs/editor/multi-root-workspaces) for the official documentation.
