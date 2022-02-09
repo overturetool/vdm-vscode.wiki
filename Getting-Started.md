@@ -29,7 +29,7 @@ Some key features are mentioned below:
 [Click here](USAGE.md) for an overview of how to use the features of the extension.
 
 # Settings
-You can modify settings through the menu of VS Code, `Preferences > Settings`. 
+You can modify settings through the menu of VS Code, **File > Preferences > Settings**. 
 You can also modify settings by directly editing `settings.json`. 
 See the [official documentation](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) for the location of `settings.json`.
 
@@ -37,7 +37,7 @@ You can also have different settings for each project with `.vscode/settings.jso
 
 For language-specific editor settings, see the [official documentation](https://code.visualstudio.com/docs/getstarted/settings#_languagespecific-editor-settings).
 
-[Click here](SETTINGS.md) for a detailed overview of the settings.
+[Click here](https://github.com/jonaskrask/vdm-vscode/wiki/Settings) for a detailed overview of the settings.
 
 # Managing Projects
 When you open a folder in VS Code the extension will assume that all files within that folder are part of the same project.
