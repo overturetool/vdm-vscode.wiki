@@ -39,6 +39,25 @@ For language-specific editor settings, see the [official documentation](https://
 
 [Click here](SETTINGS.md) for a detailed overview of the settings.
 
+# Managing projects
+When you open a folder in VS Code the extension will assume that all files within that folder are part of the same project.
+This means that if you want to display multiple projects in the same VS Code window you should set up a workspace.
+See [here](https://code.visualstudio.com/docs/editor/multi-root-workspaces) for the official documentation.
+VS Code automatically creates a workspace when you **Add Folder to Workspace**.
+The extension creates a separate session for each workspace folder, however, the custom views such as Proof Obligation Generation view and Combinatorial Testing view is shared by all the sessions. 
+That is, they can only display information about one project at a time.
+
+## Import VDM Projects
+It is possible to import existing example projects.
+You do this by right-clicking in the "Explorer" view and selecting **VDM > Import VDM Example**.
+This will display an interface that guides you through the import.
+
+## Including Libraries
+You can import libraries into your project by right-clicking on the project folder and selecting **VDM > Add VDM Library**.
+This displays a window with the libraries that are available.
+Some standard libraries are available per default, but you can also include your own custom libraries.
+For more information see [Including Libraries](Including-Libraries).
+
 # Web Extension
 For now, only the following limited feature set is available in the web version of the extension:
 
