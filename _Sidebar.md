@@ -25,6 +25,7 @@
   - [About the Runtime Library](Java-Code-Generation#About-the-Runtime-Library)
   - [Configuration](Java-Code-Generation#Configuration)
   - [Translations of the VDM Types and Type Constructors](Java-Code-Generation#Translations-of-the-VDM-Types-and-Type-Constructors)
+- [Remote Control](Remote-Control)
 - [Design](Design)
   - [Overview](Design#Overview)
 - [VS Code Live Share](VS-Code-Live-Share)
