@@ -45,7 +45,7 @@ Finally, you can see the newly created configuration in the file `.vscode/launch
 }
 ~~~
 
-## Entry Explanation
+# Entry Explanation
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
 - **Type**: Type of launch configuration. Should always be `"vdm"`.
 - **Request**: Request type. Should always be `"launch"`.
@@ -53,7 +53,7 @@ Finally, you can see the newly created configuration in the file `.vscode/launch
 - **Default Name**: The default module/class name to use if not specified in the command.
 - **Command**: The command to execute in the VDMJ interpreter. If empty the interpreter console is launched.
 
-### Run-time Configurations
+## Run-time Configurations
 As evident in the launch configuration above there are several run-time checks that can be enabled/disabled when executing or debugging the specification. 
 By default, all run-time checks are enabled (true).
 The different run-time checks that can be performed are:
