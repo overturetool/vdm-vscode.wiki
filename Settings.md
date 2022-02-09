@@ -5,7 +5,7 @@
 
 #### Translate to LaTeX
 
--   `vdm-vscode.translate.latex.modelOnly`: Only model part will be included in the Latex translation, i.e., everything enclosed within '\begin{vdm_al}' and '\end{vdm_al}'.
+-   `vdm-vscode.translate.latex.modelOnly`: Only model part will be included in the Latex translation, i.e., everything enclosed within `\begin{vdm_al}` and `\end{vdm_al}`.
 -   `vdm-vscode.translate.latex.markCoverage`: Mark coverage in the Latex translation.
 -   `vdm-vscode.translate.latex.insertCoverageTables`: Insert coverage tables in the Latex translation.
 
