@@ -16,6 +16,7 @@
   - [Launch and Debug Lenses](Interpretation-and-Debugging#Launch-and-Debug-Lenses)
   - [Launch Configurations](Interpretation-and-Debugging#Launch-Configurations)
 - [Proof Obligation Generation](Proof-Obligation-Generation)
+- [Combinatorial Testing](Combinatorial-Testing)
 - [Including Libraries](Including-Libraries)
   - [Standard Libraries](Including-Libraries#Standard-Libraries)
   - [Including Custom Libraries](Including-Libraries#Including-Custom-Libraries)
