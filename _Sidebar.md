@@ -29,6 +29,7 @@
   - [Translate to Latex](Translation#Translate-to-Latex)
   - [Translate to Word](Translation#Translate-to-Word)
   - [Settings](Translation#Settings)
+- [Coverage](Coverage)
 - [Dependency Graph](Dependency-Graph)
   - [Generating Dependency Graph](Dependency-Graph#Generating-Dependency-Graph)
   - [Visualising the Dependency Graph](Dependency-Graph#Visualising-the-Dependency-Graph)
