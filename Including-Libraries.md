@@ -21,6 +21,7 @@ All these libraries except VDM Unit are available for all VDM dialects also when
 A custom library is expected to be located within a jar file. It can contain one ore more libraries all described by a 'library.json' file located in the 'META-INF' directory of the jar.
 
 To see the structure of the 'library.json' file open the [stdlib library jar](https://github.com/jonaskrask/vdm-vscode/tree/development/resources/jars/vdmj/libs) that is included with the extension.
+
 _Note: Dependencies can be located either in the same jar as the library or in another included library jar._
 
 ## Including a custom library
