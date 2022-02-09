@@ -7,6 +7,7 @@
   - [Settings](Getting-Started#Settings)
   - [Managing Projects](Getting-Started#Managing-Projects)
   - [Web Extension](Getting-Started#Web-Extension)
+- [Settings](Settings)
 - [Editor Features](Editor-Features)
   - [Syntax Highlighting](Editor-Features#Syntax-Highlighting)
   - [Syntax and Type Checking](Editor-Features#Syntax-and-Type-Checking)
