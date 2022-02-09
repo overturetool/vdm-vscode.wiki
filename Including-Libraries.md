@@ -26,5 +26,7 @@ _Note: Dependencies can be located either in the same jar as the library or in a
 To include a custom library the path to the library jar must be added in the settings (`vdm-vscode.server.libraries.VDM-Libraries`) and the extension must be reloaded.
 It is expected that the user keeps included custom libraries consistent with their high-precision setting (`vdm-vscode.server.highPrecision`).
 
-
+# Encoding
+It is assumed that the VDM files in the library jars are UTF-8 encoded.
+However, when they are included in the project using **VDM > Add VDM Library** the encoding is converted into the encoding format specified by the VS Code encoding setting (`files.encoding`).
 
