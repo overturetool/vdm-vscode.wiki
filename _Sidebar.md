@@ -7,6 +7,7 @@
   - [Settings](Getting-Started#Settings)
   - [Managing Projects](Getting-Started#Managing-Projects)
   - [Web Extension](Getting-Started#Web-Extension)
+- [Usage GIFs](Usage-GIFs)
 - [Settings](Settings)
 - [Editor Features](Editor-Features)
   - [Syntax Highlighting](Editor-Features#Syntax-Highlighting)
