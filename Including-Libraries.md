@@ -18,5 +18,8 @@ well-known JUnit library
 All these libraries except VDM Unit are available for all VDM dialects also when a flat VDM-SL specification is used. VDM Unit is object orientation thus it cannot be used with VDM-SL.
 
 # Including Custom Libraries
-
+To include a custom library the path to the library must be added in the settings (vdm-vscode.server.libraries.VDM-Libraries) and the extension must be reloaded.
+It is expected that the user keeps included custom libraries consistent with their high-precision setting (vdm-vscode.server.highPrecision).
+A library is expected to be located within a jar file. It can contain one ore more libraries all described by a 'library.json' file located in the 'META-INF' directory of the jar.
+To see the structure of the 'library.json' file open the [stdlib library jar](https://github.com/jonaskrask/vdm-vscode/tree/development/resources/jars/vdmj/libs) included with the extension.
 
