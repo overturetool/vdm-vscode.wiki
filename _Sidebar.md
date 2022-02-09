@@ -25,6 +25,7 @@
 - [Including Libraries](Including-Libraries)
   - [Standard Libraries](Including-Libraries#Standard-Libraries)
   - [Including Custom Libraries](Including-Libraries#Including-Custom-Libraries)
+  - [Encoding](Including-Libraries#Encoding)
 - [Translation](Translation)
   - [Translate to Latex](Translation#Translate-to-Latex)
   - [Translate to Word](Translation#Translate-to-Word)
