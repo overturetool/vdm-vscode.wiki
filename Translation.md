@@ -20,6 +20,9 @@ There are some options available for the translate to latex feature, that can be
 To use this functionality, right-click on a file or folder and select **VDM > Translate to Word**.
 This generates word files corresponding to the VDM specification in the project subfolder named `.generated/word`.
 
+# Translate to Isabelle
+**_Description missing_**
+
 # Settings
 There are some options that apply generally across all translations that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
