@@ -20,6 +20,13 @@
 - [Including Libraries](Including-Libraries)
   - [Standard Libraries](Including-Libraries#Standard-Libraries)
   - [Including Custom Libraries](Including-Libraries#Including-Custom-Libraries)
+- [Java Code Generation](Java-Code-Generation)
+  - [Limitations](Java-Code-Generation#Limitations)
+  - [About the Runtime Library](Java-Code-Generation#About-the-Runtime-Library)
+  - [Configuration](Java-Code-Generation#Configuration)
+  - [Translations of the VDM Types and Type Constructors](Java-Code-Generation#Translations-of-the-VDM-Types-and-Type-Constructors)
+
+
 - [Design](Design)
   - [Overview](Design#Overview)
 - [VS Code Live Share](VS-Code-Live-Share)
