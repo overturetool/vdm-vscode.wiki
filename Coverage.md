@@ -11,8 +11,6 @@ There are some options available for the coverage display, that can be found at 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
 | Overlay Latest Coverage | **Enabled:** The latest generated coverage information is utilised for overlaying. 
-
 **Disabled:** Choose which coverage information should be used for overlaying | Enabled (true) |
 | Use Heatmap Colouring | **Enabled:** The number of hits (larger than zero) for a section corresponds to a brighter green. 
-
 **Disabled:** All sections with any number of hits (larger than zero) are coloured the same green | Enabled (true) |
