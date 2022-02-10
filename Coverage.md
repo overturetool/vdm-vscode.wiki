@@ -8,8 +8,8 @@ This generates new files with the `.covtbl` extension in the project subfolder n
 
 # Visualisation
 Coverage information can be visualised as an overlay on VDM project files. The overlay can be enabled and disabled by clicking the `Coverage Overlay` button available in [the title section of an editor (window)](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs#coverage-report).
-The overlay is enabled and disabled across all open editors. If there is no coverage available for a given project with a VDM file visible in an editor when enabling the overlay a prompt to generate coverage will appear. Alternatively new coverage information can be generated as described above.
-By default the overlay uses the latest coverage information. However, by changing the relevant setting (detailed below) the user can instead be prompted to choose which coverage information to use.
+The overlay is enabled and disabled across all open editors. If there is no coverage available for a given project with a VDM file visible in an editor when enabling the overlay a prompt to generate coverage will appear. Alternatively, new coverage information can be generated as described above.
+By default, the overlay uses the latest coverage information. However, by changing the relevant setting (detailed below) the user can instead be prompted to choose which coverage information to use.
 
 There are some options available for the coverage display, that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
