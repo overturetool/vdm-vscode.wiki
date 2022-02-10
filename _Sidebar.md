@@ -45,3 +45,8 @@
 - [Design](Design)
   - [Overview](Design#Overview)
 - [For Developers/Contributors](Developer)
+  - [License](Developer#License)
+  - [Formatting](Developer#Formatting)
+  - [Repository Management](Developer#Repository-Management)
+  - [SLSP Development](Developer#SLSP-Development)
+  - [Release Checklist](Developer#Release-Checklist)
