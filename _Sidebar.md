@@ -31,6 +31,8 @@
   - [Translate to Word](Translation#Translate-to-Word)
   - [Settings](Translation#Settings)
 - [Coverage](Coverage)
+  - [Generation](Coverage#Generation)
+  - [Visualization](Coverage#Visualization)
 - [Dependency Graph](Dependency-Graph)
   - [Generating Dependency Graph](Dependency-Graph#Generating-Dependency-Graph)
   - [Visualising the Dependency Graph](Dependency-Graph#Visualising-the-Dependency-Graph)
