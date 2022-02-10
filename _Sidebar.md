@@ -39,6 +39,7 @@
 - [Code Generation](Code-Generation)
   - [Java Code Generation](Code-Generation#Java-Code-Generation)
 - [Remote Control](Remote-Control)
+- [Annotations](Annotations)
 - [VS Code Live Share](VS-Code-Live-Share)
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Design](Design)
