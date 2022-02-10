@@ -43,3 +43,4 @@
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Design](Design)
   - [Overview](Design#Overview)
+- [For Developers/Contributors](Developer)
