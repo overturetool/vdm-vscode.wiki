@@ -5,6 +5,6 @@ This project won't be successful without contributions from the community, espec
 * Jonas K. Rask [@jonaskrask](https://github.com/jonaskrask)
 * Frederik P. Madsen [@FrederikPM](https://github.com/FrederikPM)
 * Nick Battle [@nickbattle](https://github.com/nickbattle)
-* Hugo d. Macedo [@idhugoid](https://github.com/idhugoid)
+* Hugo D. Macedo [@idhugoid](https://github.com/idhugoid)
 
 Thank you so much!
