@@ -26,7 +26,7 @@ Some key features are mentioned below:
   * Java
 
 
-[Click here](USAGE.md) for an overview of how to use the features of the extension.
+[Click here](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs) for an overview of how to use the features of the extension.
 
 # Settings
 You can modify settings through the menu of VS Code, **File > Preferences > Settings**. 
