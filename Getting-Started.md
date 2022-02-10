@@ -6,7 +6,7 @@
 Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jonaskrask.vdm-vscode), or type `@id:jonaskrask.vdm-vscode` or simply `vdm` in the Extensions view Search box select VDM VSCode. See the [official documentation](https://code.visualstudio.com/docs/editor/extension-marketplace) for more details.
 
 # Usage
-The typical usage is to open a VDM file (`.vdmsl`, `.vdmpp`, or `.vdmrt`) within a folder (single VDM project= or a workspace (multiple VDM projects).
+The typical usage is to open a VDM file (`.vdmsl`, `.vdmpp`, or `.vdmrt`) within a folder (single VDM project) or a workspace (multiple VDM projects).
 This will automatically start the language server in the background.
 Some key features are mentioned below:
 
