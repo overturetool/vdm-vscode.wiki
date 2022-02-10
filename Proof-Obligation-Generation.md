@@ -8,7 +8,7 @@ Each PO is formulated as a predicate that must hold at a particular place in the
 POs can be considered as constraints that will guarantee the internal integrity of a VDM model if they are all met. 
 In the long term, it will be possible to prove these constraints with a proof component in the IDE, but this is not yet available. 
 
-## The Proof Obligation View
+# The Proof Obligation View
 The proof obligation generator is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
 VS Code will open a special Proof Obligation view. 
 Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt as long as
@@ -24,7 +24,7 @@ Note that in the Proof Obligation View, each proof obligation has four component
 - **Name**: The name of the definition in which the proof obligation is located
 - **Status**: The proof status of the PO
 
-## Categories
+# Categories
 POs can be divided into different categories depending upon their nature.
 This is what is marked as the PO _kind_.
 
