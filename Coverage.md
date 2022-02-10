@@ -6,7 +6,7 @@ Before generating coverage, there is one prerequisite, you have to run or debug 
 In order to display the collection of test coverage data, right-click in the editor and select **VDM > Generate Coverage**. 
 This generates new files with the `.covtbl` extension in the project subfolder named `.generated/coverage`.
 
-# Display
+# Visualization
 Coverage information can be visualized as an overlay on VDM project files. The overlay can be enabled and disabled by the 'Coverage display' button available in [the title section of an editor (window)](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs#coverage-report).
 The overlay is enabled and disabled globally. If there is no coverage available when enabling the overlay a prompt to generate coverage will appear.
 By default the overlay uses the latest coverage information. However, by changing the relevant setting (described below) the user can instead be prompted to choose the coverage information to use.
