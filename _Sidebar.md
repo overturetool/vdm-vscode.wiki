@@ -44,6 +44,7 @@
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Design](Design)
   - [Overview](Design#Overview)
+  - [SLSP Client Features](Design#SLSP-Client-Features)
 - [For Developers/Contributors](Developer)
   - [License](Developer#License)
   - [Formatting](Developer#Formatting)
