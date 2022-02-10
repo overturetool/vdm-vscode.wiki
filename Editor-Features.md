@@ -1,17 +1,17 @@
 VDM model files are meant to be changed in the Editor area. 
 
-## Syntax Highlighting
+# Syntax Highlighting
 The syntax highlighting is implemented using TextMate grammars located in the `syntaxes` folder. 
 Currently only highlighting of VDM keywords is provided by the extension, but the long term goal is to have more context-aware syntax highlighting.
 
 If you come from Overture and like that, all keywords have the same colour, this can be achieved by changing your VS Code [color theme](https://code.visualstudio.com/docs/getstarted/themes).
 If you want one that looks a lot like Overture/Eclipse try the theme ["Eclipse Classic Light"](https://marketplace.visualstudio.com/items?itemName=LorenzoBilli.eclipse-classic-light).
 
-## Syntax and Type Checking
+# Syntax and Type Checking
 Syntax checking is carried out continuously as source files are changed (even before the files are saved). Whenever files are saved, assuming there are no syntax errors, a full type check of the entire VDM model
 is performed. 
 
-## Snippets
+# Snippets
 VS Code snippets can be particularly useful when you are new to writing VDM models. 
 If you press CTRL+space after typing the first few characters of a snippet name, VS Code will offer
 a proposal. 
@@ -19,5 +19,5 @@ For example, if you type ”fun” followed by CTRL+space, the IDE will propose 
 The IDE includes several templates: cases, quantifications, functions (explicit/implicit), operations (explicit/implicit) and many more. 
 The use of templates makes it much easier for users to create models, even if they are not deeply familiar with the VDM syntax.
 
-## Smart Navigation
+# Smart Navigation
 Multiple actions exist for navigating to the definition of a given identifier in a specification: Ctrl + click, the right-click context menu or pressing F12 while hovering on the identifier.
