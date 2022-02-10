@@ -23,7 +23,10 @@ Short description of the components:
   - **SLSP Server**: Wraps the VDMJ language support to provide it using the SLSP and LSP protocols.
   - **VDM Language Feature Support**: Provides the VDM language support functionality.
 
+# SLSP Client Features
+**_Missing description_**
 
+<img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/diagrams/POGFeatureClassDiagram.svg" width="800">
 
 
 
