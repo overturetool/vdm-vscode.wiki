@@ -10,23 +10,24 @@ The typical usage is to open a VDM file (`.vdmsl`, `.vdmpp`, or `.vdmrt`) within
 This will automatically start the language server in the background.
 Some key features are mentioned below:
 
-* Editor Features
-  * Syntax Highlighting
-  * Syntax and Type Checking
-  * Code Completion
-  * Quick Navigation
-* Debugging
-* Coverage Reporting
-* Proof Obligation Generation
-* Combinatorial Testing
-* Dependency Graph Generation
-* Translation to other formats/languages
-  * Latex
-  * Word
-  * Java
-
+* [Editor Features](Editor-Features)
+  - [Syntax Highlighting](Editor-Features#Syntax-Highlighting)
+  - [Syntax and Type Checking](Editor-Features#Syntax-and-Type-Checking)
+  - [Snippets](Editor-Features#Snippets)
+  - [Smart Navigation](Editor-Features#Smart-Navigation)
+  - Code completion
+* [Debugging](Interpretation-and-Debugging)
+* [Coverage Reporting](Coverage)
+* [Proof Obligation Generation](Proof-Obligation-Generation)
+* [Combinatorial Testing](Combinatorial-Testing)
+* [Dependency Graph Generation](Dependency-Graph)
+* [Translation to other formats/languages](Translation)
+  * [Latex](Translation#Translate-to-Latex)
+  * [Word](Translation#Translate-to-Word)
+  * [Java](Code-Generation#Java-Code-Generation)
 
 [Click here](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs) for an overview of how to use the features of the extension.
+Or see the respective pages for each of the features.
 
 # Settings
 You can modify settings through the menu of VS Code, **File > Preferences > Settings**. 
