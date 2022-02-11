@@ -56,3 +56,4 @@
   - [Repository Management](Developer#Repository-Management)
   - [SLSP Development](Developer#SLSP-Development)
   - [Release Checklist](Developer#Release-Checklist)
+  - [Feature Matrix](Developer#Feature-Matrix)
