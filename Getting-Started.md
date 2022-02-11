@@ -15,7 +15,7 @@ Some key features are mentioned below:
   - [Syntax and Type Checking](Editor-Features#Syntax-and-Type-Checking)
   - [Snippets](Editor-Features#Snippets)
   - [Smart Navigation](Editor-Features#Smart-Navigation)
-  - Code completion
+  - [Code Completion](Editor-Features#Code-Completion)
 * [Debugging](Interpretation-and-Debugging)
 * [Coverage Reporting](Coverage)
 * [Proof Obligation Generation](Proof-Obligation-Generation)
