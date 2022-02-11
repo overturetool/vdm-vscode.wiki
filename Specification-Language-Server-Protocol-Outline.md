@@ -1,3 +1,10 @@
+# Content
+- [Base Protocol](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#base-protocol)
+- [Proof Obligation Generation](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#proof-obligation-generation)
+- [Combinatorial Testing](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#Combinatorial-Testing)
+- [Translation](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#Translation)
+- [Theorem Proving](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#Theorem-Proving)
+
 # Base Protocol
 The base protocol consists of a header and a content part (comparable to HTTP).
 The header and content part are separated by `\r\n`.
