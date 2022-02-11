@@ -59,4 +59,4 @@ When adding new client features that use the SLSP protocol, please follow the so
 1. Upload the `.vsix` file to the VS Code marketplace
 
 ## After Release
-1. Bump version number in `package.json`
+1. Bump version number in `package.json` on the `development` branch
