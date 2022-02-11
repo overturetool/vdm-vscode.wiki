@@ -1,5 +1,5 @@
 # Requirements
--   [Visual Studio Code ≥ v. 1.49.0](https://code.visualstudio.com/download)
+-   [Visual Studio Code ≥ v. 1.49.0](https://code.visualstudio.com/download) (To use the latest version of the extension you will usually need the latest version of Visual Studio Code too)
 -   [Java ≥ v. 11](https://adoptopenjdk.net/)
 
 # Installation
