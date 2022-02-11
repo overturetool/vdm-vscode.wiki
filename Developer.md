@@ -60,3 +60,32 @@ When adding new client features that use the SLSP protocol, please follow the so
 
 ## After Release
 1. Bump version number in `package.json` on the `development` branch
+
+# Feature Matrix
+| Feature                            | Overture | VDMJ/VDM VSCode |
+| ---------------------------------- | -------- | --------------- |
+| Syntax highlighting                | X        | X               |
+| Syntax check                       | X        | X               |
+| Type check                         | X        | X               |
+| Evaluation                         | X        | X               |
+| Debugging                          | X        | X               |
+| POG                                | X        | X               |
+| Combinatorial Testing              | X        | X               |
+| Translate to LaTex                 | X        | X               |
+| Translate to Word                  |          | X               |
+| Code completion                    | (x)      | (x)             |
+| Template expansion                 | X        | X               |
+| Standard library import            | X        | X               |
+| Go-to definition                   | (x)      | X               |
+| Coverage display                   | X        | X               |
+| VDM to Java                        | X        | (x)             |
+| VDM to XMI (UML)                   | X        |                 |
+| Dependency graph generation        | X        | X               |
+| VDM to Isabelle                    |          | (x)             |
+| VDM Example Import                 | X        | X               |
+| Real-time log viewer for VDM-RT    | X        |                 |
+| Launch VDM Tools                   | X        |                 |
+| FMU wrapper                        | X        |                 |
+| VDM to C                           | (x)      |                 |
+| VDM to LLVM                        |          |                 |
+| VDM to Python                      |          |                 |
