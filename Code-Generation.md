@@ -4,7 +4,7 @@ Both these code generators are in the early stages of development.
 For comparison, code generation of VDM-SL and VDM++ specifications to both Java and C++ is a feature that is available in [VDMTools](https://www.overturetool.org/publications/books/vdmtools.html). 
 
 # Java Code Generation
-The Java code generator can be launched by right-clinking the editor or the project in the explorer and selecting *VDM > Generate Java Code**. 
+The Java code generator can be launched by right-clinking the editor or the project in the explorer and selecting **VDM > Generate Java Code**. 
 Upon completion of the code generation process, the status is output to the console. 
 The generated code is available as a VS Code project in the `.generated/java` folder.
 
