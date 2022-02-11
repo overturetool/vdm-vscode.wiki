@@ -21,3 +21,9 @@ The use of templates makes it much easier for users to create models, even if th
 
 # Smart Navigation
 Multiple actions exist for navigating to the definition of a given identifier in a specification: Ctrl + click, the right-click context menu or pressing F12 while hovering on the identifier.
+
+# Code Completion
+A limit level of code completion is available in the extension, where the available classes, types, operations, etc. is presented when typing in the editor.
+Since VDMJ does not have an incremental compiler we are only able to refresh the available completion items on save.
+This also means that as soon as you start typing the completion items are somewhat outdated and we are left to "guessing" about what would fit at different locations.
+In the future, it would be nice to have an incremental compiler, which will enable even better code completion, but that is not on the development schedule for now.
