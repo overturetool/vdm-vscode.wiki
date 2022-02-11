@@ -5,6 +5,8 @@
 - [Translation](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#Translation)
 - [Theorem Proving](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline#Theorem-Proving)
 
+
+
 # Base Protocol
 The base protocol consists of a header and a content part (comparable to HTTP).
 The header and content part are separated by `\r\n`.
@@ -29,12 +31,12 @@ Contains the actual content of the message. The content part of a message uses J
 Content-Length: ...\r\n
 \r\n
 {
-	"jsonrpc": "2.0",
-	"id": 1,
-	"method": "textDocument/didOpen",
-	"params": {
-		...
-	}
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "textDocument/didOpen",
+    "params": {
+        ...
+    }
 }
 ~~~
 
@@ -47,7 +49,7 @@ A general message as defined by JSON-RPC. The language server protocol always us
 
 ~~~
 interface Message {
-	jsonrpc: string;
+    jsonrpc: string;
 }
 ~~~
     
@@ -56,20 +58,20 @@ A request message to describe a request between the client and the server. Every
 
 ~~~
 interface RequestMessage extends Message {
-	/**
-	 * The request id.
-	 */
-	id: number | string;
+    /**
+     * The request id.
+     */
+    id: number | string;
 
-	/**
-	 * The method to be invoked.
-	 */
-	method: string;
+    /**
+     * The method to be invoked.
+     */
+    method: string;
 
-	/**
-	 * The method's params.
-	 */
-	params?: array | object;
+    /**
+     * The method's params.
+     */
+    params?: array | object;
 }
 ~~~
     
@@ -78,56 +80,56 @@ A Response Message sent as a result of a request. If a request doesn’t provide
 
 ~~~
 interface ResponseMessage extends Message {
-	/**
-	 * The request id.
-	 */
-	id: number | string | null;
+    /**
+     * The request id.
+     */
+    id: number | string | null;
 
-	/**
-	 * The result of a request. This member is REQUIRED on success.
-	 * This member MUST NOT exist if there was an error invoking the method.
-	 */
-	result?: string | number | boolean | object | null;
+    /**
+     * The result of a request. This member is REQUIRED on success.
+     * This member MUST NOT exist if there was an error invoking the method.
+     */
+    result?: string | number | boolean | object | null;
 
-	/**
-	 * The error object in case a request fails.
-	 */
-	error?: ResponseError;
+    /**
+     * The error object in case a request fails.
+     */
+    error?: ResponseError;
 }
 
 interface ResponseError {
-	/**
-	 * A number indicating the error type that occurred.
-	 */
-	code: number;
+    /**
+     * A number indicating the error type that occurred.
+     */
+    code: number;
 
-	/**
-	 * A string providing a short description of the error.
-	 */
-	message: string;
+    /**
+     * A string providing a short description of the error.
+     */
+    message: string;
 
-	/**
-	 * A primitive or structured value that contains additional
-	 * information about the error. Can be omitted.
-	 */
-	data?: string | number | boolean | array | object | null;
+    /**
+     * A primitive or structured value that contains additional
+     * information about the error. Can be omitted.
+     */
+    data?: string | number | boolean | array | object | null;
 }
 
 export namespace ErrorCodes {
-	// Defined by JSON RPC
-	export const ParseError: number = -32700;
-	export const InvalidRequest: number = -32600;
-	export const MethodNotFound: number = -32601;
-	export const InvalidParams: number = -32602;
-	export const InternalError: number = -32603;
-	export const serverErrorStart: number = -32099;
-	export const serverErrorEnd: number = -32000;
-	export const ServerNotInitialized: number = -32002;
-	export const UnknownErrorCode: number = -32001;
+    // Defined by JSON RPC
+    export const ParseError: number = -32700;
+    export const InvalidRequest: number = -32600;
+    export const MethodNotFound: number = -32601;
+    export const InvalidParams: number = -32602;
+    export const InternalError: number = -32603;
+    export const serverErrorStart: number = -32099;
+    export const serverErrorEnd: number = -32000;
+    export const ServerNotInitialized: number = -32002;
+    export const UnknownErrorCode: number = -32001;
 
-	// Defined by the protocol.
-	export const RequestCancelled: number = -32800;
-	export const ContentModified: number = -32801;
+    // Defined by the protocol.
+    export const RequestCancelled: number = -32800;
+    export const ContentModified: number = -32801;
 }
 ~~~
 
@@ -136,15 +138,15 @@ A notification message. A processed notification message must not send a respons
 
 ~~~
 interface NotificationMessage extends Message {
-	/**
-	 * The method to be invoked.
-	 */
-	method: string;
+    /**
+     * The method to be invoked.
+     */
+    method: string;
 
-	/**
-	 * The notification's params.
-	 */
-	params?: array | object;
+    /**
+     * The notification's params.
+     */
+    params?: array | object;
 }
 ~~~
 
@@ -161,10 +163,10 @@ _Notification:_
 
 ~~~
 interface CancelParams {
-	/**
-	 * The request id to cancel.
-	 */
-	id: number | string;
+    /**
+     * The request id to cancel.
+     */
+    id: number | string;
 }
 ~~~
 
@@ -182,15 +184,15 @@ _Notification:_
 ~~~
 type ProgressToken = number | string;
 interface ProgressParams<T> {
-	/**
-	 * The progress token provided by the client or server.
-	 */
-	token: ProgressToken;
+    /**
+     * The progress token provided by the client or server.
+     */
+    token: ProgressToken;
 
-	/**
-	 * The progress data.
-	 */
-	value: T;
+    /**
+     * The progress data.
+     */
+    value: T;
 }
 ~~~
 
@@ -223,11 +225,11 @@ _Request:_
 
 ~~~
 export interface GeneratePOParams {
-	/**
-	 * Uri to the file/folder for which proof obligations
-	 * should be generated.
-	 */
-	uri: DocumentUri;
+    /**
+     * Uri to the file/folder for which proof obligations
+     * should be generated.
+     */
+    uri: DocumentUri;
 }
 ~~~
 
@@ -240,35 +242,35 @@ _Response:_
  * Parameters describing a Proof Obligation (PO) and meta data.
  */
 export interface ProofObligation {
-	/**
-	 * Unique identifier of the PO.
-	 */
-	id: number;
-	/**
-	 * Name of the PO.
-	 * Array describe the hieracy of the name, 
-	 * e.g. ["classA", "function1"].
-	 */
-	name: string[];
-	/**
-	 * Type of the PO.
-	 */
-	type: string;
-	/**
-	 * Location where the PO applies.
-	 */
-	location: Location;
-	/**
-	 * Source code of the PO. 
-	 * String array can be used to provide visual formatting 
-	 * information, e.g. the PO view can put a "\n\t" between 
-	 * each string in the array.
-	 */
-	source: string | string[];
-	/**
-	 * An optional flag indicating if the PO has been proved.
-	 */
-	proved?: boolean;
+    /**
+     * Unique identifier of the PO.
+     */
+    id: number;
+    /**
+     * Type of the PO.
+     */
+    kind: string;
+    /**
+     * Name of the PO.
+     * Array describe the hieracy of the name,
+     * e.g. ["classA", "function1"].
+     */
+    name: string[];
+    /**
+     * Location where the PO applies.
+     */
+    location: Location;
+    /**
+     * Source code of the PO.
+     * String array can be used to provide visual formatting
+     * information, e.g. the PO view can put a "\n\t" between
+     * each string in the array.
+     */
+    source: string | string[];
+    /**
+     * An optional status of the PO, e.g., "Unproved" or "Proved".
+     */
+    status?: string;
 }
 ~~~
 
@@ -283,12 +285,12 @@ _Notification:_
 
 ~~~
 export interface POGUpdatedParams {
-	/**
-	 * Describes the state of the specification. 
-	 * True if POG is possible.
-	 * False otherwise, e.g. the specification is not type-correct.
-	 */
-	successful: boolean;
+    /**
+     * Describes the state of the specification. 
+     * True if POG is possible.
+     * False otherwise, e.g. the specification is not type-correct.
+     */
+    successful: boolean;
 }
 ~~~
 
@@ -323,10 +325,10 @@ _Request:_
 
 ~~~
 export interface CTTracesParameters {
-	/**
-	 * An optional uri to the file/folder for which Traces should be found.
-	 */
-	uri?: DocumentUri;
+    /**
+     * An optional uri to the file/folder for which Traces should be found.
+     */
+    uri?: URI;
 }
 ~~~
 
@@ -340,42 +342,42 @@ _Response:_
  * have multiple traces which are all combined in a CTSymbol.
  */
 export interface CTSymbol {
-	/**
-	 * Name of Trace group, e.g. "classA".
-	 */
-	name: string;
-	/**
-	 * Traces in the group.
-	 */
-	traces: CTTrace[];
+    /**
+     * Name of Trace group, e.g. "classA".
+     */
+    name: string;
+    /**
+     * Traces in the group.
+     */
+    traces: CTTrace[];
 }
 
 /**
  * Overview information about a trace
  */
 export interface CTTrace {
-	/**
-	 * Fully qualified name of the trace.
-	 */
-	name: string;
-	/**
-	 * Location in the source code of the trace.
-	 */
-	location: Location;
-	/**
-	 * An optional combined verdict of all the tests from the trace.
-	 */
-	verdict?: VerdictKind;
+    /**
+     * Fully qualified name of the trace.
+     */
+    name: string;
+    /**
+     * Location in the source code of the trace.
+     */
+    location: Location;
+    /**
+     * An optional combined verdict of all the tests from the trace.
+     */
+    verdict?: VerdictKind;
 }
 
 /**
  * Kinds of test case verdicts.
  */
 export enum VerdictKind {
-	Passed = 1,
-	Failed = 2,
-	Inconclusive = 3,
-	Filtered = 4,
+    Passed = 1,
+    Failed = 2,
+    Inconclusive = 3,
+    Filtered = 4,
 }
 ~~~
     
@@ -389,12 +391,12 @@ _Request:_
 
 ~~~
 export interface CTGenerateParameters 
-	extends WorkDoneProgressParams {
-	/**
-	 * Fully qualified name of the trace, which test cases should be 
-	 * generated based on.
-	 */
-	name: string;
+    extends WorkDoneProgressParams {
+    /**
+     * Fully qualified name of the trace, which test cases should be 
+     * generated based on.
+     */
+    name: string;
 }
 ~~~
 
@@ -404,10 +406,10 @@ _Response:_
 
 ~~~
 export interface CTGenerateResponse {
-	/**
-	 * The number of tests that is generated from the trace.
-	 */
-	numberOfTests: number
+    /**
+     * The number of tests that is generated from the trace.
+     */
+    numberOfTests: number
 }
 ~~~
 
@@ -421,52 +423,52 @@ _Request:_
 
 ~~~
 export interface CTExecuteParameters 
-	extends WorkDoneProgressParams, PartialResultParams {
-	/**
-	 * Fully qualified name of the trace, which test cases should be 
-	 * executed from.
-	 */
-	name: string;
-	/**
-	 * Optional filters that should be applied to the exectution. 
-	 * If omitted the server should use default settings.
-	 */
-	filter?: CTFilterOption[];
-	/**
-	 * An optional range of tests that should be executed. 
-	 * If omitted all tests for the trace are executed.
-	 */
-	range?: NumberRange;
+    extends WorkDoneProgressParams, PartialResultParams {
+    /**
+     * Fully qualified name of the trace, which test cases should be 
+     * executed from.
+     */
+    name: string;
+    /**
+     * Optional filters that should be applied to the exectution. 
+     * If omitted the server should use default settings.
+     */
+    filter?: CTFilterOption[];
+    /**
+     * An optional range of tests that should be executed. 
+     * If omitted all tests for the trace are executed.
+     */
+    range?: NumberRange;
 }
 
 /**
  * Mapping type for filter options for the execution of CTs. 
  */
 export interface CTFilterOption {
-	/**
-	 * Name of the option. E.g. "reduction", "seed" or "limit".
-	 */
-	key: string;
-	/**
-	 * Value of the option. E.g. "random", 999, 100.
-	 */
-	value: string | number | boolean;
+    /**
+     * Name of the option. E.g. "reduction", "seed" or "limit".
+     */
+    key: string;
+    /**
+     * Value of the option. E.g. "random", 999, 100.
+     */
+    value: string | number | boolean;
 }
 
 /**
  * Describes a range of numbers, e.g. 1-10.
  */
 export interface NumberRange {
-	/**
-	 * Start number, if omitted 'end' should be considered as
-	 * the absolute number of tests that must be returned
-	 */
-	start?: number;
-	/**
-	 * End number, if omitted tests from 'start' to last 
-	 * should be returned.
-	 */
-	end?: number;
+    /**
+     * Start number, if omitted 'end' should be considered as
+     * the absolute number of tests that must be returned
+     */
+    start?: number;
+    /**
+     * End number, if omitted tests from 'start' to last 
+     * should be returned.
+     */
+    end?: number;
 }
 ~~~
 
@@ -480,42 +482,42 @@ _Response:_
  * Test case information.
  */
 export interface CTTestCase {
-	/**
-	 * ID of the test case.
-	 */
-	id: number;
-	/**
-	 * Test case verdict
-	 */
-	verdict: VerdictKind;
-	/**
-	 * Test case execution sequence and result.
-	 */
-	sequence: CTResultPair[];
+    /**
+     * ID of the test case.
+     */
+    id: number;
+    /**
+     * Test case verdict
+     */
+    verdict: VerdictKind;
+    /**
+     * Test case execution sequence and result.
+     */
+    sequence: CTResultPair[];
 }
 
 /**
  * Kinds of test case verdicts.
  */
 export enum VerdictKind {
-	Passed = 1,
-	Failed = 2,
-	Inconclusive = 3,
-	Filtered = 4,
+    Passed = 1,
+    Failed = 2,
+    Inconclusive = 3,
+    Filtered = 4,
 }
 
 /**
  * Test sequence result pair. 
  */
 export interface CTResultPair {
-	/**
-	 * The opration/function that was executed.
-	 */
-	case: string;
-	/**
-	 * The result of the operation/function. Null if no result.
-	 */
-	result: string | null;
+    /**
+     * The opration/function that was executed.
+     */
+    case: string;
+    /**
+     * The result of the operation/function. Null if no result.
+     */
+    result: string | null;
 }
 ~~~
 
@@ -535,11 +537,11 @@ _Server Capability_
 - property type: `boolean | TranslateOptions` where `TranslateOptions` is defined as follows:
 
 ~~~
-export interface TRTranslateOptions extends WorkDoneProgressOptions {
-	/**
-	 * language id as a string. See the LSP specification for valid ids.
-	 */
-	languageId: string | string[];
+export interface TranslateOptions extends WorkDoneProgressOptions {
+    /**
+     * language id as a string. See the LSP specification for valid ids.
+     */
+    languageId: string | string[];
 }
 ~~~
 
@@ -551,21 +553,25 @@ _Request:_
 - params: `TranslateParams` defined as follows:
 
 ~~~
-export interface TRTranslateParams {
-	/**
-	 * DocumentUri specifying the root of the project to translate.
-	 */
-	uri?: DocumentUri;
-	/**
-	 * Language id as a string. 
+export interface TranslateParams {
+    /**
+     * Uri specifying the root of the project to translate.
+     */
+    uri?: URI;
+    /**
+     * Language id as a string. 
      * See the LSP specification for valid ids.
-	 */
-	languageId: string;
-	/**
-	 * DocumentUri specifying the location of the resulting 
+     */
+    languageId: string;
+    /**
+     * Uri specifying the location of the resulting 
      * translation. This should be an existing empty folder.
-	 */
-	saveUri: DocumentUri;
+     */
+    saveUri: DocumentUri;
+    /**
+     * Options that the command handler should be invoked with.
+     */
+    options?: any;
 }
 ~~~
 
@@ -573,18 +579,15 @@ _Response:_
 - result: `TranslateResponse` defined as follows:
 
 ~~~
-export interface TRTranslateResponse {
-	/**
-	 * URI specifying the "main" file of the resulting translation 
+export interface TranslateResponse {
+    /**
+     * URI specifying the "main" file of the resulting translation 
      * If multiple files are generated, this is the uri to where 
      * "main" is.
-	 */
-	uri: DocumentUri;
+     */
+    uri: DocumentUri;
 }
 ~~~
-
-
-
 
 
 
