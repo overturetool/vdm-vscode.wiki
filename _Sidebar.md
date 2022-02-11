@@ -14,6 +14,7 @@
   - [Syntax and Type Checking](Editor-Features#Syntax-and-Type-Checking)
   - [Snippets](Editor-Features#Snippets)
   - [Smart Navigation](Editor-Features#Smart-Navigation)
+  - [Code Completion](Editor-Features#Code-Completion)
 - [Interpretation and Debugging](Interpretation-and-Debugging)
   - [Launch and Debug Lenses](Interpretation-and-Debugging#Launch-and-Debug-Lenses)
   - [Launch Configurations](Interpretation-and-Debugging#Launch-Configurations)
