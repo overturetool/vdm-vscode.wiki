@@ -8,3 +8,5 @@ As the sharing functionality only supports standard LSP and DAP and only project
 [An issue](https://github.com/MicrosoftDocs/live-share/issues/391) has been opened years ago for Microsoft to look at. 
 However, not much if anything has happened to support custom/extended LSP messages.
 We will keep an eye out if this changes at some point, but this means that **only standard LSP and DAP functionality are available when utilising Live Share**, i.e., editorial features and debugging.
+
+Please notify us on this [issue](https://github.com/jonaskrask/vdm-vscode/issues/91) if you have information about this that we are not aware of.
