@@ -40,4 +40,4 @@ The support for a specification language furthermore relies on a language server
 As is evident from the process of implementing protocol support in a server, it is entirely possible to have a language server that only exposes features specific to specification languages, e.g., POG and CT, using the SLSP protocol. However, the adequacy of such a server implementation is questionable, as editor related features are highly relevant in a proper IDE.
 
 # Protocol Outline
-
+See [here](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline) for the full outline of the SLSP protocol.
