@@ -8,3 +8,5 @@ Moreover, all dialects (VDM-SL, VDM++ and VDM-RT) support Remote Control.
 A new configuration with the use of a remote controller can be started by right-clicking in the editor and selecting **VDM > Add VDM Run Configuration** then select **VDM Debug: Remote Control (VDM-SL/++/RT)**.
 A launch configuration will be created with the remoteControl option. 
 And you simply have to write the full package/class name of the Remote Control, e.g. `com.foo.bar.GUI`.
+
+See [here](https://github.com/jonaskrask/vdm-vscode/wiki/VDM-Values-in-Java) for a guide on how to use VDM values in Java.
