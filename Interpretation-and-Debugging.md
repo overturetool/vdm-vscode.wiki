@@ -63,5 +63,5 @@ The different run-time checks that can be performed are:
 can only be disabled if dynamic type checking is also disabled.
 - **Precondition checks**: Continuously check pre-conditions for all functions and operations. 
 - **Postcondition checks**: Continuously check post-conditions for all functions and operations.
-- **Measure checks**: Continuously check recursive functions, for which a measure function has been defined. Note that this option may not work correctly with the presence of mutually recursive function definitions.
+- **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
 
