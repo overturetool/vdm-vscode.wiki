@@ -21,7 +21,17 @@ To use this functionality, right-click on a file or folder and select **VDM > Tr
 This generates word files corresponding to the VDM specification in the project subfolder named `.generated/word`.
 
 # Translate to Isabelle
-**_Description missing_**
+To use this functionality, right-click on a file or folder and select **VDM > Translate to Isabelle**.
+This generates Isabelle files corresponding to the VDM specification in the project subfolder named `.generated/isabelle`.
+Note: The Translate to Isabelle feature is only available for VDM-SL.
+
+**_Add some more here_**
+
+## Getting the latest version
+The VDM to Isabelle translation is provided by [Leo Freitas](https://github.com/leouk) and can be found [here](https://github.com/leouk/VDM_Toolkit/tree/main/plugins/vdm2isa). 
+Thus, it may not always be up to date with his latest development.
+If you want to make sure that you have the latest version, follow the guide in the [README](https://github.com/leouk/VDM_Toolkit/tree/main/plugins/vdm2isa#readme) to compile the .jar file with the vdm2isa plugin.
+You can then replace the existing .jar with the new one.
 
 # Settings
 There are some options that apply generally across all translations that can be found at **File > Preferences > Settings**, they are: 
