@@ -47,6 +47,7 @@ When adding new client features that use the SLSP protocol, please follow the so
 # Release Checklist
 1. Update VDMJ jars based on the `master` branch. Write to Nick to make sure that everything has been merged into `master`.
 1. Check that the wiki is up-to-date (remember to update [Usage GIFs](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs) and [Settings](https://github.com/jonaskrask/vdm-vscode/wiki/Settings))
+1. Bump version number in `package.json`
 1. Update `CHANGELOG.md`
 1. Create a new `.vsix` file with the extension and delete the old one
    1. Run `npm install -g vsce`
@@ -62,9 +63,6 @@ When adding new client features that use the SLSP protocol, please follow the so
    1. Write a description that links to the milestone and shows the highlights of that release
    1. Attach the `.vsix` file containing the extension
 1. Upload the `.vsix` file to the VS Code marketplace
-
-## After Release
-1. Bump version number in `package.json` on the `development` branch
 
 # Feature Matrix
 | Feature                            | Overture | VDMJ/VDM VSCode |
