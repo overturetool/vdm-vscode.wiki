@@ -1,3 +1,20 @@
+# Content
+* [Syntax Highlighting](Usage-GIFs#Syntax-Highlighting)
+* [Syntax- and Type-checking](Usage-GIFs#Syntax--and-Type-checking)
+* [Smart Navigation](Usage-GIFs#Smart-Navigation)
+* [Debugging](Usage-GIFs#Debugging)
+   * [Debugging Using Lenses](Usage-GIFs#Debugging-Using-Lenses)
+* [Proof Obligation Generation](Usage-GIFs#Proof-Obligation-Generation)
+* [Combinatiorial Testing](Usage-GIFs#Combinatiorial-Testing)
+* [Syntax](Usage-GIFs#Syntax)
+* [Syntax](Usage-GIFs#Syntax)
+* [Syntax](Usage-GIFs#Syntax)
+* [Syntax](Usage-GIFs#Syntax)
+* [Syntax](Usage-GIFs#Syntax)
+* [Syntax](Usage-GIFs#Syntax)
+
+
+
 # Syntax Highlighting
 
 VDM keywords are automatically highlighted.
@@ -18,7 +35,7 @@ Mutiple actions exists for navigating to the definition of a given identifier in
 A debugging session can be initiated using the standard VS Code debug interface. This launches the VDMJ interpreter enabling commands to be issued through the terminal. For a list of the available commands type `help`.
 <br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/debugging.gif" width="1000">
 
-## Debugging using lenses
+## Debugging Using Lenses
 _**Missing GIF**_
 
 # Proof Obligation Generation
