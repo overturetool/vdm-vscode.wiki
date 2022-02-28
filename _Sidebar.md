@@ -30,6 +30,7 @@
 - [Translation](Translation)
   - [Translate to Latex](Translation#Translate-to-Latex)
   - [Translate to Word](Translation#Translate-to-Word)
+  - [Translate to Isabelle](Translation#Translate-to-Isabelle)
   - [Settings](Translation#Settings)
 - [Coverage](Coverage)
   - [Generation](Coverage#Generation)
