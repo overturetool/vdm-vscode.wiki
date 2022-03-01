@@ -28,7 +28,7 @@
 
 ### Libraries
 - `vdm-vscode.server.libraries.includeDefaultLibraries`: Include the default libraries that are packaged with the extension.
-- `vdm-vscode.server.libraries.VDM-Libraries`: A list containing library jar paths. Adding a folder path will load all library jars in the folder.
+- `vdm-vscode.server.libraries.VDM-Libraries`: A list containing library jar paths. Adding a folder path will load all library jars in the folder. If using a relative path it is expected to be defined at the 'folder' settings level.
 
 ### Standard I/O
 - `vdm-vscode.server.stdio.activateStdoutLogging`: Activate logging of stdout/stderr to terminal window.
