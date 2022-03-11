@@ -21,6 +21,8 @@
 - `vdm-vscode.server.highPrecision`: Use high precision server that use more memory for variables ("on" or "off").
 - `vdm-vscode.server.JVMArguments`: Arguments for the JVM that is executing the server (e.g. -Xmx2g).
 - `vdm-vscode.server.logLevel`: Log server actions at different levels.
+- `vdm-vscode.server.strict`: Activate the VDMJ -strict flag that highlights (with warnings) where a specification is taking advantage of lenient parsing rule.
+- `vdm-vscode.server.verbose`: Activate the VDMJ -verbose flag that sends detailed information to the VDMJ console.
 
 ### Development
 - `vdm-vscode.server.development.experimentalServer`: Use an experimental/external server. If enabled the client will not launch a server but instead connect to one that is running in another process. E.g. executing the VDMJ server in a debugger.
