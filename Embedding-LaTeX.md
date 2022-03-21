@@ -10,7 +10,7 @@ This can be changed by defining the following configuration in the `settings.jso
 "editor.tokenColorCustomizations": {
   "textMateRules": [
     {
-      "scope": "meta.embedded.latex", 
+      "scope": "meta.embedded.inline.latex", 
       "settings": {
           "fontStyle": "italic",
           "foreground": "#7c7c7c"
