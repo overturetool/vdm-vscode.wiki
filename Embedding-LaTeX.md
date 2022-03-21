@@ -10,6 +10,8 @@ This can be changed by defining the following configuration in the `settings.jso
     "textMateRules": [
       {
         "scope": "meta.embedded.latex", 
+***
+
         "settings": {
             "fontStyle": "italic",
             "foreground": "#7c7c7c"
@@ -18,3 +20,8 @@ This can be changed by defining the following configuration in the `settings.jso
     ]
   }
 }`
+aa
+***
+aaa
+***
+aa
