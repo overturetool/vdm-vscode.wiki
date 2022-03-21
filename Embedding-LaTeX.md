@@ -2,7 +2,7 @@ VDM content in any VDM document can be wrapped in LaTeX by marking the start of 
 If the VDM document is to start with LaTeX, the document must begin with either of the following keywords: `%comment`, `\section` or `\subsection`.
 This will treat any content starting from the keyword and until the keyword `\begin{}` is encountered as LaTeX.
 
-***
+# Settings
 
 The extension sets the default appearance of LaTeX content in VDM documents to have the colour (hex) `#7c7c7c` and an _italic_ font style.
 This can be changed by defining `editor.tokenColorCustomizations` in the `settings.json` file as follows substituting the values of 'fontStyle' and 'foreground':
