@@ -50,6 +50,7 @@
 - [VS Code Live Share](VS-Code-Live-Share)
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Embedding LaTeX](Embedding-LaTeX)
+  - [Settings](Translation#Settings)
 - [Design](Design)
   - [Overview](Design#Overview)
   - [SLSP Client Features](Design#SLSP-Client-Features)
