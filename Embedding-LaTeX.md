@@ -4,7 +4,7 @@ This will treat any content starting from the keyword and until the keyword `\be
 
 ***
 
-The extension sets the default appearance of LaTeX content in VDM documents to have the colour `#7c7c7c` and an _italic_ font style.
+The extension sets the default appearance of LaTeX content in VDM documents to have the colour (hex) `#7c7c7c` and an _italic_ font style.
 This can be changed by defining the following configuration in the `settings.json` file, substituting the value of "fontStyle" and "foreground":
 `
 "configurationDefaults": {
