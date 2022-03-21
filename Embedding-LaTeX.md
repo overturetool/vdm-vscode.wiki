@@ -1,5 +1,5 @@
 VDM content in any VDM document can be wrapped in LaTeX by marking the start of a VDM content section with the keyword `\begin{}` and end it with the keyword `\end{}`. Any content outside such a scope is then considered to be LaTeX.
-If the VDM document is to start with LaTeX, the document must begin with either of the following keywords: `%comment`, `\section` and `\subsection`.
+If the VDM document is to start with LaTeX, the document must begin with either of the following keywords: `%comment`, `\section` or `\subsection`.
 This will treat any content starting from the keyword and until the keyword `\begin{}` is encountered as LaTeX.
 
 ***
