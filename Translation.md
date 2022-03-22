@@ -18,6 +18,22 @@ There are some options available for the translate to latex feature, that can be
 | Mark Coverage | If enabled, marks which parts of the specification have been covered and which have not been covered | Disabled (false) |
 | Model Only | Only model part will be included in the Latex translation, i.e., everything enclosed within `\begin{vdm_al}` and `\end{vdm_al}` | Enabled (true) |
 
+Additionally the default appearance of LaTeX content in VDM documents is set to have the colour (hex) `#7c7c7c` and an _italic_ font style.
+This can be changed by defining `editor.tokenColorCustomizations` in the `settings.json` file as follows substituting the values of 'fontStyle' and 'foreground':
+
+`
+"editor.tokenColorCustomizations": {
+  "textMateRules": [
+    {
+      "scope": "meta.embedded.inline.latex", 
+      "settings": {
+          "fontStyle": "italic",
+          "foreground": "#7c7c7c"
+        }
+    }
+  ]
+}`
+
 # Translate to Word
 To use this functionality, right-click on a file or folder and select **VDM > Translate to Word**.
 This generates word files corresponding to the VDM specification in the project subfolder named `.generated/word`.
