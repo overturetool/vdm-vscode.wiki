@@ -62,7 +62,7 @@ You can then replace the existing .jar with the new one. Or link to the new jar 
 ],
 ~~~
 
-# Settings
+# General Settings
 There are some options that apply generally across all translations that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
