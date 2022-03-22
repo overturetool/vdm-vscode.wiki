@@ -1,6 +1,6 @@
 You can translate the specification into different formats/languages, e.g. Latex and Word.
 
-# Translate to Latex
+## Translate to Latex
 To use this functionality, right-click on a file or folder and select **VDM > Translate to LaTeX**.
 This generates latex files corresponding to the VDM specification in the project subfolder named `.generated/latex`.
 
