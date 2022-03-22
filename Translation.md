@@ -9,6 +9,8 @@ To take advantage of this, you need to use the LaTeX text-processing system with
 The VDM model parts must be enclosed within `\begin{vdm_al}` and `\end{vdm_al}`. 
 The text-parts outside these specification blocks are ignored by the VDM parser, though note that each source file must start with a recognizable LaTeX construct: a \documentclass, \section, \subsection or a LaTeX comment.
 
+# Settings
+
 There are some options available for the translate to latex feature, that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
