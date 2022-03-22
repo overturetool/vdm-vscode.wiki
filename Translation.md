@@ -1,6 +1,6 @@
 You can translate the specification into different formats/languages, e.g. Latex and Word.
 
-## Translate to Latex
+# Translate to Latex
 To use this functionality, right-click on a file or folder and select **VDM > Translate to LaTeX**.
 This generates latex files corresponding to the VDM specification in the project subfolder named `.generated/latex`.
 
@@ -9,7 +9,7 @@ To take advantage of this, you need to use the LaTeX text-processing system with
 The VDM model parts must be enclosed within `\begin{vdm_al}` and `\end{vdm_al}`. 
 The text-parts outside these specification blocks are ignored by the VDM parser, though note that each source file must start with a recognizable LaTeX construct: a \documentclass, \section, \subsection or a LaTeX comment.
 
-# Settings
+## Settings
 
 There are some options available for the translate to latex feature, that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
