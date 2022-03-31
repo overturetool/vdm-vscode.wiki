@@ -51,6 +51,7 @@
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Extracting VDM](Extracting-VDM)
   - [Extending Supported Sources](Extracting-VDM)
+- [Changing VDMJ properties]
 - [Design](Design)
   - [Overview](Design#Overview)
   - [SLSP Client Features](Design#SLSP-Client-Features)
