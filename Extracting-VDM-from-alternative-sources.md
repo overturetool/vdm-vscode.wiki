@@ -4,4 +4,4 @@ Currently the sources `.doc`, `.docx` and `.odt` are supported natively.
 # Extending supported sources
 VDMJ allows for an arbitrary format reader to be plugged into the system. The reader have to implement the interface `ExternalFormatReader`, which requires the reader to produce an `InputStreamReader` that contains the extracted source. An example of a PDF reader can be found in the [VDMJ examples project](https://github.com/nickbattle/vdmj/tree/master/examples/pdfreader).
 
-The reader can be plugged in to VDMJ by adding it to the VDMJ property _vdmj.parser.externalreaders_. Any VDMJ property can be changed using the command "Change Project Wide VDMJ Properties", or alternatively through a given launch configuration.
+The reader can be plugged in to VDMJ by adding it to the VDMJ property 'vdmj.parser.externalreaders'. Any VDMJ property can be changed using the command 'Change Project Wide VDMJ Properties', or alternatively through a given launch configuration.
