@@ -76,6 +76,7 @@ When adding new client features that use the SLSP protocol, please follow the so
 | Combinatorial Testing              | X        | X               |
 | Translate to LaTex                 | X        | X               |
 | Translate to Word                  |          | X               |
+| Extract VDM from Word              | X        | X               |
 | Code completion                    | (x)      | (x)             |
 | Template expansion                 | X        | X               |
 | Standard library import            | X        | X               |
