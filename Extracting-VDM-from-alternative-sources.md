@@ -1,6 +1,6 @@
 VDM can be embedded in an alternative source like a word document by wrapping it with the tag `%%VDM%%`. Any VDM source code wrapped with the tag will be extracted automatically from supported sources if included in a VDM project.
 Currently the sources `.doc`, `.docx` and `.odt` are supported.
 
-## Extending supported sources
+# Extending supported sources
 VDMJ allows for an arbitrary format reader to be plugged into the system. The reader have to implement an interface called ExternalFormatReader, which requires the reader to produce an InputStreamReader that contains the extracted source. An example of a PDF reader can be found in the [VDMJ examples project](https://github.com/nickbattle/vdmj/tree/master/examples/pdfreader).
 The reader can be plugged in by adding it to the VDMJ property `vdmj.parser.externalreaders`. Any VDMJ property can be changed using the command `Change Project Wide VDMJ Properties`, or alternatively through a given launch configuration.
