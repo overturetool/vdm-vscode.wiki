@@ -1,4 +1,4 @@
-VDM can be embedded in an alternative source like a word document by wrapping it with the tag `%%VDM%%`. Any VDM source code wrapped with the tag will be extracted automatically from supported sources if included in a VDM project.
+VDM can be embedded in an alternative source like a word document by wrapping the VDM source code with the tag `%%VDM%%`. Any VDM source code wrapped with the tag will be extracted automatically from supported sources if included in a VDM project.
 Currently the sources `.doc`, `.docx` and `.odt` are supported.
 
 # Extending supported sources
