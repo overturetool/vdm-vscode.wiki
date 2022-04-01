@@ -88,7 +88,7 @@ When adding new client features that use the SLSP protocol, please follow the so
 | VDM to Isabelle                    |          | (x)             |
 | VDM Example Import                 | X        | X               |
 | Real-time log viewer for VDM-RT    | X        |                 |
-| Launch in VDM Tools                | X        | X               |
+| Launch in VDMTools                 | X        | X               |
 | FMU wrapper                        | X        |                 |
 | VDM to C                           | (x)      |                 |
 | VDM to LLVM                        |          |                 |
