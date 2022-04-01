@@ -18,7 +18,7 @@ Other handy extensions to use while developing for the extension are:
 - [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 - [Version Lens](https://marketplace.visualstudio.com/items?itemName=pflannery.vscode-versionlens)
 - [vscode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
-- [VS Code CSS Theme Completions](https://marketplace.visualstudio.com/items?itemName=connor4312.css-theme-completions) (If working with webviews)
+- [VS Code CSS Theme Completions](https://marketplace.visualstudio.com/items?itemName=connor4312.css-theme-completions) (If working with styling of webviews)
 
 # Repository Management
 When developing the project please create a new branch from the `development` branch.
