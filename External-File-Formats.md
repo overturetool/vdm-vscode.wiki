@@ -1,4 +1,9 @@
 # Including VDM In Other Document Formats
 
-Normally, VDM source files are simple text files in whatever default encoding you normally use. But it is sometimes convenient to include VDM sources that are contained in other formats, such as Microsoft `.doc` and `.docx`, or the OpenDocument format `.odt`. This enables a VDM specification to be embedded with a larger descriptive document (perhaps in an appendix). That document itself can then be included directly in a VSCode project rather than extracting the VDM source separately.
+Normally, VDM source files are simple text files in whatever default encoding you normally use. But it is sometimes convenient to include VDM sources that are contained in other formats, such as Microsoft `.doc` and `.docx`, or the OpenDocument format `.odt`. This enables a VDM specification to be embedded with a larger descriptive document (perhaps in an appendix). That document can be included directly in a VSCode project rather than extracting and managing the VDM source separately.
 
+VDM VSCode includes support for `.doc`, `.docx` and `.odt` files, but other external formats like PDF can be added via extensions. See [here](Extracting VDM).
+
+When a file with a supported format is found in the project, the VDM source is extracted and a separate plain file is created. The name of the extracted file will be `<original name>.<dialect>`. So for example a document called `FMI_Standard.docx` would create a plain file called `FMI_Standard.docx.vdmsl` if the project dialect was VDM-SL. These extracted files are then included in the project build and can be navigated, functions can be launched and debugged etc.
+
+When the VSCode instance is closed, the extract files will be delete, _unless they have been modified_. Once an extract has been modified, it will not be overwritten and so the changes made are safe. If the changes are subsequently edited back into the external format document, the extract file can be deleted and it will be re-created with the updated content when the project is next opened.
