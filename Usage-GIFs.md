@@ -32,7 +32,8 @@ A debugging session can be initiated using the standard VS Code debug interface.
 <br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/debugging.gif" width="1000">
 
 ## Debugging Using Lenses
-_**Missing GIF**_
+A debugging session can be initiated using the generated widgets next to executable VDM primitives.
+<br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/lenses.gif" width="1000">
 
 # Proof Obligation Generation
 Proof obligation generation can be performed for a specification by accessing the editor context menu (right-clicking in the editor window). Alternatively, the explorer context menu can be used by right-clicking a VDM file in the explorer window.
