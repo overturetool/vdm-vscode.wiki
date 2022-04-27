@@ -13,6 +13,7 @@
 * [Import of Project Examples](Usage-GIFs#Import-of-Project-Examples)
 * [Import of VDM libraries](Usage-GIFs#Import-of-VDM-libraries)
 * [Remote Control](Usage-GIFs#Remote-Control)
+* [Snippets](Usage-GIFs#Snippets)
 
 # Syntax Highlighting
 VDM keywords are automatically highlighted.
@@ -70,3 +71,8 @@ VDM libraries can be added to a project by accessing the context menu by right-c
 # Remote Control
 You can use the remote control option by adding a new configuration and selecting "VDM Debug: Remote Control (VDM-SL/++/RT).
 <br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/remote_control.gif" width="1000">
+
+# Using Snippets
+You can press CTRL+space after typing the first few characters of a known VDM construct and Overture will offer its auto-completion.
+a proposal.
+<br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/snippets.gif" width="1000">
