@@ -50,6 +50,8 @@ When adding new client features that use the SLSP protocol, please follow the so
 1. Check that the wiki is up-to-date (remember to update [Usage GIFs](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs) and [Settings](https://github.com/jonaskrask/vdm-vscode/wiki/Settings))
 1. Bump version number in `package.json`
 1. Update `CHANGELOG.md`
+   1. Add changes to the client from closed issues/developments
+   1. Add changes from VDMJ (Ask Nick...)
 1. Create a new `.vsix` file with the extension and delete the old one
    1. Run `npm install -g vsce`
    1. Run `npm run enableWebpack`
