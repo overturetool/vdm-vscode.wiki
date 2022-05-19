@@ -30,7 +30,7 @@ To do this, follow the instructions below.
 
 Finally, you can see the newly created configuration in the file `.vscode/launch.json` with a structure similar to the lens-generated launch configuration shown above.
 
-# Entry Explanation
+# Default Entries
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
 - **Type**: Type of launch configuration. Should always be `"vdm"`.
 - **Request**: Request type. Should always be `"launch"`.
@@ -38,8 +38,14 @@ Finally, you can see the newly created configuration in the file `.vscode/launch
 - **Default Name**: The default module/class name to use if not specified in the command.
 - **Command**: The command to execute in the VDMJ interpreter. If empty the interpreter console is launched.
 
-## Run-time Configurations
-As evident in the launch configuration above there are several run-time checks that can be enabled/disabled when executing or debugging the specification. 
+## Additional entries
+A number of additional entries can be added to the launch configuration as needed. These are:
+- **trace**: Enables logging of the Debug Adapter Protocol.
+- **remoteControl**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
+- **settings**: Grouping of run-time checks, real-time logging and precision level entries.
+
+### The settings entry
+There are several run-time checks that can be enabled/disabled when executing or debugging the specification. 
 By default, all run-time checks are enabled (true).
 The different run-time checks that can be performed are:
 
@@ -50,3 +56,19 @@ can only be disabled if dynamic type checking is also disabled.
 - **Postcondition checks**: Continuously check post-conditions for all functions and operations.
 - **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
 
+In addition to the run-time checks the settings entry has the following sub-entries:
+- **precision**: Sets the precision level if using high precision (ignored for regular precision).
+- **enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
+
+Following is an example of the settings entry with default sub-entry values:
+~~~
+ "settings": {
+                "dynamicTypeChecks": true,
+                "invariantsChecks": true,
+                "preConditionChecks": true,
+                "postConditionChecks": true,
+                "measureChecks": true,
+                "enableLogging": false,
+                "precision": 100
+            }
+~~~
