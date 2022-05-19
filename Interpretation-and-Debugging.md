@@ -57,8 +57,8 @@ can only be disabled if dynamic type checking is also disabled.
 - **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
 
 In addition to the run-time checks the settings entry has the following sub-entries:
-- **precision**: Sets the precision level if using high precision (ignored for regular precision).
-- **enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
+- **Precision**: Sets the precision level if using high precision (ignored for regular precision).
+- **Enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
 
 Following is an example of the settings entry with all sub-entries:
 ~~~
