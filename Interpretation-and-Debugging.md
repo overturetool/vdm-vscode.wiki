@@ -40,15 +40,13 @@ Finally, you can see the newly created configuration in the file `.vscode/launch
 
 ## Additional entries
 A number of additional entries can be added to the launch configuration as needed. These are:
-- **trace**: Enables logging of the Debug Adapter Protocol.
-- **remoteControl**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
-- **settings**: Grouping of run-time checks, real-time logging and precision level entries.
+- **Trace**: Enables logging of the Debug Adapter Protocol.
+- **Remote control**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
+- **Settings**: Grouping of entries described below.
 
 ### The settings entry
-There are several run-time checks that can be enabled/disabled when executing or debugging the specification. 
-By default, all run-time checks are enabled (true).
-The different run-time checks that can be performed are:
-
+This entry is a grouping of a number of settings entries.
+Run-time checks that can be enabled/disabled when executing or debugging the specification (enabled by default):
 - **Dynamic type checks**: Continuously type check values. If disabled you may get internal Java errors (null pointer or class cast exceptions typically) rather than nice clean VDM type errors about mismatched types.
 - **Invariant checks**: Continuously check both state and type invariants. Note that this option
 can only be disabled if dynamic type checking is also disabled.
@@ -56,7 +54,7 @@ can only be disabled if dynamic type checking is also disabled.
 - **Postcondition checks**: Continuously check post-conditions for all functions and operations.
 - **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
 
-In addition to the run-time checks the settings entry has the following sub-entries:
+Other settings:
 - **Precision**: Sets the precision level if using high precision (ignored for regular precision).
 - **Enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
 
