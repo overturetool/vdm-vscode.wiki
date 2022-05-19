@@ -46,6 +46,7 @@ A number of additional entries can be added to the launch configuration as neede
 
 ### The settings entry
 This entry is a grouping of a number of settings entries.
+
 Run-time checks that can be enabled/disabled when executing or debugging the specification (enabled by default):
 - **Dynamic type checks**: Continuously type check values. If disabled you may get internal Java errors (null pointer or class cast exceptions typically) rather than nice clean VDM type errors about mismatched types.
 - **Invariant checks**: Continuously check both state and type invariants. Note that this option
