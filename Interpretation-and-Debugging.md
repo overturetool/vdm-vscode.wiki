@@ -28,22 +28,7 @@ To do this, follow the instructions below.
 3. Write your input entry point module (e.g. `Test1`)
 4. Write your input entry point function or operation (e.g. `Run()` with no arguments)
 
-Finally, you can see the newly created configuration in the file `.vscode/launch.json`:
-~~~
-{
-  "name": "Launch VDM Debug from Test1`Run()",
-  "type": "vdm",
-  "request": "launch",
-  "noDebug": false,
-  "dynamicTypeChecks": true,
-  "invariantsChecks": true,
-  "preConditionChecks": true,
-  "postConditionChecks": true,
-  "measureChecks": true,
-  "defaultName": "Test1",
-  "command": "print new Test1().Run()"
-}
-~~~
+Finally, you can see the newly created configuration in the file `.vscode/launch.json` with a structure similar to the lens-generated launch configuration shown above.
 
 # Entry Explanation
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
