@@ -62,13 +62,13 @@ In addition to the run-time checks the settings entry has the following sub-entr
 
 Following is an example of the settings entry with default sub-entry values:
 ~~~
- "settings": {
-                "dynamicTypeChecks": true,
-                "invariantsChecks": true,
-                "preConditionChecks": true,
-                "postConditionChecks": true,
-                "measureChecks": true,
-                "enableLogging": false,
-                "precision": 100
-            }
+"settings": {
+  "dynamicTypeChecks": true,
+  "invariantsChecks": true,
+  "preConditionChecks": true,
+  "postConditionChecks": true,
+  "measureChecks": true,
+  "enableLogging": false,
+  "precision": 100
+}
 ~~~
