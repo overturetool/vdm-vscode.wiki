@@ -60,7 +60,7 @@ In addition to the run-time checks the settings entry has the following sub-entr
 - **precision**: Sets the precision level if using high precision (ignored for regular precision).
 - **enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
 
-Following is an example of the settings entry with default sub-entry values:
+Following is an example of the settings entry with all sub-entries:
 ~~~
 "settings": {
   "dynamicTypeChecks": true,
