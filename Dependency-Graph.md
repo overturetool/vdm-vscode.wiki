@@ -34,5 +34,5 @@ digraph G {
 # Visualising the Dependency Graph
 Now that the dependency graph is generated, you can display it thanks to a visualiser, by installing a graphviz extension such as [Graphviz for VSCode](https://marketplace.visualstudio.com/items?itemName=joaompinto.vscode-graphviz) or [Graphviz Interactive Preview](https://marketplace.visualstudio.com/items?itemName=tintinweb.graphviz-interactive-preview).
 
-<img src="https://github.com/overturetool/vdm-vscode/blob/development/documentation/screenshots/dependencies.svg" width="800">
+<img src="https://github.com/overturetool/vdm-vscode/blob/development/documentation/screenshots/DependencyGraph.png" width="800">
 
