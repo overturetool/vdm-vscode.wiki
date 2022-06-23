@@ -5,6 +5,10 @@
 - `vdm-vscode.coverage.OverlayLatestCoverage`: If enabled then the latest generated coverage report is utilised for overlaying. Otherwise the user is prompted for which coverage report should be used for overlaying.
 - `vdm-vscode.coverage.UseHeatmapColouring`: If enabled then the number of hits (larger than zero) for a given code section corresponds to a brighter green. Otherwise all sections with any number of hits (larger than zero) are colored the same green.
 
+## Real-time Log Viewer
+- `vdm-vscode.real-timeLogViewer.scaleWithFont`: If enabled the elements of the log viewer will scale relative to the current font size of the editor. Otherwise a fixed font size of 15 will be used for the relative scaling.
+- `vdm-vscode.real-timeLogViewer.matchTheme`: If enabled colours of the log viewer will match the current theme of the editor. Otherwise predefined colours will be used.
+
 ## Encoding
 - `vdm-vscode.encoding.showWarning`: If enabled, shows a warning if document encoding is not UTF-8.
 
