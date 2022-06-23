@@ -5,7 +5,16 @@ There might be two types of logs present in the folder, namely: `.rtlog` and an 
 If the file with the format `.rtlog` is opened a prompt will appear asking if the file should be opened in the log viewer.
 
 # Utilising The Log Viewer
+The log viewer functionality and design closely matches the log viewer tool found in Overture.
+A GIF accompanied by a description of the usage can be found here.
 
 # Settings
+By default the colours of the viewer follows the theme of the editor and the size of elements in the diagrams follows the current font size. This behaviour can be changed by the relevant settings as detailed below:
+| Setting | Description | Default Value |
+| ------- | ----------- | ------------- |
+| Overlay Latest Coverage | **Enabled:** The latest generated coverage information is utilised for overlaying. **Disabled:** Choose which coverage information should be used for overlaying | Enabled (true) |
+| Use Heatmap Colouring | **Enabled:** The number of hits (larger than zero) for a section corresponds to a brighter green. **Disabled:** All sections with any number of hits (larger than zero) are coloured the same green | Enabled (true) |
+
+The settings available for the log viewer can be found at **Settings > Extensions > VDM VSCode > Other**
 
 # Limitations
