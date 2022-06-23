@@ -18,6 +18,6 @@ By default the log viewer utilises colours from the current theme of the editor 
 
 The settings can be found at **Settings > Extensions > VDM VSCode > Other**.
 
-# Limitations
+# Known issues
 Due to size limitations of the underlying HTML canvas used for the diagrams found in the log viewer, it is possible that all events for a given time cannot be displayed.
 This can happen if a large amount of objects are deployed to a single CPU or if a large amount of events are present for a single timestamp.
