@@ -51,6 +51,7 @@
 - [VS Code Live Share](VS-Code-Live-Share)
   - [Restrictions](VS-Code-Live-Share#Restrictions)
 - [Extending Supported Formats](Extracting-VDM)
+- [Real-time Log Viewer](RT-log-viewer)
 - [Changing VDMJ Properties](Changing-VDMJ-Properties)
 - [Design](Design)
   - [Overview](Design#Overview)
