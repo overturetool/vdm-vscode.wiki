@@ -7,7 +7,7 @@
 
 ## Real-time Log Viewer
 - `vdm-vscode.real-timeLogViewer.scaleWithFont`: If enabled the elements of the log viewer will scale relative to the current font size of the editor. Otherwise a fixed font size of 15 will be used for the relative scaling.
-- `vdm-vscode.real-timeLogViewer.matchTheme`: If enabled colours of the log viewer will match the current theme of the editor. Otherwise predefined colours will be used.
+- `vdm-vscode.real-timeLogViewer.matchTheme`: If enabled colours of the log viewer will be from the current theme of the editor. Otherwise predefined colours will be used.
 
 ## Encoding
 - `vdm-vscode.encoding.showWarning`: If enabled, shows a warning if document encoding is not UTF-8.
