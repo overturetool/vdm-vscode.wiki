@@ -20,4 +20,4 @@ The settings can be found at **Settings > Extensions > VDM VSCode > Other**.
 
 # Known issues
 Due to size limitations of the underlying HTML canvas used for the diagrams found in the log viewer, it is possible that all events for a given time cannot be displayed.
-This can happen if a large amount of objects are deployed to a single CPU or if a large amount of events are present for a single timestamp.
+This can happen if a large enough amount of objects are deployed to a single CPU or if a large enough amount of events are present for a single timestamp.
