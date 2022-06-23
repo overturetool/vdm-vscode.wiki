@@ -12,8 +12,8 @@ A GIF accompanied by a description of the usage can be found here.
 By default the colours of the viewer follows the theme of the editor and the size of elements in the diagrams follows the current font size. This behaviour can be changed by the relevant settings as detailed below:
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
-| Overlay Latest Coverage | **Enabled:** The latest generated coverage information is utilised for overlaying. **Disabled:** Choose which coverage information should be used for overlaying | Enabled (true) |
-| Use Heatmap Colouring | **Enabled:** The number of hits (larger than zero) for a section corresponds to a brighter green. **Disabled:** All sections with any number of hits (larger than zero) are coloured the same green | Enabled (true) |
+| Match Theme | **Enabled:** Colours in the log viewer will match the current theme. **Disabled:** Predefined colours will be used | Enabled (true) |
+| Scale With Font | **Enabled:** The size of the elements displayed in diagrams in the log viewer will scale relative to current font size of the editor. **Disabled:** A fixed font size of 15 will be used for the relative scaling | Enabled (true) |
 
 The settings available for the log viewer can be found at **Settings > Extensions > VDM VSCode > Other**
 
