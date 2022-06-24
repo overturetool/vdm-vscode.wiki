@@ -9,7 +9,7 @@ The interface and functionality of the log viewer closely resembles that of the 
 The usage of the log viewer tool is detailed by the following GIF and its accompanying usage description.
 
 # Settings
-By default the log viewer utilises colours from the current theme of the editor and elements in the log viewer are scaled relative to the current font size of the editor. This behaviour can be changed by the settings outlined below:
+By default the log viewer utilises colours from the current theme of the editor and elements in the log viewer are scaled relative to the current font size of the editor. This behaviour can be changed by the settings outlined below. The font family always follows that of the editor.
 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
