@@ -6,7 +6,7 @@
 - `vdm-vscode.coverage.UseHeatmapColouring`: If enabled then the number of hits (larger than zero) for a given code section corresponds to a brighter green. Otherwise all sections with any number of hits (larger than zero) are colored the same green.
 
 ## Real-time Log Viewer
-- `vdm-vscode.real-timeLogViewer.scaleWithFont`: If enabled the elements of the log viewer will scale relative to the current font size of the editor. Otherwise a fixed font size of 15 will be used for the relative scaling.
+- `vdm-vscode.real-timeLogViewer.scaleWithEditorFont`: If enabled the elements of the log viewer will scale relative to the current font size of the editor. Otherwise a fixed font size of 15 will be used for the relative scaling.
 - `vdm-vscode.real-timeLogViewer.matchTheme`: If enabled colours of the log viewer will be from the current theme of the editor. Otherwise predefined colours will be used.
 - `vdm-vscode.real-timeLogViewer.fontSize`: Font size to use for the relative scaling of elements in the diagram. Only used if _Scale With Font_ is disabled.
 
