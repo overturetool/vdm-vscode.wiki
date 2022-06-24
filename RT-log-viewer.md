@@ -22,3 +22,4 @@ The settings can be found at **Settings > Extensions > VDM VSCode > Other**.
 # Known issues
 Due to size limitations of the underlying HTML canvas used for the diagrams found in the log viewer, it is possible that all events for a given time frame cannot be displayed.
 This can happen if either a large enough amount of objects are active on a single CPU for a single time frame or a large enough amount of events are present for a single time frame.
+Reducing the font size used for the scaling of elements in the log viewer might make it possible to fit all the events.
