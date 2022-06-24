@@ -13,8 +13,9 @@ By default the log viewer utilises colours from the current theme of the editor 
 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
-| Scale With Font | **Enabled:** The size of the elements of the log viewer are scaled relative to the current font size of the editor. **Disabled:** The size of the elements of the log viewer are scaled relative to a fixed font size of 15. | Enabled (true) |
+| Scale With Font | **Enabled:** The size of the elements of the log viewer are scaled relative to the current font size of the editor. **Disabled:** The size of the elements of the log viewer are scaled relative to the font size defined by the 'Font Size' setting for the log viewer. | Enabled (true) |
 | Match Theme | **Enabled:** The colours utilised by the log viewer are from the current theme of the editor. **Disabled:** Predefined colours will be utilised by the log viewer. | Enabled (true) |
+| Font Size | Defines the font size to be used for the relative scaling of the elements in the log viewer if the setting 'Scale With Font' is disabled|
 
 The settings can be found at **Settings > Extensions > VDM VSCode > Other**.
 
