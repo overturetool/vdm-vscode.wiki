@@ -14,6 +14,7 @@
 * [Import of VDM libraries](Usage-GIFs#Import-of-VDM-libraries)
 * [Remote Control](Usage-GIFs#Remote-Control)
 * [Snippets](Usage-GIFs#Snippets)
+* [Log Viewer](Usage-GIFs#log-viewer)
 
 # Syntax Highlighting
 VDM keywords are automatically highlighted.
@@ -77,3 +78,6 @@ You can use the remote control option by adding a new configuration and selectin
 You can press CTRL+space after typing the first few characters of a known VDM construct and Overture will offer its auto-completion.
 a proposal.
 <br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/snippets.gif" width="1000">
+
+# Real Time Log Viewer
+<br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/log_viewer.gif" width="1000">
