@@ -14,7 +14,7 @@
 * [Import of VDM libraries](Usage-GIFs#Import-of-VDM-libraries)
 * [Remote Control](Usage-GIFs#Remote-Control)
 * [Snippets](Usage-GIFs#Snippets)
-* [Log Viewer](Usage-GIFs#log-viewer)
+* [Log Viewer](Usage-GIFs#real-time-log-viewer)
 
 # Syntax Highlighting
 VDM keywords are automatically highlighted.
