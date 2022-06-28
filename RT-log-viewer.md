@@ -20,6 +20,8 @@ By default the log viewer utilises colours from the current theme of the editor 
 The settings can be found at **Settings > Extensions > VDM VSCode > Other**.
 
 # Known issues
+On Linux the prompt asking to open the log file in the log viewer might freeze. If this happens the user should instead use the command `VDM: Open real-time log in log viewer` accessed through the command palette.
+
 Due to size limitations of the underlying HTML canvas used for the diagrams found in the log viewer, it is possible that all events for a given time frame cannot be displayed.
 This can happen if either a large enough amount of objects are active on a single CPU for a single time frame or a large enough amount of events are present for a single time frame.
 
