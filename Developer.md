@@ -90,7 +90,7 @@ When adding new client features that use the SLSP protocol, please follow the so
 | Dependency graph generation        | X        | X               |
 | VDM to Isabelle                    |          | (x)             |
 | VDM Example Import                 | X        | X               |
-| Real-time log viewer for VDM-RT    | X        |                 |
+| Real-time log viewer for VDM-RT    | X        | X               |
 | Launch in VDMTools                 | X        | X               |
 | FMU wrapper                        | X        |                 |
 | VDM to C                           | (x)      |                 |
