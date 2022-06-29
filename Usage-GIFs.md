@@ -82,5 +82,5 @@ a proposal.
 # Real Time Log Viewer
 Opening a `.rtlog` file from a VDM-RT project will show a prompt asking if the log file should be viewed in the log viewer.
 The log viewer shows an architecture overview, an execution overview, a number of CPU overviews (one for each deployed CPU) and a diagram legend overview.
-The diagram in the execution overview and CPU overview(s) can be navigated in time by either choosing a start time or by the up and down arrows which will increase or decrease the current start time.
+The diagram in the execution overview and CPU overview(s) can be navigated in time by either choosing a start time or by the up and down arrows which will decrease or increase the current start time.
 <br><br> <img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/gifs/log_viewer.gif" width="1000">
