@@ -7,6 +7,20 @@ If a log file of the type `.rtlog` is opened a prompt will appear asking if the 
 # Utilising the Log Viewer
 The interface and functionality of the log viewer closely resembles that of the log viewer tool found in Overture.
 The usage of the log viewer tool is detailed by the following [GIF and its accompanying usage description](Usage-GIFs#real-time-log-viewer).
+The following overviews are presented in the log viewer: architecture, execution a number of CPU views (one for each deployed CPU) and a diagram legend.
+
+### Architecture overview
+This view shows a diagram of the deployed CPU's and BUS'es and how they are connected.
+
+### Execution overview
+This view shows a diagram of the execution events for each of the deployed CPU's and BUS'es for each timespan between the given start time and end time.
+In addition if any validation conjecture violations are found these are displayed in a table below the diagram. It is possible to navigate to the conjecture by double clicking on the `src time` or `dest time` in the table.
+
+### CPU overview
+The CPU view shows a diagram of the events of the concrete objects deployed on a given CPU for each timespan between the given start time and end time.
+
+### Diagram legend
+Shows the legend for the execution and CPU diagrams.
 
 # Settings
 By default the log viewer utilises colours from the current theme of the editor and elements in the log viewer are scaled relative to the current font size of the editor. This behaviour can be changed by the settings outlined below. The font family always follows that of the editor.
