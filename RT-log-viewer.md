@@ -7,7 +7,7 @@ If a log file of the type `.rtlog` is opened a prompt will appear asking if the 
 # Utilising the Log Viewer
 The interface and functionality of the log viewer closely resembles that of the log viewer tool found in Overture.
 The usage of the log viewer tool is detailed by the following [GIF and its accompanying usage description](Usage-GIFs#real-time-log-viewer).
-The following overviews are presented in the log viewer: architecture, execution a number of CPU views (one for each deployed CPU) and a diagram legend.
+The following overviews are presented in the log viewer: architecture, execution, a number of CPU views (one for each deployed CPU) and a diagram legend.
 
 ### Architecture overview
 This view shows a diagram of the deployed CPU's and BUS'es and how they are connected.
