@@ -42,9 +42,11 @@ This is easily done via the `File` menu using the option `Open Folder`, though y
 
 Although you can work with individual projects, with one project open at a time, it is often most convenient to have a collection of related projects available while Visual Studio Code is open. Such a collection of projects is called a "workspace".
 
-Internally, if you work with individual projects, Visual Studio Code uses an implicit workspace that just contains the one project that you have open. To create your own explicit workspace, you can save this implicit workspace and then add more projects to it. To create a workspace therefore, you would choose the `Save Workspace As...` option from the `File` menu. This will offer to create a file called `Example-code.workspace` located at the top level of the project you have open. **This may not be an ideal location**, and you should consider saving the workspace file in a different location, typically at the folder level above all of your projects, though the workspace can be saved anywhere.
+Internally, if you work with individual projects, Visual Studio Code uses an implicit workspace that just contains the one project that you have open. To create your own explicit workspace, you can save this implicit workspace and then add more projects to it. To create a workspace therefore, you would choose the `Save Workspace As...` option from the `File` menu. This will offer to create a file called `Example-code.workspace` located at the top level of the project you have open. **This may not be an ideal location or workspace name**, and you should consider saving the workspace file in a different location, typically at the folder level above all of your projects, though the workspace can be saved anywhere.
 
-After creating a workspace, it is best to close and re-open Visual Studio Code. You will then see the following:
+Alternatively, you can create an empty workspace file by closing all folders and using the `Save Workspace As...` option.
+
+After creating a workspace, it is best to close and re-open Visual Studio Code. In this example, we have called the workspace file "Examples-code.workspace":
 
 ![ExampleWorkspace](https://github.com/overturetool/vdm-vscode/wiki/images/ExampleWorkspace.png)
 
@@ -72,3 +74,5 @@ It may be helpful to look at the `Examples.code-workspace` file, which is a simp
 Note that these filenames are relative to the location of the workspace file, so if you want to move your work, remember to keep the relative locations the same, or edit the workspace file to use absolute folder names.
 
 The projects within a workspace **are not related to each other in any way**, so you cannot (for example) import functions or data types into your project from another project in your workspace. Workspaces are just a convenience for working with multiple separate projects.
+
+After you have created a workspace, Visual Studio Code will open that workspace if you click on the `*.code-workspace` file to launch the tool. Alternatively, you can open/close workspaces explicitly via the `File` menu's `Open Workspace from File...` and `Close Workspace` options.
