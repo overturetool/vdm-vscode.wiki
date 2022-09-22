@@ -38,6 +38,18 @@ Since the tool remembers the last project you worked with, there has to be a way
 
 This is easily done via the `File` menu using the option `Open Folder`, though you can also use the `Close Folder` menu option, which will then show the original "Open Folder" dialog discussed above.
 
+## Importing a VDM Example Project
+
+VDM VSCode is supplied with many example projects, in all dialects, that can be imported. The import process is either initiated via the "Import VDM Example" button in the Explorer view when no folders are open; or via the Explorer right-click context menu when a VDM project is open.
+
+The first choice is to select the dialect of example you want. The choices are VDMSL, VDMPP and VDMRT. Then a list of examples in your chosen dialect will be shown. Tick the box of the project that you want to import:
+
+![ImportExample](https://github.com/overturetool/vdm-vscode/wiki/images/ImportExample.png)
+
+After this, your operating system's open file dialog will be shown. This is to select the **parent folder** into which the imported project will be copied. The projects themselves already have folder names, and are created below this parent folder. The imported project will then be available to use:
+
+![ImportedAlarmSL](https://github.com/overturetool/vdm-vscode/wiki/images/ImportedAlarmSL.png)
+
 # Adding Projects to a Workspace
 
 Although you can work with individual projects, with one project open at a time, it is convenient to have a collection of related projects available while Visual Studio Code is open. Such a collection of projects is called a "workspace".
@@ -55,6 +67,8 @@ Note that there is a new level in the Explorer display, showing "EXAMPLES (WORKS
 ![ExampleWorkspace2](https://github.com/overturetool/vdm-vscode/wiki/images/ExampleWorkspace2.png)
 
 There are now two project folders listed within the workspace.
+
+Projects can also be imported into a workspace using `Import VDM Example` from the right-click context menu of the Explorer. Multiple projects can be selected for import into a workspace in one go.
 
 It may be helpful to look at the `Examples.code-workspace` file, which is a simple JSON file:
 
