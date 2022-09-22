@@ -5,7 +5,7 @@ The VDM language support is provided by the server as an implementation of [VDMJ
 As a result of using the protocols, the server can be reused for any clients that support the protocols, and vice versa. 
 Below is an overview of the components in the extension architecture:
 
-<img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/diagrams/ExtensionArchitecture.svg" width="800">
+<img src="images/ExtensionArchitecture.svg" width="800">
 
 Short description of the components:
 - VS Code Components
@@ -29,7 +29,7 @@ This is to mimic the way VS Code implements UI elements where you can implement 
 Below you see a class diagram for the Proof Obligation Generation feature.
 This is used to describe the design, which is also used in the other features.
 
-<img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/diagrams/POGFeatureClassDiagram.svg" width="800">
+<img src="images/POGFeatureClassDiagram.svg" width="800">
 
 For several of the classes, only the functions that are mainly used are included in the class description.
 

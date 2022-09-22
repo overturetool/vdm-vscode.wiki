@@ -23,7 +23,7 @@ These different levels of reuse eliminate the need for designing a lot of the es
 # Methodology
 The process of supporting a specification language in a given IDE by leveraging the SLSP protocol can be divided into four overall steps as illustrated in the figure below.
 
-<img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/diagrams/SLSPMethodology.svg" width="800">
+<img src="images/SLSPMethodology.svg" width="800">
 
 The processes depicted in the figure can be completed in parallel if no existing IDE and server support are available. Alternatively, only the process for the missing implementation must be completed. Following is a description of each of the steps involved in the process for the IDE:
 1. As the SLSP protocol extends the existing LSP protocol, the IDE needs to support the core elements of the LSP protocol. That is, the messaging infrastructure, basic messages, types and document synchronisation mechanisms. Furthermore, if language features that are supported by the LSP protocol are needed, e.g., type-checking and syntax-checking, parts of the protocol-specific to these features also need to be implemented. Thus, it is beneficial to consider an IDE that has native support for the LSP protocol, as this can reduce the implementation effort.
@@ -40,4 +40,4 @@ The support for a specification language furthermore relies on a language server
 As is evident from the process of implementing protocol support in a server, it is entirely possible to have a language server that only exposes features specific to specification languages, e.g., POG and CT, using the SLSP protocol. However, the adequacy of such a server implementation is questionable, as editor related features are highly relevant in a proper IDE.
 
 # Protocol Outline
-See [here](https://github.com/jonaskrask/vdm-vscode/wiki/Specification-Language-Server-Protocol-Outline) for the full outline of the SLSP protocol.
+See [here](Specification-Language-Server-Protocol-Outline) for the full outline of the SLSP protocol.

@@ -9,4 +9,4 @@ A new configuration with the use of a remote controller can be started by right-
 A launch configuration will be created with the remoteControl option. 
 And you simply have to write the full package/class name of the Remote Control, e.g. `com.foo.bar.GUI`.
 
-See [here](https://github.com/jonaskrask/vdm-vscode/wiki/VDM-Values-in-Java) for a guide on how to use VDM values in Java.
+See [here](VDM-Values-in-Java) for a guide on how to use VDM values in Java.

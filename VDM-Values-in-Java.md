@@ -11,7 +11,7 @@ Generally, the name of the `Value` subclass for a VDM type is on the form `<name
 
 The following sections describe how to obtain Java values from a `Value` object, and how to create `Value` objects from basic Java values (or iteratively from other values).
 
-<img src="https://github.com/jonaskrask/vdm-vscode/raw/development/documentation/screenshots/ValueTypeHierarchy.png">
+<img src="images/ValueTypeHierarchy.png">
 
 
 ## Primitive Values

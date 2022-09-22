@@ -3,7 +3,7 @@ The idea is to make sure that the development style stays consistent with time a
 This is not set in stone and you are more than welcome to suggest changes, the important part is that everyone is aware of the changes.
 
 # License
-For the VDM VS Code project, we use the [GNU General Public License v3.0](https://github.com/jonaskrask/vdm-vscode/blob/development/LICENSE).
+For the VDM VS Code project, we use the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 Thus, when creating a new file remember to include the SPDX License Identifier at the top of the file, like: 
 ~~~
 // SPDX-License-Identifier: GPL-3.0-or-later
@@ -43,11 +43,11 @@ Therefore, protocol types and messages should be independent of the language, su
 It takes careful consideration to not make the protocol VDM specific, but this is important as the SLSP protocol is meant as a step towards a unified protocol for all specification languages. 
 More information on this can be found in our papers: [Visual Studio Code VDM Support](https://www.researchgate.net/publication/346680627_Visual_Studio_Code_VDM_Support) and [The Specification Language Server Protocol: A Proposal for Standardised LSP Extensions](https://www.researchgate.net/publication/353220633_The_Specification_Language_Server_Protocol_A_Proposal_for_Standardised_LSP_Extensions).
 
-When adding new client features that use the SLSP protocol, please follow the software design described in the [design section](https://github.com/jonaskrask/vdm-vscode/wiki/Design#slsp-client-features).
+When adding new client features that use the SLSP protocol, please follow the software design described in the [design section](Design#slsp-client-features).
 
 # Release Checklist
 1. Update VDMJ jars based on the `master` branch. Write to Nick to make sure that everything has been merged into `master`.
-1. Check that the wiki is up-to-date (remember to update [Usage GIFs](https://github.com/jonaskrask/vdm-vscode/wiki/Usage-GIFs) and [Settings](https://github.com/jonaskrask/vdm-vscode/wiki/Settings))
+1. Check that the wiki is up-to-date (remember to update [Usage GIFs](Usage-GIFs) and [Settings](Settings))
 1. Bump version number in `package.json`
 1. Update `CHANGELOG.md`
    1. Add changes to the client from closed issues/developments
