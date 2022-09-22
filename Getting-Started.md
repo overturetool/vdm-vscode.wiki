@@ -22,7 +22,7 @@ VDM VSCode offers a complete set of features to enable you to develop and test V
   - [Code Completion](Editor-Features#Code-Completion)
 * [Including Libraries](Including-Libraries)
 * [Changing Settings](Settings)
-* [Debugging](Interpretation-and-Debugging)
+* [Interpretation and Debugging](Interpretation-and-Debugging)
 * [Coverage Reporting](Coverage)
 * [Proof Obligation Generation](Proof-Obligation-Generation)
 * [Combinatorial Testing](Combinatorial-Testing)
