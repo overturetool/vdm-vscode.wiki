@@ -4,7 +4,7 @@
   - [Requirements](Getting-Started#Requirements)
   - [Installation](Getting-Started#Installation)
   - [Creating New Projects and Workspaces](Getting-Started#Creating-New-Projects-and-Workspaces)
-  - [Developing VDM Specifications](Developing-VDM-Specifications)
+  - [Developing VDM Specifications](Getting-Started#Developing-VDM-Specifications)
 - [Animated Usage Examples](Usage-GIFs)
 - [Settings](Settings)
 - [Editor Features](Editor-Features)
