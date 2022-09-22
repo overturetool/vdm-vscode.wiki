@@ -5,7 +5,7 @@ The VDM language support is provided by the server as an implementation of [VDMJ
 As a result of using the protocols, the server can be reused for any clients that support the protocols, and vice versa. 
 Below is an overview of the components in the extension architecture:
 
-[Architecture](images/ExtensionArchitecture.svg)
+<img src="images/ExtensionArchitecture.svg" width="800">
 
 Short description of the components:
 - VS Code Components
