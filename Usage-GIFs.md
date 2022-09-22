@@ -1,4 +1,4 @@
-# Content
+# Animated Usage Examples
 * [Syntax Highlighting](Usage-GIFs#Syntax-Highlighting)
 * [Syntax- and Type-checking](Usage-GIFs#Syntax--and-Type-checking)
 * [Smart Navigation](Usage-GIFs#Smart-Navigation)
