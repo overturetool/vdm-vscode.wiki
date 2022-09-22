@@ -87,7 +87,7 @@ It may be helpful to look at the `Examples.code-workspace` file, which is a simp
 ```
 Note that these filenames are relative to the location of the workspace file, so if you want to move your work, remember to keep the relative locations the same, or edit the workspace file to use absolute folder names.
 
-The projects within a workspace **are not related to each other in any way**, so you cannot (for example) import functions or data types into your project from another project in your workspace. Workspaces are just a convenience for working with multiple separate projects, so for example, you can have files open from multiple projects at the same time.
+The projects within a workspace **are not related to each other in any way**, so you cannot (for example) import functions or data types into your project from another project in your workspace. Workspaces are just a convenience for working with multiple separate projects. You can have files open from multiple projects at the same time and a workspace can contain projects in different VDM dialects.
 
-After you have created a workspace, Visual Studio Code will open that workspace if you click on the `*.code-workspace` file to launch the tool. Alternatively, you can open/close workspaces explicitly via the `File` menu's `Open Workspace from File...` and `Close Workspace` options. For convenience, the most recently opened folders and workspaces are available on the `File`, `Open Recent...` menu.
+If you are working with a workspace, Visual Studio Code will re-open that workspace when it is next started. It will also open the workspace if you click on the `*.code-workspace` file to launch the tool. Alternatively, you can open/close workspaces explicitly via the `File` menu's `Open Workspace from File...` and `Close Workspace` options. For convenience, the most recently opened folders and workspaces are available on the `File`, `Open Recent...` menu.
 
