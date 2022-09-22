@@ -3,6 +3,7 @@
 - [Getting Started](Getting-Started)
   - [Requirements](Getting-Started#Requirements)
   - [Installation](Getting-Started#Installation)
+  - [Creating New Projects and Workspaces](Getting-Started#Creating-New-Projects-and-Workspaces)
   - [Usage](Getting-Started#Usage)
   - [Settings](Getting-Started#Settings)
   - [Managing Projects](Getting-Started#Managing-Projects)
