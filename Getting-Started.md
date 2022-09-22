@@ -32,13 +32,5 @@ VDM VSCode offers a complete set of features to enable you to develop and test V
   * [Word](Translation#Translate-to-Word)
   * [Java](Code-Generation#Java-Code-Generation)
 
-[Click here](Usage-GIFs) for an overview of how to use the features of the extension.
+See these [animated usage examples](Usage-GIFs) for an overview of how to use some features of the extension.
 Or see the respective pages for each of the features.
-
-# Web Extension
-For now, only the following limited feature set is available in the web version of the extension:
-
-* Syntax Highlighting
-* Snippets
-
-Thus, most feature contributions relate to the desktop version of the extension.
