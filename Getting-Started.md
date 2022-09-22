@@ -1,4 +1,5 @@
 # Requirements
+-   An operating system that supports Visual Studio Code (Windows 8, 10, 11; various Linux systems; MacOS 10.11+)
 -   [Visual Studio Code ≥ v. 1.49.0](https://code.visualstudio.com/download) (To use the latest version of the extension you will usually need the latest version of Visual Studio Code too)
 -   [Java ≥ v. 11](https://adoptopenjdk.net/) (You **MUST** have Java installed on your system. Without Java, the VDM extension will install **but it will not function at all**).
 
