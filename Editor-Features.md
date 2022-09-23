@@ -25,6 +25,11 @@ Multiple actions exist for navigating to the definition of a given identifier in
 
 ![References](images/SymbolReferences.png)
 
+# Outline Navigation
+An outline view of the currently open file can be enabled by right-clicking on the Explorer view title and ticking `Outline`. This shows the current module or class, and within that the function/operation/type etc. definitions. Clicking on a definition will navigate to that definition's source in the editor window. A "breadcrumb" view is also presented along the top of the editor window, showing the project, file, module, definition that is currently highlighted. This can also be used to navigate around your project or workspace.
+
+![Outline view](images/OutlineView.png)
+
 # Code Completion
 A limit level of code completion is available in the extension, where the available classes, types, operations, etc. is presented when typing in the editor.
 Since VDMJ does not have an incremental compiler we are only able to refresh the available completion items on save.
