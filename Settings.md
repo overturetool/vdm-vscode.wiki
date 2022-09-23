@@ -1,3 +1,9 @@
+Visual Studio Code provides many configurable settings that allow you to fine-tune the behaviour of the tool and its extensions. This page describes the settings that are available for the VDM VSCode extension. Most settings have sensible default values and for normal usage they do not need to be changed.
+
+Settings can be changed by using the cog wheel icon at the bottom right of the UI on the activity bar, and selecting `Settings` (or by typing CTRL+,). The settings UI can be filtered; entering "vdm-vscode" will filter out the settings for the VDM VSCode extension. Note that settings can be stored by `User` (i.e. they apply to all projects opened by the current user), by `Workspace` (i.e. they apply to all projects within a workspace, regardless of user), or by `Folder` (i.e. they apply specifically to one project, regardless of the workspace or user). More specific settings override more general ones (i.e. a Folder setting overrides a Workspace setting, which overrides a User setting).
+
+![Settings](images/Settings.png)
+
 ## Combinatorial Testing
 - `vdm-vscode.combinatorialTesting.groupSize`: Determine the maximum group size for test groups in the Combinatorial Testing View.
 
