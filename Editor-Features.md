@@ -12,15 +12,18 @@ Syntax checking is carried out continuously as source files are changed (even be
 
 # Snippets
 VS Code snippets can be particularly useful when you are new to writing VDM models. 
-If you press CTRL+space after typing the first few characters of a snippet name, VS Code may offer a proposal. 
-For example, if you type `fun` followed by `CTRL+space`, the IDE will propose the use of an implicit or explicit function template. If you select a template using the cursor keys, a further `CTRL+space` will display the content of the snippet.
+If you press `CTRL+space` after typing the first few characters of a snippet name, VS Code may offer a proposal. 
+For example, if you type `fun` followed by `CTRL+space`, the IDE will propose the use of an implicit or explicit function template. If you select a template using the cursor keys, a further `CTRL+space` will display the content of the snippet. Note that the editor may also offer symbols to insert, based on the content of your specification. Symbol completions have an "abc" icon, whereas code snippets have a box icon.
+
 The IDE includes several templates: cases, quantifications, functions (explicit/implicit), operations (explicit/implicit) and many more. 
-The use of templates makes it much easier for users to create models, even if they are not deeply familiar with the VDM syntax.
+The use of templates makes it much easier for users to create models, even if they are not deeply familiar with the VDM syntax. However, note that these completions are not context sensitive, so you can be offered completions that are not legal at the given position in the source.
 
 ![Snippets](images/CodeSnippets.png)
 
 # Smart Navigation
-Multiple actions exist for navigating to the definition of a given identifier in a specification: Ctrl + click, the right-click context menu or pressing F12 while hovering on the identifier.
+Multiple actions exist for navigating to the definition of a given identifier in a specification: Ctrl + click, the right-click context menu or pressing `F12` while hovering on the identifier. If you press `F12` twice, the editor will highlight all occurrences of the symbol (or if there is only one, it will navigate to it). Occurrences can also be shown via `SHIFT-F12`.
+
+![References](images/References.png)
 
 # Code Completion
 A limit level of code completion is available in the extension, where the available classes, types, operations, etc. is presented when typing in the editor.
