@@ -23,7 +23,7 @@ The use of templates makes it much easier for users to create models, even if th
 # Smart Navigation
 Multiple actions exist for navigating to the definition of a given identifier in a specification: Ctrl + click, the right-click context menu or pressing `F12` while hovering on the identifier. If you press `F12` twice, the editor will highlight all occurrences of the symbol (or if there is only one, it will navigate to it). Occurrences can also be shown via `SHIFT-F12`.
 
-![References](images/References.png)
+![References](images/SymbolReferences.png)
 
 # Code Completion
 A limit level of code completion is available in the extension, where the available classes, types, operations, etc. is presented when typing in the editor.
