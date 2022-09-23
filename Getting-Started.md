@@ -4,7 +4,9 @@
 - [Java ≥ v. 11](https://adoptopenjdk.net/) (You **MUST** have Java installed on your system. Without Java, **the VDM extension will install but it will not function at all**).
 
 # Installation
-Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=overturetool.vdm-vscode), or type `@id:overturetool.vdm-vscode` or simply `vdm` in the Extensions view Search box select VDM VSCode. See the [official documentation](https://code.visualstudio.com/docs/editor/extension-marketplace) for more details.
+Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=overturetool.vdm-vscode), or type `@id:overturetool.vdm-vscode` or simply `vdm` in the Extensions view Search box. See the [official marketplace documentation](https://code.visualstudio.com/docs/editor/extension-marketplace) for more details.
+
+![Installation](images/Installation.png)
 
 # Creating New Projects and Workspaces
 After installation, you can start creating new projects and organising them into workspaces of related projects. You can also import projects from a large number of examples distributed with the VDM VSCode extension.
