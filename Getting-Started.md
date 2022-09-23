@@ -1,10 +1,13 @@
 # System Requirements
+
+In order to install and use Visual Studio Code and the VDM VSCode extension, you must have the following:
+
 - An operating system that supports Visual Studio Code (Windows 8, 10, 11; various Linux systems; MacOS 10.11+)
 - [Visual Studio Code ≥ v. 1.49.0](https://code.visualstudio.com/download) (To use the latest version of the extension you will usually need the latest version of Visual Studio Code too)
-- [Java ≥ v. 11](https://adoptopenjdk.net/) (You **MUST** have Java installed on your system. Without Java, **the VDM extension will install but it will not function at all**).
+- [Java ≥ v. 11](https://adoptopenjdk.net/) (You **MUST** have Java installed on your system. **Without Java, the VDM extension will install but it will not function at all**).
 
 # Installation
-Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=overturetool.vdm-vscode), or type "@id:overturetool.vdm-vscode" or simply "vdm vscode" in the Extensions view Search box. See the [official marketplace documentation](https://code.visualstudio.com/docs/editor/extension-marketplace) for more details.
+Installing VDM VSCode is simple. You can find it in [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=overturetool.vdm-vscode), or type "@id:overturetool.vdm-vscode" or "vdm-vscode" in the Extensions view search box. See the [official marketplace documentation](https://code.visualstudio.com/docs/editor/extension-marketplace) for more details.
 
 ![Installation](images/Installation.png)
 
