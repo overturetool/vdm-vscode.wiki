@@ -1,10 +1,13 @@
-VDM VSCode is an extension for [Visual Studio Code](https://code.visualstudio.com/), aiming to provide all-in-one features and utilities for all the VDM dialects (SL, PP, and RT) in Visual Studio Code.
+VDM VSCode is an extension for [Visual Studio Code](https://code.visualstudio.com/), which provides a complete environment for the development and testing of VDM specifications.
 
-This project won't be successful without contributions from the community, especially the current and past key contributors:
+This wiki provides an overview of the extension's features and a guide to how to perform the most common development tasks. We recommend that new users start with the [Getting-Started](Getting-Started) page, which describes how to install the extension and work with VDM projects.
+
+The project has been made possible by many contributions from the VDM community, most notably:
 
 * Jonas K. Rask [@jonaskrask](https://github.com/jonaskrask)
 * Frederik P. Madsen [@FrederikPM](https://github.com/FrederikPM)
 * Nick Battle [@nickbattle](https://github.com/nickbattle)
 * Hugo D. Macedo [@idhugoid](https://github.com/idhugoid)
+* Leo Freitas [@leouk](https://github.com/leouk)
 
 Thank you so much!
