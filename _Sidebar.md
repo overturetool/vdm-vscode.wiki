@@ -1,7 +1,7 @@
 # Table of Contents
 - [Home](Home)
 - [Getting Started](Getting-Started)
-  - [Requirements](Getting-Started#Requirements)
+  - [Requirements](Getting-Started#System-Requirements)
   - [Installation](Getting-Started#Installation)
   - [Creating New Projects and Workspaces](Getting-Started#Creating-New-Projects-and-Workspaces)
   - [Developing VDM Specifications](Getting-Started#Developing-VDM-Specifications)
