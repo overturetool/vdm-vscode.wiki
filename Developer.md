@@ -46,7 +46,7 @@ More information on this can be found in our papers: [Visual Studio Code VDM Sup
 When adding new client features that use the SLSP protocol, please follow the software design described in the [design section](Design#slsp-client-features).
 
 # Release Checklist
-1. Update VDMJ jars based on the `master` branch. Write to Nick to make sure that everything has been merged into `master`.
+1. Update VDMJ jars based on the `master` and `highprecision` branches. Write to Nick to make sure that everything has been merged.
 1. Check that the wiki is up-to-date (remember to update [Usage GIFs](Usage-GIFs) and [Settings](Settings))
 1. Bump version number in `package.json`
 1. Update `CHANGELOG.md`
