@@ -1,5 +1,5 @@
 # Table of Contents
-- [Home](The-VDM-VSCode-Wiki)
+- [Home](Home)
 - [Getting Started](Getting-Started)
   - [Requirements](Getting-Started#Requirements)
   - [Installation](Getting-Started#Installation)
