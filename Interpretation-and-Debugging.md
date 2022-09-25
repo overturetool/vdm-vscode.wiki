@@ -115,3 +115,9 @@ Following is an example of the settings entry with all sub-entries:
   "precision": 100
 }
 ~~~
+You can also set select `vdmj.properties` entries using a "properties" field. For example:
+~~~
+"properties": {
+  "vdmj.in.powerset_limit": 30
+}
+~~~
