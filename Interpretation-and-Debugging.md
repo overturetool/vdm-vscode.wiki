@@ -3,11 +3,13 @@ As long as you use the executable subset of VDM, you can test your specification
 
 ![Debugging Start](images/DebuggingStart.png)
 
-The first part of the dialog does not apply to VDM (you cannot open and run an individual VDM source file). But if you click the `Run and Debug` button, an new debug console session will be opened with the language server. The console should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu.
+The first part of the dialog does not apply to VDM (you cannot open and run an individual VDM source file). But if you click the `Run and Debug` button, a new debug console session will be opened with the language server. The interactive console should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu. Commands are entered at the `>` prompt on the bottom of the screen.
 
 ![Debugging Console](images/DebuggingConsole.png)
 
 In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of an expression evaluation is returned to the console, along with an indication of how long it took.
+
+Note that the `>` prompt has command line recall, using the up-arrow key, which allows you to easily re-run commands or edit previous commands.
 
 ![Debugging Print](images/DebuggingPrint.png)
 
