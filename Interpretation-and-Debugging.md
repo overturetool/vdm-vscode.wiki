@@ -1,5 +1,5 @@
 # Starting the Interpreter
-As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this.
+As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the VDM interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this:
 
 ![Debugging Start](images/DebuggingStart.png)
 
@@ -7,11 +7,11 @@ The first part of the dialog does not apply to VDM (you cannot open and run an i
 
 ![Debugging Console](images/DebuggingConsole.png)
 
-In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of the expression evaluation is returned to the console, along with an indication of how long it took.
+In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of an expression evaluation is returned to the console, along with an indication of how long it took.
 
 ![Debugging Print](images/DebuggingPrint.png)
 
-Note that you can also see Variables, a Call Stack, Breakpoints and Watches on the left hand panel. These are for the debugger, which can be entered when a breakpoint is hit. The easiest way to set a breakpoint is to click on the Editor in the left hand "gutter" - you will see a faint red dot appear, which becomes solid when you click, and the breakpoint is then listed in the Breakpoints list on the left. If you repeat a `print` command, the evaluation will now stop when it reaches the breakpoint or a runtime exception, allowing you to look at variables, stack frames and so on.
+Note that you can also see Variables, a Call Stack, Breakpoints and Watches on the left hand panel. These are for the VDM debugger, which can be entered when a breakpoint is hit or an exception is raised. The easiest way to set a breakpoint is to click on the Editor in the left hand "gutter" - you will see a faint red dot appear, which becomes solid when you click, and the breakpoint is then listed in the Breakpoints list on the left. If you repeat a `print` command, the evaluation will now stop when it reaches the breakpoint or raises a runtime exception, allowing you to look at variables, stack frames and so on. You can also interrupt a very long-running evaluation by use the "pause" icon, which will also drop into the debugger.
 
 ![Debugging Breakpoint](images/DebuggingBreakpoint.png)
 
@@ -22,13 +22,15 @@ You can see that the top frame has an Argument of `a: 1`. There is a call stack 
 Normally, you would close an interpreter/debug session with the `quit` command (or just `q`), or you can click the red stop button.
 
 # Configuring Launches
-The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to simply want to execute a single function or operation, passing fixed argument values. In this case, you can add a configuration in a file called `launch.json`.
+The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To enable this, you can add a configuration in a file called `launch.json`.
 
-To do this, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
+There are code lenses [described below](Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
+
+To create a launch configuration, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
 
 ![Debugging Launch](images/DebuggingLaunchJSON.png)
 
-The default settings are those used to launch the console before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
+The default settings are those used to launch the console as before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
 
 ![Debugging Example](images/DebuggingLaunchExample.png)
 
