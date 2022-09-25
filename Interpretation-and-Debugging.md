@@ -36,7 +36,11 @@ This will write the `launch.json` file into the `Example/.vscode` folder, and th
 
 ![Debugging Example Menu](images/DebuggingExampleMenu.png)
 
-In general, multiple launch configurations can be created in `launch.json` and selected from this menu. The `F5` key automatically (re-)runs the last selected launch configuration (or you can use the `Run` menu).
+In general, multiple launch configurations can be created in `launch.json` and selected from this menu. The `F5` key automatically (re-)runs the last selected launch configuration (or you can use the `Run` menu). So with our "Example(5)" example above, pressing `F5` will produce the following:
+
+![DebuggingF5Execution](images/DebuggingF5Execution.png)
+
+Note that the result of the evaluation is shown immediately ("Example(5) = 123") and the session is automatically disconnected. If there were breakpoints set, `F5` would respect them and stop. Alternatively, you can run with CTRL+F5 (or use the `Run` menu) to ignore breakpoints.
 
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
