@@ -67,19 +67,19 @@ In addition to the default entries, you can add advanced entries for various set
 
 ## Default Entries
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
-- **Type**: Type of launch configuration. Should always be `"vdm"`.
-- **Request**: Request type. Should always be `"launch"`.
-- **No Debug**: An optional flag to disable debugging. If enabled (true), breakpoints etc. is disabled.
-- **Default Name**: The default module/class name to use if not specified in the command.
+- **Type**: Type of launch configuration. **Should always be `"vdm"`**.
+- **Request**: Request type. **Should always be `"launch"`**.
+- **No Debug**: An optional flag to disable debugging. If enabled (true), breakpoints etc. are disabled.
+- **Default Name**: The default module/class name to use, if not specified in the command.
 - **Command**: The command to execute in the VDMJ interpreter. If empty the interpreter console is launched.
 
-## Additional entries
+## Additional Entries
 A number of additional entries can be added to the launch configuration as needed. These are:
 - **Trace**: Enables logging of the Debug Adapter Protocol.
 - **Remote control**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
 - **Settings**: Grouping of entries described below.
 
-### The settings entry
+### The Settings Entry
 This entry is a grouping of a number of settings entries.
 
 Run-time checks that can be enabled/disabled when executing or debugging the specification (enabled by default):
@@ -89,8 +89,6 @@ can only be disabled if dynamic type checking is also disabled.
 - **Precondition checks**: Continuously check pre-conditions for all functions and operations. 
 - **Postcondition checks**: Continuously check post-conditions for all functions and operations.
 - **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
-
-Other settings:
 - **Precision**: Sets the precision level if using high precision (ignored for regular precision).
 - **Enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
 
@@ -106,9 +104,11 @@ Following is an example of the settings entry with all sub-entries:
   "precision": 100
 }
 ~~~
-You can also set select `vdmj.properties` entries using a "properties" field. For example:
+### The Properties Entry
+You can also set select `vdmj.properties` entries using a "properties" field in a launch configuration. These just apply to the launch, so only a few VDMJ properties make any difference, but you can usefully set some properties in the `vdmj.in`, `vdmj.scheduler` and `vdmj.rt` groups. For example, the following will allow powersets to be calculated for sets with up to 40 elements (the default is 30).
 ~~~
 "properties": {
-  "vdmj.in.powerset_limit": 30
+  "vdmj.in.powerset_limit": 40
 }
 ~~~
+You can find out more about VDMJ properties [here](Changing-VDMJ-Properties).
