@@ -3,6 +3,22 @@ As long as you use the executable subset of VDM, you can test your specification
 
 ![Debugging Start](images/DebuggingStart.png)
 
+The first part of the dialog does not apply to VDM (you cannot "open and run" an individual source file). If you click the `Run and Debug` button, and new debug console session will be opened with the language server. This should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu.
+
+![Debugging Console](images/DebuggingConsole.png)
+
+In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of the expression evaluation is returned to the console, along with an indication of how long it took.
+
+![Debugging Print](images/DebuggingPrint.png)
+
+Note that you can also see Variables, a Call Stack, Breakpoints and Watches on the left hand panel. These are for the debugger, which can be entered when a breakpoint is hit. The easiest way to set a breakpoint is to click on the Editor in the left hand "gutter" - you will see a faint red dot appear, which becomes solid when you click, and the breakpoint is then listed in the Breakpoints list on the left. If you repeat a `print` command, the evaluation will now stop when it reaches the breakpoint or a runtime exception, allowing you to look at variables, stack frames and so on.
+
+![Debugging Breakpoint](images/DebuggingBreakpoint.png)
+
+You can see that the top frame has an Argument of `a: 1`. There is a call stack that shows the execution is stopped at a breakpoint, and there are five recursive `example` frames with a `module scope` at the bottom. At the top right of the screen, there are four icons that allow you to continue, step over, step into or step out of a function/operation; there are also two icons that allow you to restart or stop the whole debugging session.
+
+**NOTE: It is best to use the `continue` button, if possible, to terminate execution at a breakpoint or exception. You can use the stop button, but Visual Studio Code is confused, because this does not stop the whole debugging session if you are at a breakpoint or exception.**
+
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
 These are shown above their respective definitions.
