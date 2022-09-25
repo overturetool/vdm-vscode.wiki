@@ -1,9 +1,9 @@
 # Starting the Interpreter
-As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the interpreter, click on the `Run & Debug` icon on the activity bar (or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this.
+As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this.
 
 ![Debugging Start](images/DebuggingStart.png)
 
-The first part of the dialog does not apply to VDM (you cannot "open and run" an individual source file). If you click the `Run and Debug` button, and new debug console session will be opened with the language server. This should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu.
+The first part of the dialog does not apply to VDM (you cannot open and run an individual VDM source file). But if you click the `Run and Debug` button, an new debug console session will be opened with the language server. The console should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu.
 
 ![Debugging Console](images/DebuggingConsole.png)
 
@@ -17,11 +17,30 @@ Note that you can also see Variables, a Call Stack, Breakpoints and Watches on t
 
 You can see that the top frame has an Argument of `a: 1`. There is a call stack that shows the execution is stopped at a breakpoint, and there are five recursive `example` frames with a `module scope` at the bottom. At the top right of the screen, there are four icons that allow you to continue, step over, step into or step out of a function/operation; there are also two icons that allow you to restart or stop the whole debugging session.
 
-**NOTE: It is best to use the `continue` button, if possible, to terminate execution at a breakpoint or exception. You can use the stop button, but Visual Studio Code is confused, because this does not stop the whole debugging session if you are at a breakpoint or exception.**
+**NOTE: It is best to use the `continue` button, if possible, to terminate execution at a breakpoint or exception. You can use the stop button, but Visual Studio Code gets confused, because this does not stop the whole debugging session if you are at a breakpoint or exception.**
+
+Normally, you would close an interpreter/debug session with the `quit` command (or just `q`), or you can click the red stop button.
+
+# Configuring Launches
+The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to simply want to execute a single function or operation, passing fixed argument values. In this case, you can add a configuration in a file called `launch.json`.
+
+To do this, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
+
+![Debugging Launch](images/DebuggingLaunchJSON.png)
+
+The default settings are those used to launch the console before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
+
+![Debugging Example](images/DebuggingLaunchExample.png)
+
+This will write the `launch.json` file into the `Example/.vscode` folder, and that in turn will make the option appear in the drop-down menu at the top of the `Run and Debug` panel. You will also notice that the default `Run and Debug` panel no longer offers to create a `launch.json` file or run a default console. Rather, it shows the debugger views (Variables, Call Stack and so on).
+
+![Debugging Example Menu](images/DebuggingExampleMenu.png)
+
+In general, multiple launch configurations can be created in `launch.json` and selected from this menu. The `F5` key automatically (re-)runs the last selected launch configuration (or you can use the `Run` menu).
 
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
-These are shown above their respective definitions.
+These appear above their respective definitions.
 When pressing `Launch` or `Debug` a launch configuration is generated and launched immediately.
 If the operation/function has parameters you will be prompted to input these, the same applies if the class that the operation belongs to has a constructor that takes parameters. 
 
