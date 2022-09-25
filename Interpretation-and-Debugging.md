@@ -62,19 +62,10 @@ If the operation/function has parameters you will be prompted to input these, th
 
 Notice that the `name` starts with `Lens config:` if you remove this the launch configuration will not be overwritten the next time you activate a lens.
 
-# Launch Configurations
-To execute or debug a VDM model, you must first create a launch configuration. 
-You can write these yourself or use the built-in helping functions to create them.
-To do this, follow the instructions below.
+# Advanced Launch Configurations
+In addition to the default entries, you can add advanced entries for various settings and properties.
 
-1. Right-click in the active window to display the different available options
-2. Click on ‘Add VDM Run Configuration’
-3. Write your input entry point module (e.g. `Test1`)
-4. Write your input entry point function or operation (e.g. `Run()` with no arguments)
-
-Finally, you can see the newly created configuration in the file `.vscode/launch.json` with a structure similar to the lens-generated launch configuration shown above.
-
-# Default Entries
+## Default Entries
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
 - **Type**: Type of launch configuration. Should always be `"vdm"`.
 - **Request**: Request type. Should always be `"launch"`.
