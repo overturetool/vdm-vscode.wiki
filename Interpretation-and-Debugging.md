@@ -24,7 +24,7 @@ Normally, you would close an interpreter/debug session with the `quit` command (
 # Configuring Launches
 The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To enable this, you can add a configuration in a file called `launch.json`.
 
-There are code lenses [described below](Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
+There are code lenses [described below](#Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
 
 To create a launch configuration, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
 
