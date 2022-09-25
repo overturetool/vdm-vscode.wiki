@@ -1,3 +1,8 @@
+# Starting the Interpreter
+As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the interpreter, click on the `Run & Debug` icon on the activity bar (or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this.
+
+![Debugging Start](images/DebuggingStart.png)
+
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
 These are shown above their respective definitions.
