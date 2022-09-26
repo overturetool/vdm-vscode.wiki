@@ -48,7 +48,7 @@
   - [Java Code Generation](Code-Generation#Java-Code-Generation)
 - [Remote Control](Remote-Control)
 - [External File Formats](External-File-Formats)
-- [Annotations](Annotations)
+- [Annotation Output](Annotations)
 - [Using VDM Values in Java](VDM-Values-in-Java#using-vdm-values-in-java)
   - [The Value Class Hierarchy](VDM-Values-in-Java#The-Value-Class-Hierarchy)
   - [Primitive Values](VDM-Values-in-Java#Primitive-Values)
