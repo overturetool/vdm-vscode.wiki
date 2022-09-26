@@ -7,3 +7,8 @@ VDM VSCode includes support for `.doc`, `.docx` and `.odt` files, but other exte
 When a file with a supported format is found in the project, the VDM source is extracted and a separate plain file is created. The name of the extracted file will be `<original name>.<dialect>`. So for example a document called `FMI_Standard.docx` would create a plain file called `FMI_Standard.docx.vdmsl` if the project dialect was VDM-SL. These extracted files are then included in the project build and can be navigated, functions can be launched and debugged etc.
 
 When the VSCode instance is closed, the extract files will be delete, _unless they have been modified_. Once an extract has been modified, it will not be overwritten and so the changes made are safe. If the changes are subsequently edited back into the external format document, the extract file can be deleted and it will be re-created with the updated content when the project is next opened.
+
+## Extending Supported Sources
+VDMJ allows for an arbitrary format reader to be plugged into the system. The reader have to implement the interface `ExternalFormatReader`, which requires the reader to produce a `char[]` that contains the extracted source. An example of a PDF reader can be found in the [VDMJ examples project](https://github.com/nickbattle/vdmj/tree/master/examples/pdfreader).
+
+The reader can be plugged in to VDMJ by adding it to the [VDMJ property](Changing-VDMJ-Properties) `vdmj.parser.external_readers`.
