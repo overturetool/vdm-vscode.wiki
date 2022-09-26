@@ -1,6 +1,7 @@
 You can import libraries into your project by right-clicking on the project folder and selecting **VDM > Add VDM Library**.
 This displays a window with the libraries that are available.
-Some standard libraries are available per default, but you can also include your own custom libraries.
+Some standard libraries are available by default, but you can also include your own custom libraries.
+After libraries have been included, the VDM source will be added to your project in a "lib" folder.
 
 ![Add Library](images/AddLibrary.png)
 
@@ -17,10 +18,10 @@ saving and reading VDM values to/from comma separate format used by excel spread
 - **VDM Unit**: This library provides functionality for unit testing of VDM models similar to the
 well-known JUnit library
 
-All these libraries except VDM Unit are available for all VDM dialects also when a flat VDM-SL specification is used. VDM Unit is object orientation thus it cannot be used with VDM-SL.
+These libraries, except VDM Unit, are available for all VDM dialects. VDM Unit is object orientated thus it cannot be used with VDM-SL.
 
 # Custom Libraries
-A custom library is expected to be located within a jar file. It can contain one or more libraries all described by a `library.json` file located in the `META-INF` directory of the jar. To see the structure of the `library.json` file open the stdlib library jar that is included with the extension.
+A custom library is expected to be located within a jar file. It can contain one or more libraries all described by a `library.json` file located in the `META-INF` directory of the jar. To see the structure of the `library.json` file, open the stdlib library jar that is included with the extension.
 
 _Note: Dependencies can be located either in the same jar as the library or in another included library jar._
 
@@ -28,7 +29,7 @@ See [here](VDM-Values-in-Java) for a guide on how to use VDM values in Java.
 
 ## Including a custom library
 To include a custom library the path to the library jar must be added in the settings (`vdm-vscode.server.libraries.VDM-Libraries`) and the extension must be reloaded.
-It is expected that the user keeps included custom libraries consistent with their high-precision setting (`vdm-vscode.server.highPrecision`).
+It is expected that the user keeps included custom libraries consistent with the project's high-precision setting (`vdm-vscode.server.highPrecision`).
 
 # Encoding
 It is assumed that the VDM files in the library jars are UTF-8 encoded.
