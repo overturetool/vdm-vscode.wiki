@@ -56,7 +56,6 @@
   - [Other Types](VDM-Values-in-Java#Other-Types)
 - [VS Code Live Share](VS-Code-Live-Share)
   - [Restrictions](VS-Code-Live-Share#Restrictions)
-- [Extending Supported Formats](Extracting-VDM)
 - [Design](Design)
   - [Overview](Design#Overview)
   - [SLSP Client Features](Design#SLSP-Client-Features)
