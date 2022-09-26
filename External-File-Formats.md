@@ -4,7 +4,7 @@ Normally, VDM source files are simple text files in whatever default encoding yo
 
 VDM VSCode includes support for `.doc`, `.docx` and `.odt` files, but other external formats like PDF can be added via extensions.
 
-When a file with a supported format is found in the project, the VDM source is extracted and a separate plain file is created. The name of the extracted file will be `<original name>.<dialect>`. So for example a document called `FMI_Standard.docx` would create a plain file called `FMI_Standard.docx.vdmsl` if the project dialect was VDM-SL. These extracted files are then included in the project build and can be navigated, functions can be launched and debugged etc. The extracted sources will be shown as nested under the original source in the Explorer view, and the extracted source will say, `Document created from <original source> at <time>`. For example:
+When a file with a supported format is found in the project, the VDM source is extracted and a separate plain file is created. The name of the extracted file will be `<original name>.<dialect>`. So for example a document called `FMI_Standard.docx` would create a plain file called `FMI_Standard.docx.vdmsl` if the project dialect was VDM-SL. These extracted files are then included in the project build and can be navigated, functions can be launched and debugged etc. The extracted sources will be shown as nested under the original source in the Explorer view, and the extracted source will have a comment at the top saying, `Document created from <original source> at <time>`. For example:
 
 ![Extracted Sources](images/ExternalFormatNesting.png)
 
@@ -13,4 +13,4 @@ When the VSCode instance is closed, the extracted files will be deleted, _unless
 ## Extending Supported Sources
 VDMJ allows for an arbitrary format reader to be plugged into the system. The reader have to implement the interface `ExternalFormatReader`, which requires the reader to produce a `char[]` that contains the extracted source. An example of a PDF reader can be found in the [VDMJ examples project](https://github.com/nickbattle/vdmj/tree/master/examples/pdfreader).
 
-The reader can be plugged in to VDMJ by adding it to the [VDMJ property](Changing-VDMJ-Properties) `vdmj.parser.external_readers`.
+The new reader can be plugged in to VDMJ by adding it to the [VDMJ property](Changing-VDMJ-Properties) `vdmj.parser.external_readers`. The extracted source nesting can be configured using the properties `explorer.fileNesting.enabled` and `explorer.fileNesting.patterns`.
