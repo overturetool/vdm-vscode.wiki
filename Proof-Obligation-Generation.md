@@ -3,16 +3,20 @@ The analysis of these areas can be considered as a complement to the static type
 Type checking accepts possibly correct specifications, but we also want to know the places where the specification could fail.
 
 Unfortunately, it is not always possible to statically check if such potential problems will occur at run-time error or not. 
-To overcome this issue we can generate Proof Obligations (POs) for all the places where run-time errors could occur. 
+To overcome this issue we can generate _Proof Obligations_ (POs) for all the places where run-time errors could occur. 
 Each PO is formulated as a predicate that must hold at a particular place in the VDM model if it is error-free, and so it may have particular context information associated with it. 
 POs can be considered as constraints that will guarantee the internal integrity of a VDM model if they are all met. 
 In the long term, it will be possible to prove these constraints with a proof component in the IDE, but this is not yet available. 
 
 # The Proof Obligation View
 The proof obligation generator is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
-VS Code will open a special Proof Obligation view. 
+VS Code will open a special Proof Obligation view.
+
+![Proof Obligations](images/ProofObligations.png)
+
 Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt as long as
 you stay in the Proof Obligations view.
+
 In this view, all the information about the proof obligations is displayed and several options are available to sort the proof obligations.
 You can also quickly navigate to the location in the specification that is responsible for the proof obligation by double-clicking a proof obligation.
 Moreover, you can expand or collapse all POs with the buttons `Expand all proof obligations` and `Collapse all proof obligations. 

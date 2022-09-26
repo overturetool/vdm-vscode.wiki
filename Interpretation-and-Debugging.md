@@ -1,17 +1,19 @@
 # Starting the Interpreter
-As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this.
+As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the VDM interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this:
 
 ![Debugging Start](images/DebuggingStart.png)
 
-The first part of the dialog does not apply to VDM (you cannot open and run an individual VDM source file). But if you click the `Run and Debug` button, an new debug console session will be opened with the language server. The console should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu.
+The first part of the dialog does not apply to VDM (you cannot open and run an individual VDM source file). But if you click the `Run and Debug` button, a new debug console session will be opened with the language server. The interactive console should appear automatically, but if it does not you can open it with `CTRL+SHIFT+Y` or via the `View` menu. Commands are entered at the `>` prompt on the bottom of the screen.
 
 ![Debugging Console](images/DebuggingConsole.png)
 
-In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of the expression evaluation is returned to the console, along with an indication of how long it took.
+In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of an expression evaluation is returned to the console, along with an indication of how long it took.
+
+Note that the `>` prompt has command line recall, using the up-arrow key, which allows you to easily re-run commands or edit previous commands.
 
 ![Debugging Print](images/DebuggingPrint.png)
 
-Note that you can also see Variables, a Call Stack, Breakpoints and Watches on the left hand panel. These are for the debugger, which can be entered when a breakpoint is hit. The easiest way to set a breakpoint is to click on the Editor in the left hand "gutter" - you will see a faint red dot appear, which becomes solid when you click, and the breakpoint is then listed in the Breakpoints list on the left. If you repeat a `print` command, the evaluation will now stop when it reaches the breakpoint or a runtime exception, allowing you to look at variables, stack frames and so on.
+Note that you can also see Variables, a Call Stack, Breakpoints and Watches on the left hand panel. These are for the VDM debugger, which can be entered when a breakpoint is hit or an exception is raised. The easiest way to set a breakpoint is to click on the Editor in the left hand "gutter" - you will see a faint red dot appear, which becomes solid when you click, and the breakpoint is then listed in the Breakpoints list on the left. If you repeat a `print` command, the evaluation will now stop when it reaches the breakpoint or raises a runtime exception, allowing you to look at variables, stack frames and so on. You can also interrupt a very long-running evaluation by use the "pause" icon, which will also drop into the debugger.
 
 ![Debugging Breakpoint](images/DebuggingBreakpoint.png)
 
@@ -22,13 +24,15 @@ You can see that the top frame has an Argument of `a: 1`. There is a call stack 
 Normally, you would close an interpreter/debug session with the `quit` command (or just `q`), or you can click the red stop button.
 
 # Configuring Launches
-The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to simply want to execute a single function or operation, passing fixed argument values. In this case, you can add a configuration in a file called `launch.json`.
+The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To enable this, you can add a configuration in a file called `launch.json`.
 
-To do this, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
+There are code lenses [described below](#Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
+
+To create a launch configuration, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
 
 ![Debugging Launch](images/DebuggingLaunchJSON.png)
 
-The default settings are those used to launch the console before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
+The default settings are those used to launch the console as before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
 
 ![Debugging Example](images/DebuggingLaunchExample.png)
 
@@ -67,19 +71,19 @@ In addition to the default entries, you can add advanced entries for various set
 
 ## Default Entries
 - **Name**: Name of the launch configuration which is displayed in the debug tab.
-- **Type**: Type of launch configuration. Should always be `"vdm"`.
-- **Request**: Request type. Should always be `"launch"`.
-- **No Debug**: An optional flag to disable debugging. If enabled (true), breakpoints etc. is disabled.
-- **Default Name**: The default module/class name to use if not specified in the command.
+- **Type**: Type of launch configuration. **Should always be `"vdm"`**.
+- **Request**: Request type. **Should always be `"launch"`**.
+- **No Debug**: An optional flag to disable debugging. If enabled (true), breakpoints etc. are disabled.
+- **Default Name**: The default module/class name to use, if not specified in the command.
 - **Command**: The command to execute in the VDMJ interpreter. If empty the interpreter console is launched.
 
-## Additional entries
+## Additional Entries
 A number of additional entries can be added to the launch configuration as needed. These are:
 - **Trace**: Enables logging of the Debug Adapter Protocol.
 - **Remote control**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
 - **Settings**: Grouping of entries described below.
 
-### The settings entry
+### The Settings Entry
 This entry is a grouping of a number of settings entries.
 
 Run-time checks that can be enabled/disabled when executing or debugging the specification (enabled by default):
@@ -89,8 +93,6 @@ can only be disabled if dynamic type checking is also disabled.
 - **Precondition checks**: Continuously check pre-conditions for all functions and operations. 
 - **Postcondition checks**: Continuously check post-conditions for all functions and operations.
 - **Measure checks**: Continuously check recursive functions, for which a measure function has been defined.
-
-Other settings:
 - **Precision**: Sets the precision level if using high precision (ignored for regular precision).
 - **Enable logging**: Enables or disables logging of real-time events when execution VDM-RT specification (ignored for VDM-SL and VDM++).
 
@@ -106,9 +108,11 @@ Following is an example of the settings entry with all sub-entries:
   "precision": 100
 }
 ~~~
-You can also set select `vdmj.properties` entries using a "properties" field. For example:
+### The Properties Entry
+You can also set select `vdmj.properties` entries using a "properties" field in a launch configuration. These just apply to the launch, so only a few VDMJ properties make any difference, but you can usefully set some properties in the `vdmj.in`, `vdmj.scheduler` and `vdmj.rt` groups. For example, the following will allow powersets to be calculated for sets with up to 40 elements (the default is 30).
 ~~~
 "properties": {
-  "vdmj.in.powerset_limit": 30
+  "vdmj.in.powerset_limit": 40
 }
 ~~~
+You can find out more about VDMJ properties [here](Changing-VDMJ-Properties).
