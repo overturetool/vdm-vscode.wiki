@@ -19,6 +19,8 @@ Note that you can also see Variables, a Call Stack, Breakpoints and Watches on t
 
 You can see that the top frame has an Argument of `a: 1`. There is a call stack that shows the execution is stopped at a breakpoint, and there are five recursive `example` frames with a `module scope` at the bottom. At the top right of the screen, there are four icons that allow you to continue, step over, step into or step out of a function/operation; there are also two icons that allow you to restart or stop the whole debugging session.
 
+![Debugging Buttons](images/DebuggingButtons.png)
+
 **NOTE: It is best to use the `continue` button, if possible, to terminate execution at a breakpoint or exception. You can use the stop button, but Visual Studio Code gets confused, because this does not stop the whole debugging session if you are at a breakpoint or exception.**
 
 Normally, you would close an interpreter/debug session with the `quit` command (or just `q`), or you can click the red stop button.
