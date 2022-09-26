@@ -5,6 +5,8 @@ If you define a trace it is possible to make use of a special Combinatorial Test
 Subsequently, the results from the tests can be inspected and erroneous test cases easily found. 
 You can then fix problems and re-run the trace to check they are fixed.
 
+![Combinatorial Testing](images/CombinatorialTesting.png)
+
 The syntax for trace definitions is defined in the VDM-10 Language Manual. 
 If you have created a traces entry for a module or class it can be executed via the Combinatorial Testing view found in the left side of the VS Code window.
 Different icons are used to indicate the verdict in a test case. These are:
