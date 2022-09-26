@@ -2,6 +2,8 @@ You can import libraries into your project by right-clicking on the project fold
 This displays a window with the libraries that are available.
 Some standard libraries are available per default, but you can also include your own custom libraries.
 
+![Add Library](images/AddLibrary.png)
+
 If you inspect the library files, you will notice that the body of many of these functions/operations is declared as **"is not yet specified"** but the actual functionality for all of these are located in jar files so the user can get access to this when the respective standard libraries are included.
 
 # Standard Libraries
