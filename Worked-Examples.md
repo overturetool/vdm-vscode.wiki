@@ -56,6 +56,12 @@ Clicking the "Launch" code lens, above the definition, will create and execute a
 
 ![New Test Execution](images/NewTestExecution.png)
 
+Or a breakpoint can be added, say on line 4, which will stop the execution if launched via the "Debug" code lens:
+
+![New Test Breakpoint](images/NewTestBreakpoint.png)
+
+The full power of debugging is discussed in more detail in the next section.
+
 # Debugging AlarmSL
 ## Using Lenses to Start Debugging
 ## Setting Breakpoints
