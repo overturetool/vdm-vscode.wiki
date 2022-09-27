@@ -2,17 +2,17 @@
 When a VDM model is being interpreted, it is possible to automatically collect test coverage information. 
 Test coverage measurements help you to see how well a given test suite exercises your VDM model.
 
-To generate coverage information, right-click in the editor and select **VDM > Generate Coverage**. 
-This generates new files with the `<filename>.covtbl` extension in the project subfolder named `.generated/coverage/coverage <date>,<time>`.
+To save coverage information, right-click in the editor and select `VDM > Generate Coverage`. 
+This generates new files called `<filename>.covtbl` in the project subfolder named `.generated/coverage/coverage <date>,<time>`.
 
 Some care is required to make sure you display coverage for the evaluations you require:
 
-* Coverage information is reset whenever the Language Server initializes the VDM specification (eg. the start of a new execution session, the start of a one-shot execution, or when you run the `init` command in a session).
-* Coverage information is recorded by the Language Server whenever expressions are evaluate with the `print` command.
-* Coverage in a session is cumulative as you execute `print <expression>` commands, unless you run `init`.
-* Coverage `.covtbl` files are written whenever you select the `VDM > Generate Coverage` menu item, and they contain the coverage recorded so far.
-* If you use the `script` command to run a series of evaluations, coverage is reset at the start.
-* You can create `covtbl` files for individual VDM source files, or the whole project.
+* Coverage information is reset whenever the Language Server initializes the VDM specification (i.e. the start of a new execution session, the start of a one-shot execution, or when you run the `init` command in a session).
+* Coverage is also reset if you use the `script` command to run a series of evaluations.
+* Coverage information is recorded cumulatively whenever expressions are evaluate with the `print` command.
+* Coverage `.covtbl` "snapshots" are written whenever you select the `VDM > Generate Coverage` menu item, and they contain the coverage recorded so far.
+* The visualization of coverage uses the snapshot `.covtbl` files.
+* You can create `covtbl` files for individual VDM source files, individual folders, or the whole project.
 
 # Visualisation
 Coverage information can be visualised as an overlay on VDM project files. The overlay can be enabled and disabled by clicking the `Coverage Overlay` button available at the top of the screen:
