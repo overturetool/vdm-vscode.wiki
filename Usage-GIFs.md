@@ -1,4 +1,6 @@
 # Animated Usage Examples
+This page contains some animated GIFs that demonstrate the usage of the tool. The aspects shown are covered elsewhere in the wiki too.
+
 * [Syntax Highlighting](Usage-GIFs#Syntax-Highlighting)
 * [Syntax- and Type-checking](Usage-GIFs#Syntax--and-Type-checking)
 * [Smart Navigation](Usage-GIFs#Smart-Navigation)
