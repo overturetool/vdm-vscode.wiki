@@ -111,10 +111,28 @@ Following is an example of the settings entry with all sub-entries:
 }
 ~~~
 ### The Properties Entry
-You can also set select `vdmj.properties` entries using a "properties" field in a launch configuration. These just apply to the launch, so only a few VDMJ properties make any difference, but you can usefully set some properties in the `vdmj.in`, `vdmj.scheduler` and `vdmj.rt` groups. For example, the following will allow powersets to be calculated for sets with up to 40 elements (the default is 30).
+You can also set select `vdmj.properties` entries using a "properties" field in a launch configuration. These just apply to the launch, so only a few VDMJ properties make any difference (e.g. changing the parser setting has no effect). The following setting will allow power sets to be calculated for sets with up to 40 elements (instead of the default of 30).
 ~~~
 "properties": {
   "vdmj.in.powerset_limit": 40
 }
 ~~~
+The complete set of VDMJ properties that can sensibly be set via a launch is as follows (others are ignored):
+~~~
+vdmj.annotations.packages
+vdmj.annotations.debug
+vdmj.mapping.search_path
+vdmj.scheduler.fcfs_timeslice
+vdmj.scheduler.virtual_timeslice
+vdmj.scheduler.jitter
+vdmj.rt.duration_default
+vdmj.rt.duration_transactions
+vdmj.rt.log_instvarchanges
+vdmj.rt.max_periodic_overlaps
+vdmj.rt.diags_guards
+vdmj.rt.diags_timestep
+vdmj.in.powerset_limit
+~~~
+
+
 You can find out more about VDMJ properties [here](Changing-VDMJ-Properties).
