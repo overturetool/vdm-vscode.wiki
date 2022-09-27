@@ -38,6 +38,23 @@ Notice that there are no files open, but problems are still shown from both Alar
 The Problems view can be filtered, by filename pattern or by text. You can also filter such that the Problems view only contains problems that are within the current Editor file, or just the errors or just warnings (click on the "funnel" icon of the filter to get a menu). You can also display Problems as a simple table rather than a structured tree (an icon on the Problems view title bar). 
 
 # Creating a New Test Project
+Projects are simply folders in Visual Studio Code, so to create a new project, you have to create a new folder and then add this folder to the workspace - these two steps can be done in one, by selecting `File > Add Folder to Workspace...` and then creating a new folder in the operating system dialog where you select a folder to add.
+
+Once an empty folder is added to the workspace, new files can be created within it using the `New File` icon on the project title within the Explorer view. The name of the first file that you create effectively defines the VDM dialect of the project. So for example, we can create a file called `test.vdmsl` with the following source:
+```
+operations
+  Try: nat ==> nat
+  Try(n) ==
+    ( IO`println(n);
+      return n + 1 );
+```
+This also requires the `IO` library to be added to the project, which can be done via the `VDM > Add VDM Library` context menu. Select the "IO" library, which adds a `lib/IO.vdmsl` file, and then the project will typecheck cleanly.
+
+![New Test Project](images/NewTestProject.png)
+
+Clicking the "Launch" code lens, above the definition, will create and execute a launch configuration to test the operation:
+
+![New Test Execution](images/NewTestExecution.png)
 
 # Debugging AlarmSL
 ## Using Lenses to Start Debugging
