@@ -1,12 +1,25 @@
 # Overview
 This page walks through a series of steps which are typical of the stages that you might go through when creating, debugging and testing a VDM project. The examples are based around the "AlarmSL" project, which is written in VDM-SL, though most of the material applies equally well to VDM++ and VDM-RT.
 
-# Creating a Workspace
+# Creating an Empty Workspace
 Open Visual Studio Code, and if you have previously loaded any projects or workspaces, close these via the `File` menu (`Close Folder` or `Close Workspace`) so that there are no projects shown in the Explorer view.
 
 Then choose `File > Save Workspace As...` to create a new _empty workspace_ in a file called `alarms.code-workspace` in a new folder (of any name).
 
 # Importing Example Projects
-Follow the instructions to [Import Examples](Projects-and-Workspaces#importing-a-vdm-example-project). Select the VDM-SL dialect, importing "AlarmSL" and "AlarmErrSL". When asked where to import them, select the same folder as the `alarms.code-workspace` file. You should end up with a screen like this:
+Follow the instructions to [Import Examples](Projects-and-Workspaces#importing-a-vdm-example-project). Select the VDM-SL dialect, and import "AlarmSL" and "AlarmErrSL". When asked where to import them, select the same folder as the `alarms.code-workspace` file. You should end up with a screen like this:
 
 ![Worked Example Workspace](images/WorkedExampleWorkspace.png)
+
+# The Outline View
+Open the AlarmSL project and click on the `alarm.vdmsl` file, to open it in an Editor window. You should notice an `Outline` view in the Explorer panel (which is called the Primary Sidebar). If not, you can right-click the `...` on the Explorer title and tick the `Outline` menu entry. The outline should look like this:
+
+![Worked Example Outline](images/WorkedExampleOutline.png)
+
+In general, the Outline view lists the modules or classes in the open file (here `DEFAULT` because this is a flat VDM-SL file), and then within those it lists the definitions, each of which can have further detail (for example, fields of records or invariants, pre/postconditions etc). Clicking on an Outline entry navigate to that position in the Editor; double-clicking also focusses the editor window.
+
+You can change the ordering of the Outline view using its `...` menu, though the most intuitive is probably `Position` (which orders entries by their position in the file). You may also want to enable `Follow Cursor`, which causes the highlight/expansion of the Outline to follow your current position in the Editor.
+
+You will notice that some of the definition entries in the AlarmSL example are yellow. This is because those definitions contain type checker warnings. Similarly, definitions that contain type checking _errors_ are highlighted in red, and you can see this if you open a file within the AlarmErrSL project (which contains three deliberate errors). A number on the right of the Outline indicates the number of errors.
+
+You should also notice a line along the top of the Editor window that shows something like `AlarmSL > alarm.vdmsl > DEFAULT > ExpertToPage`. This is called the "Breadcrumbs" line and indicates the current position of the cursor in terms of the project, file, module and definition. If you don't see the Breadcrumbs line, you can enable it via the `View` menu. Like the Outline, the Breadcrumbs changes as you navigate around files. You can also click on elements of the Breadcrumbs to jump to other places, including other projects and files.
