@@ -22,4 +22,6 @@ You can change the ordering of the Outline view using its `...` menu, though the
 
 You will notice that some of the definition entries in the AlarmSL example are yellow. This is because those definitions contain type checker warnings. Similarly, definitions that contain type checking _errors_ are highlighted in red, and you can see this if you open a file within the AlarmErrSL project (which contains three deliberate errors). A number on the right of the Outline indicates the number of errors.
 
+![Worked Example Outline](images/WorkedExampleOutline2.png)
+
 You should also notice a line along the top of the Editor window that shows something like `AlarmSL > alarm.vdmsl > DEFAULT > ExpertToPage`. This is called the "Breadcrumbs" line and indicates the current position of the cursor in terms of the project, file, module and definition. If you don't see the Breadcrumbs line, you can enable it via the `View` menu. Like the Outline, the Breadcrumbs changes as you navigate around files. You can also click on elements of the Breadcrumbs to jump to other places, including other projects and files.
