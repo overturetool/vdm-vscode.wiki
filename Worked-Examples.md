@@ -25,3 +25,13 @@ You will notice that some of the definition entries in the AlarmSL example are y
 ![Worked Example Outline](images/WorkedExampleOutline2.png)
 
 You should also notice a line along the top of the Editor window that shows something like `AlarmSL > alarm.vdmsl > DEFAULT > ExpertToPage`. This is called the "Breadcrumbs" line and indicates the current position of the cursor in terms of the project, file, module and definition. If you don't see the Breadcrumbs line, you can enable it via the `View` menu. Like the Outline, the Breadcrumbs changes as you navigate around files. You can also click on elements of the Breadcrumbs to jump to other places, including other projects and files.
+
+# The Problems View
+The two projects that we have imported contain (between them) four warnings and three errors. These are displayed inline in the Editor view, in yellow and red respectively, and if you hover the cursor over them you can see the detail of the error message(s). But it is also convenient to have all errors listed in a separate view, so that you can go through them systematically and fix or review them. This is what the Problems view is for.
+
+![Problems View](images/ProblemsView.png)
+
+Notice that there are no files open, but problems are still shown from both AlarmSL and AlarmErrSL. Clicking on each problem navigates the Editor to the file and line concerned, and the Explorer view, Outline view and Breadcrumbs will follow.
+
+The Problems view can be filtered, by filename pattern or by text. You can also filter such that the Problems view only contains problems that are within the current Editor file (click on the "funnel" icon of the filter to get a menu).
+
