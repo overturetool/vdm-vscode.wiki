@@ -118,6 +118,10 @@ If you use one-shot launches, coverage data is reset at the start of each run. Y
 
 ![Worked Example Coverage](images/WorkedExampleCoverage.png)
 
+Here we see the coverage after an execution of `NumberOfExperts`. The parts of the specification that were executed are shown in green; the parts that were not in red. Note that an execution may involve the coverage of parts that you may not think of, like the `QualificationOK` function, which is part of the invariant of the types concerned in the execution.
+
+Old coverage data can be safely deleted from the `.generated` folder without affecting the rest of the project.
+
 More information about generating and displaying coverage can be found [here](#Coverage);
 
 # Combinatorial Testing in AlarmSL
