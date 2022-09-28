@@ -38,7 +38,7 @@ Notice that there are no files open, but problems are still shown from both Alar
 The Problems view can be filtered, by filename pattern or by text. You can also filter such that the Problems view only contains problems that are within the current Editor file, or just the errors or just warnings (click on the "funnel" icon of the filter to get a menu). You can also display Problems as a simple table rather than a structured tree (an icon on the Problems view title bar). 
 
 # Creating a New Test Project
-Projects are simply folders in Visual Studio Code, so to create a new project, you have to create a new folder and then add this folder to the workspace - these two steps can be done in one, by selecting `File > Add Folder to Workspace...` and then creating a new folder in the operating system dialog where you select a folder to add.
+Projects are simply folders in Visual Studio Code, so to create a new project, you have to create a new folder and then add this folder to the current workspace - these two steps can be done in one, by selecting `File > Add Folder to Workspace...` and then creating a new folder in the operating system dialog where you select a folder to add.
 
 Once an empty folder is added to the workspace, new files can be created within it using the `New File` icon on the project title within the Explorer view. The name of the first file that you create effectively defines the VDM dialect of the project. So for example, we can create a file called `test.vdmsl` with the following source:
 ```
@@ -48,64 +48,66 @@ operations
     ( IO`println(n);
       return n + 1 );
 ```
-This also requires the `IO` library to be added to the project, which can be done via the `VDM > Add VDM Library` context menu. Select the "IO" library, which adds a `lib/IO.vdmsl` file, and then the project will typecheck cleanly.
+This also requires the `IO` library to be added to the project, which can be done via the `VDM > Add VDM Library` right-click context menu. Select the "IO" library, which adds a `lib/IO.vdmsl` file, and then the project will type check cleanly.
 
 ![New Test Project](images/NewTestProject.png)
 
-Clicking the "Launch" code lens, above the definition, will create and execute a launch configuration to test the operation:
+Clicking the `Launch` code lens, above the definition, will create and execute a launch configuration to test the operation:
 
 ![New Test Execution](images/NewTestExecution.png)
 
-Or a breakpoint can be added, say on line 4, which will stop the execution if launched via the "Debug" code lens:
+Or a breakpoint can be added, say on line 4, which will stop the execution if launched via the `Debug` code lens:
 
 ![New Test Breakpoint](images/NewTestBreakpoint.png)
 
 The full power of debugging is discussed in more detail in the next section.
 
 # Debugging AlarmSL
-The evaluate an expression within a VDM model, we have to create a "launch configuration" that tells the Language Server what we want to evaluate. The same configuration can also indicate whether we want to debug the evaluation - that is, we may want to stop a breakpoints and step through the evaluation to see what is happening.
+To evaluate an expression within a VDM model, we have to create a "launch configuration" that tells the Language Server what we want to evaluate. The same configuration can also indicate whether we want to debug the evaluation - that is, we may want to stop a breakpoints and step through the evaluation to see what is happening.
 
-Launch configurations are stored in a file called `.vscode/launch.json` within each project folder. They can be created by hand, or via the `Open 'launch.json'` icon at the top of the `Run and Debug` panel. But the most convenient way to create them is via the code lenses (see below).
+Launch configurations are stored in a file called `.vscode/launch.json` within each project folder. They can be created by hand, or via the `Open 'launch.json'` icon at the top of the `Run and Debug` panel. But the most convenient way to create them is via the code lenses (discussed [below](#Using-Lenses-to-Start-Debugging)).
+
+It is also possible to create a launch configuration without an particular command to evaluate. This will open an interactive session, where you can ask for a series of evaluations to be made. This is discussed in more detail [here](Interpretation-and-Debugging#starting-the-interpreter).
 
 The imported AlarmSL project includes a `launch.json` file that already contains eight launch configurations. These can be seen in the drop-down menu at the top of the `Run and Debug` panel:
 
 ![Worked Example Launches](images/WorkedExampleLaunches.png)
 
-Once a launch configuration is selected on the menu, it can be executed by clicking the green `Start Debugging (F5)` icon on the menu, or you can just press `F5`. This will open a "Debug Console" and perform the evaluation with debugging enabled. If you press `CTRL+F5`, it will start the same evaluation, but with debugging disabled (so it will not stop at breakpoints). The last launch configuration is remembered, so pressing `F5` will start an execution at any point in the future (assuming an execution is not already in progress).
+Once a launch configuration is selected on the menu, it can be executed by clicking the green `Start Debugging (F5)` arrow icon on the menu, or you can just press `F5`. This will open a "Debug Console" and perform the evaluation with debugging enabled. If you press `CTRL+F5`, it will start the same evaluation, but with debugging disabled (so it will not stop at breakpoints). The last launch configuration is remembered, so pressing `F5` will start an execution at any point in the future (assuming an execution is not already in progress). The commands to run a launch configuration are also available on the `Run` menu.
 
-Note that an execution will always drop into the debugger if there is a runtime error.
+Note that an execution will always drop into the debugger if there is a runtime error, even if you are not debugging.
 
-Note also that very long running executions will drop into the debugger if you press the pause icon (usually in a panel of six icons at the top of the Editor space, though it can be moved). A paused execution can be continued in the same way as a stop at a regular breakpoint.
+Note also that very long running executions will drop into the debugger if you press the pause icon (usually in a panel of six icons at the top of the Editor space, though it can be moved). A paused execution can be resumed in the same way as a stop at a regular breakpoint.
 
 ## Using Lenses to Start Debugging
-Although you can edit the `launch.json` file by hand, it is usually much easier to use code lenses that appear in the Editor view above executable functions and operations (the `Launch| Debug` widgets that appear).
+Although you can edit the `launch.json` file by hand, it is usually much easier to use code lenses that appear in the Editor view above executable functions and operations (the `Launch| Debug` widgets that appear). If there are no lenses above a definition, it is probably `private` (which is the default in VDM++ and VDM-RT) or it is a constructor, which are not usually executed directly.
 
-In order to create a launch, VDM-SL lenses must ask for values for each of the definition's parameters. VDM++ and VDM-RT additionally require you to identify a constructor and its parameter values, if any. For example:
+In order to create a launch, VDM-SL lenses must ask for argument values for each of the definition's parameters. VDM++ and VDM-RT additionally require you to identify a constructor and its parameter values, if any. For example:
 
 ![Worked Example Lenses](images/WorkedExampleLenses.png)
 
 The arguments specified can be literals, or they can be named values that are visible globally. Note that the `name:type` of the parameters are shown to you in the text box that accepts the values, and the overall signature is shown above that.
 
-When all of the arguments have been supplied, the evaluation proceeds by opening a Debug Console, which is the same for any launch configuration.
+When all of the arguments have been supplied, a launch configuration is created and the evaluation proceeds by opening a Debug Console, which is the same for any launch configuration.
 
 A lens-created launch configuration remembers the last arguments entered, and re-clicking the lens will allow them to be edited; clicking the Debug lens will overwrite a Launch lens and vice versa.
 
 ![Worked Example Evaluation](images/WorkedExampleEvaluation.png)
 
 ## Setting Breakpoints
-Breakpoints can either be set before an evaluation, or set when an evaluation has started and is waiting at the Debug Console or at another breakpoint. They are set by clicking in the left hand gutter of the Editor view of the file concerned. A pale red dot appears as you hover over the gutter, becoming a solid dot when you click. The breakpoints set also appear in the Breakpoints view within the `Run and Debug` panel.
+Breakpoints can either be set before an evaluation, or set when an evaluation has started and is waiting at the Debug Console or at another breakpoint. They are set by clicking in the left hand gutter of the Editor view of the file concerned, beside the line numbers. A pale red dot appears as you hover over the gutter, becoming a solid dot when you click. The breakpoints set also appear in the Breakpoints view within the `Run and Debug` panel.
 
-Watches are expressions that will be evaluated when execution reaches a breakpoint. They can be added and removed via the `Watches` view in the `Run and Debug` panel.
+Watches are expressions that will be evaluated when execution reaches a breakpoint. They can be added and removed via the `Watches` view in the `Run and Debug` panel. Although you can make calls in a watch expression, **you are strongly advised not to**, since operation calls can change the state of the model.
 
 ![Worked Example Breakpoint](images/WorkedExampleBreakpoint.png)
 
-The debugging features available are fairly standard. You can step over, into or out of functions using the icons in the panel of six at the top of the Editor view, as well as continuing the evaluation or stopping it. The Variables panel allows you to see what is in the current stack frame, and the Call Stack panel shows the current frame (and in object-oriented dialects, the current threads).
+The debugging features available are fairly standard. You can step over, into or out of functions using the icons in the panel of six at the top of the Editor view, as well as continuing the evaluation or stopping it. The Variables panel allows you to see what is in the current stack frame, and the Call Stack panel shows the current frames (and in object-oriented dialects, the current threads).
 
-Breakpoints can be conditional, either using an Expression (that must evaluate to true to stop) or using a hit count (which must be of the form `=N`, `>N`, `>=N`, `<N` or `<=N`). You can additionally set a breakpoint to log a message to stdout, but not stop. To make any breakpoint conditional, right-click the breakpoint on the Editor view, or use the `Edit` icon in the Breakpoints view.
+Breakpoints can be conditional, either using an Expression (that must evaluate to true to stop) or using a Hit Count (which must be of the form `=N`, `>N`, `>=N`, `<N` or `<=N`, where N is a positive integer). You can alternatively set a breakpoint to Log Messages to stdout, but not stop. To make any breakpoint conditional, right-click the breakpoint on the Editor view, or use the `Edit` icon in the Breakpoints view.
 
 ![Worked Example Conditional](images/WorkedExampleConditional.png)
 
-Note that you can only use one type of condition on a breakpoint, even though the UI will allow you to set (say) an expression, a hit count and a log message.
+Note that **you can only use one type of condition on a breakpoint**, even though the UI will allow you to set (say) an expression, and a hit count and a log message.
 
 # Displaying Test Coverage
 
