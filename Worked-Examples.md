@@ -97,6 +97,8 @@ A lens-created launch configuration remembers the last arguments entered, and re
 ## Setting Breakpoints
 Breakpoints can either be set before an evaluation, or set when an evaluation has started and is waiting at the Debug Console or at another breakpoint. They are set by clicking in the left hand gutter of the Editor view of the file concerned, beside the line numbers. A pale red dot appears as you hover over the gutter, becoming a solid dot when you click. The breakpoints set also appear in the Breakpoints view within the `Run and Debug` panel.
 
+Breakpoints have to be set on lines that contain executable expressions or statements. You will find that you can apparently set breakpoints on other lines, but when an executable session is opened the red dots will turn into open circles, indicating that they are not valid. Beginners often try to set breakpoints on the definition line of a function, for example. Rather, you must set them on the first line of the function's expression.
+
 Watches are expressions that will be evaluated when execution reaches a breakpoint. They can be added and removed via the `Watches` view in the `Run and Debug` panel. Although you can make calls in a watch expression, **you are strongly advised not to**, since operation calls can change the state of the model.
 
 ![Worked Example Breakpoint](images/WorkedExampleBreakpoint.png)
@@ -119,6 +121,8 @@ If you use one-shot launches, coverage data is reset at the start of each run. Y
 ![Worked Example Coverage](images/WorkedExampleCoverage.png)
 
 Here we see the coverage after an execution of `NumberOfExperts`. The parts of the specification that were executed are shown in green; the parts that were not in red. Note that an execution may involve the coverage of parts that you may not think of, like the `QualificationOK` function, which is part of the invariant of the types concerned in the execution.
+
+Note that coverage only colours the parts of the specification that could be executed in principle, so for example, the parameter/type definitions at the start of a function are not coloured.
 
 Old coverage data can be safely deleted from the `.generated` folder without affecting the rest of the project.
 
