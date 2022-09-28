@@ -129,5 +129,36 @@ Old coverage data can be safely deleted from the `.generated` folder without aff
 More information about generating and displaying coverage can be found [here](#Coverage);
 
 # Combinatorial Testing in AlarmSL
+One-shot tests are an easy way to start testing a model, but for most models, to achieve complete testing would require too many individual test cases to be specified. To improve this situation, _combinatorial tests_ can be specified as test patterns, which are then expanded into very many individual test cases automatically. Such test patterns are defined in a section called `traces`.
+
+The AlarmSL example defines two traces in the `testalarm.vdmsl` file, at the bottom.
+
+If a specification contains any traces, VDM VSCode automatically detects them and adds a `Combinatorial Testing` button on the Activity Bar on the left of the UI - a circle with "CT" inside. Selecting this activity opens the main Combinatorial Testing panel:
+
+![Worked Example CT Panel](images/WorkedExampleCTPanel.png)
+
+The first option, represented by the `Generate test outline` button, selects a project (there may be several projects in the workspace with traces). Note that VDM VSCode can only work with one project at a time.
+
+Having selected a project, the outline of the traces is created. This means that the tool searches for individual trace definitions in the project, and lists one heading for each. But the process of _expanding_ those traces into test cases does not yet occur. This is important, because the expansion process can be expensive for traces that generate (say) millions of tests.
+
+![Worked Example CT Outline](images/WorkedExampleCTOutline.png)
+
+Hovering the cursor over each of the two traces, DEFAULT'Test1 or DEFAULT'Test2, reveals icons that offer to do a `Full Evaluation`, a `Filtered Evaluation`, to `Generate Tests` or to `Go to trace` in the source. The simplest option is to do a full evaluation, which generates the tests if they have not already been generated and then executes them one at a time.
+
+![Worked Example CT Full](images/WorkedExampleCTFull.png)
+
+Note that the trace has been expanded into 160 tests. Tests are displayed in "test groups" of up to 200 tests, to make the navigation of very large numbers of tests easier. In this example, all of the tests have succeeded, as indicated by the green dots. Test failures would be indicated by red dots.
+
+If you select an individual test (e.g. test 4 is selected in the screenshot), the sequence of function or operation calls it performed, along with their results, are shown in the `Test Sequence Results` panel. In the example, you can see that calls were made to `NumberOfExperts` which returns 3, and `pre_ExpertToPage` and `post_ExpertToPage`, which both return false.
+
+The highlighted test 4 in the main panel also shows a `Send test to interpreter` icon at the end of the line. This enables one individual test to be launched in debug mode. It would normally be used to investigate tests that failed, but it will run any test. The output of the test will be the same as that shown in the Test Sequence Results:
+
+![Worked Example CT Runtrace](images/WorkedExampleCTRuntrace.png)
+
+Here you can see "Test 4 = ..." and "Result = [3, false, false] PASSED".
+
+If a trace generates extremely large numbers of tests (perhaps millions), it is convenient to only run a subset of them while designing traces. This is what a `Filtered Evaluation` is for.
+
+
 
 # Proof Obligations
