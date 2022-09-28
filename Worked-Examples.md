@@ -103,9 +103,9 @@ Watches are expressions that will be evaluated when execution reaches a breakpoi
 
 The debugging features available are fairly standard. You can step over, into or out of functions using the icons in the panel of six at the top of the Editor view, as well as continuing the evaluation or stopping it. The Variables panel allows you to see what is in the current stack frame, and the Call Stack panel shows the current frames (and in object-oriented dialects, the current threads).
 
-Breakpoints can be conditional, either using an Expression (that must evaluate to true to stop) or using a Hit Count (which must be of the form `=N`, `>N`, `>=N`, `<N` or `<=N`, where N is a positive integer). You can alternatively set a breakpoint to Log Messages to stdout, but not stop. Logged messages can contain `{<exp>}` strings, which will substitute the value of the expression.
+Breakpoints can be conditional, either using an Expression (that must evaluate to true to stop) or using a Hit Count (which must be of the form `=N`, `>N`, `>=N`, `mod N`, where N is a positive integer). You can alternatively set a breakpoint to Log Messages to stdout, but not stop. Logged messages can contain `{<exp>}` strings, which will substitute the value of the expression.
 
-To make any breakpoint conditional, right-click the breakpoint on the Editor view, or use the `Edit` icon in the Breakpoints view.
+To make any breakpoint conditional, right-click the breakpoint on the Editor view, or use the `Edit` icon in the Breakpoints view. The condition is edited in the Editor view, for example:
 
 ![Worked Example Conditional](images/WorkedExampleConditional.png)
 
