@@ -174,3 +174,18 @@ You can now see that some of the results are "Inconclusive", which was not clear
 The problem is a precondition failure, because the Period `p5` is not a member of the schedule for `plant1`, but it is included in the Periods that are used in the trace. That may or may not be deliberate!
 
 # Proof Obligations
+VDM VSCode can generate Proof Obligations for a VDM-SL model. These are boolean expressions which highlight areas of the VDM-SL model where some constraint must be met in order to guarantee internal consistency (i.e. no run-time errors will occur while debugging if these are all
+satisfied). This includes type and class invariants or function or operation pre/post conditions. Each proof obligation should evaluate to true.
+
+This feature is invoked by right clicking on the project in the Explorer view and then selecting `VDM > Run Proof Obligation Generation` entry. This will open a view showing the list of POs generated. For the AlarmSL example this view is shown below.
+
+![Worked Example PO List](images/WorkedExamplePOList.png)
+
+The POs can be expanded by clicking on them. For example proof obligation #26 records the constraint that, for all possible arguments satisfying the pre-condition of `ExpertToPage`, the post-condition allows at least one possible valid result of the function. This is described as a proof obligation as follows:
+
+```
+(forall a:Alarm, peri:Period, plant:Plant & pre_ExpertToPage(a, peri, plant) =>
+    exists r:Expert & post_ExpertToPage(a, peri, plant, r))
+```
+In general, users check proof obligations by inspecting the VDM-SL model, though new Isabelle based tools are being developed to check the majority of proof obligations automatically using formal proof and related techniques. You can also note that in the Proof Obligation Explorer view there is a status field and a few of the proof obligations have a status of "Trivial". This is used to indicate that these proof obligations are trivially satisfied. It is also possible to get rid of such proof obligations in the list by pressing the `Filter by status` button at the top of the view.
+
