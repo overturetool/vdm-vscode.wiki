@@ -159,6 +159,12 @@ Here you can see "Test 4 = ..." and "Result = [3, false, false] PASSED".
 
 If a trace generates extremely large numbers of tests (perhaps millions), it is convenient to only run a subset of them while designing traces. This is what a `Filtered Evaluation` is for.
 
+To perform a filtered execution, first a filter must be defined to decide _how_ to reduce the tests. This is done by clicking the `Set Execute Filter Options` icon on the project line. This allows a reduction type, a random seed, and a reduction amount to be defined, as well as resetting the options and finishing. The simplest reduction is a `Random` type to select only (say) 5% of the tests.
 
+![Worked Example CT Filter](images/WorkedExampleCTFilter.png)
+
+If the tests are now executed with using the `Filtered Evaluation` option, rather than `Full Evaluation` option, many of the results will show as `Filtered` rather than `Passed` or `Inconclusive`. These can be removed from view, using the `Filter Test Results` icon, leaving close to the 5% subset of tests that were executed.
+
+![Worked Example CT Filter Run](images/WorkedExampleCTFilterRun.png)
 
 # Proof Obligations
