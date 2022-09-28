@@ -112,6 +112,13 @@ To make any breakpoint conditional, right-click the breakpoint on the Editor vie
 Note that **you can only use one type of condition on a breakpoint**, even though the UI will allow you to set (say) an expression, and a hit count and a log message.
 
 # Displaying Test Coverage
+Making test executions is a useful way to gain confidence in your specification, but it is helpful to be able to see how much of the specification has been exercised by tests. To allow this, VDM VSCode can display coverage information after an execution.
+
+If you use one-shot launches, coverage data is reset at the start of each run. You may then optionally save that coverage information after the run, and display it as an "overlay" on the Editor view. To enable the overlay, click the `Enable Coverage Overlay` icon at the top of the Editor window. If you have not generated any coverage data, you will be prompted to do so, which will save the data from the most recent execution in a folder called `.generated/coverage/coverage <date>,<time>`. The files within have the extension `.covtbl`.
+
+![Worked Example Coverage](images/WorkedExampleCoverage.png)
+
+More information about generating and displaying coverage can be found [here](#Coverage);
 
 # Combinatorial Testing in AlarmSL
 
