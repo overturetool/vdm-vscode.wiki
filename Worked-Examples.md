@@ -171,4 +171,6 @@ You can now see that some of the results are "Inconclusive", which was not clear
 
 ![Worked Example CT Inconclusive](images/WorkedExampleCTInconclusive.png)
 
+The problem is a precondition failure, because the Period `p5` is not a member of the schedule for `plant1`, but it is included in the Periods that are used in the trace. That may or may not be deliberate!
+
 # Proof Obligations
