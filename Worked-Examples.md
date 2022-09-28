@@ -167,4 +167,8 @@ If the tests are now executed with using the `Filtered Evaluation` option, rathe
 
 ![Worked Example CT Filter Run](images/WorkedExampleCTFilterRun.png)
 
+You can now see that some of the results are "Inconclusive", which was not clearly visible before. You can investigate why a test is inconclusive by using the `Send test to interpreter` option for one of them. The reason is usually a runtime error, but one which occurs so early in the execution that it may be an error in the design of the trace rather than in the specification itself. For example:
+
+![Worked Example CT Inconclusive](images/WorkedExampleCTInconclusive.png)
+
 # Proof Obligations
