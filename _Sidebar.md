@@ -26,6 +26,7 @@
   - [Categories](Proof-Obligation-Generation#Categories)
 - [Combinatorial Testing](Combinatorial-Testing)
 - [Animated Usage Examples](Usage-GIFs)
+- [Worked AlarmSL Examples](Worked-Examples)
 - [Extension Settings](Settings)
 - [Changing VDMJ Properties](Changing-VDMJ-Properties)
 - [Translation](Translation)
