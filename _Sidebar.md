@@ -12,6 +12,7 @@
   - [Smart Navigation](Editor-Features#Smart-Navigation)
   - [Outline Navigation](Editor-Features#Outline-Navigation)
   - [Code Completion](Editor-Features#Code-Completion)
+- [Including and Excluding Project Files](Including-and-Excluding-Project-Files)
 - [Interpretation and Debugging](Interpretation-and-Debugging)
   - [Starting the Interpreter](Interpretation-and-Debugging#Starting-the-Interpreter)
   - [Configuring Launches](Interpretation-and-Debugging#Configuring-Launches)
