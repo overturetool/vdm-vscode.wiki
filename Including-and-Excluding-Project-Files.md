@@ -1,4 +1,4 @@
-## Including and Excluding Project Files
+## Ignoring Project Files
 
 VDM VSCode does a depth-first search for files that match the dialect of your project, i.e. `*.vdmsl`, `*.vdmpp` or `*.vdmrt`. But in some cases, you may want to exclude individual files, or folders that contain many files.
 
