@@ -52,8 +52,8 @@ A specification can be translated to LaTex or Word formats by accessing the edit
 <br><br> <img src="images/translation.gif" width="1000">
 
 # Translation from and to UML
-A VDM++ or VDM-RT specification can be translated to the PlantUML format and a `.puml` file can be translated to VDM++ by accessing the editor context menu by right-clicking in the editor. To create a PlantUML VDM model, please refer to the [PlantUML Class Diagram overview](https://plantuml.com/class-diagram) as well as the [VDM-UML plugin  documentation](https://github.com/jolnd/vdm-plantuml-plugin).
-<br><br> <img src="documentation/gifs/uml-vdm-translation.gif" width="1000">
+A VDM++ or VDM-RT specification can be translated to the PlantUML format and a `.puml` file can be translated to VDM++ by accessing the editor context menu by right-clicking in the editor.
+<br><br> <img src="https://github.com/overturetool/vdm-vscode/blob/development/documentation/gifs/uml-vdm-translation.gif" width="1000">
 
 # Java Code Generation
 From a specification, you can generate Java code by accessing the editor context menu by right-clicking in the editor.
