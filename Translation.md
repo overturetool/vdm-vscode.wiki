@@ -62,15 +62,17 @@ You can then replace the existing .jar with the new one. Or link to the new jar 
 ],
 ~~~
 
-# Translate to UML
+# Translate to/from UML
+
+## Translate to UML
 To use this functionality, right-click on a file or folder and select **VDM > Translate to UML**. This generates a PlantUML file with the extension `.puml`. PlantUML is a text based UML visualisation tool, which is used to represent your model using a UML class diagram. 
 
 To view the UML model, first make sure you have a [PlantUML VS Code extension installed](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml). If the recommended PlantUML extension is used, the diagram can be previewed using `Alt + D`. Similarly, the diagram can be exported by bringing up the command palette and selecting `PlantUML: Export Current Diagram` and choosing the desired format.
 
-## Editing Diagram Parameters
+### Editing Diagram Parameters
 The text at the top of the PlantUML file changes the look and export behaviour of the UML diagram. For exporting very large diagrams, `skinparam dpi 300` can be added to increase the resolution of the image. For more information about changing the look of the diagram, refer to the [skinparam section on the PlantUML website](https://plantuml.com/class-diagram#7aa53dbdfc2137bf).
  
-# Translate from UML
+## Translate from UML
 To use this functionality, right-click on a PlantUML file and select **Translate to VDM**. Make sure that the file is not located in the `.generated` folder in your VS Code workspace, since this cancels the translation. To create a PlantUML VDM model, please refer to the [PlantUML Class Diagram overview](https://plantuml.com/class-diagram) as well as the [VDM-UML plugin  documentation](https://github.com/jolnd/vdm-plantuml-plugin)
 
 # General Settings
