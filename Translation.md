@@ -70,7 +70,7 @@ To view the UML model, first make sure you have a [PlantUML VS Code extension in
 ## Editing Diagram Parameters
 The text at the top of the PlantUML file changes the look and export behaviour of the UML diagram. For exporting very large diagrams, `skinparam dpi 300` can be added to increase the resolution of the image. For more information about changing the look of the diagram, refer to the [skinparam section on the PlantUML website](https://plantuml.com/class-diagram#7aa53dbdfc2137bf).
  
-# Translate from UML to VDM
+# Translate from UML
 To use this functionality, right-click on a PlantUML file and select **Translate to VDM**. Make sure that the file is not located in the `.generated` folder in your VS Code workspace, since this cancels the translation. To create a PlantUML VDM model, please refer to the [PlantUML Class Diagram overview](https://plantuml.com/class-diagram) as well as the [VDM-UML plugin  documentation](https://github.com/jolnd/vdm-plantuml-plugin)
 
 # General Settings
