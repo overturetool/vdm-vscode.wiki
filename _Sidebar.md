@@ -35,7 +35,7 @@
   - [Translate to Word](Translation#Translate-to-Word)
   - [Translate to Isabelle](Translation#Translate-to-Isabelle)
   - [Translate to UML](Translation#Translate-to-UML)
-  - [Translate from UML to VDM](Translation#Translate-from-UML-to-VDM)
+  - [Translate from UML](Translation#Translate-from-UML)
   - [Settings](Translation#Settings)
 - [Coverage](Coverage)
   - [Generation](Coverage#Generation)
