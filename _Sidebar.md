@@ -34,7 +34,7 @@
   - [Translate to Latex](Translation#Translate-to-Latex)
   - [Translate to Word](Translation#Translate-to-Word)
   - [Translate to Isabelle](Translation#Translate-to-Isabelle)
-  - [Translate to/from UML](Translation#Translate-to/from-UML)
+  - [Translate to/from UML](Translation#Translate-tofrom-UML)
   - [Settings](Translation#Settings)
 - [Coverage](Coverage)
   - [Generation](Coverage#Generation)
