@@ -57,11 +57,11 @@ When adding new client features that use the SLSP protocol, please follow the so
    1. Run `npm run enableWebpack`
    1. Run `vsce package`
    1. Run `npm run disableWebpack`
-1. Merge all changes that should be included in the release to the `master` branch
+1. Merge all changes that should be included in the release to the `main` branch
 1. Create a release specific milestone and move the related issues
 1. Create a new release on Github
    1. Create a new tag with the format `vX.Y.Z`, e.g. `v1.3.0`
-   1. Target: `master`
+   1. Target: `main`
    1. Write a description that links to the milestone and shows the highlights of that release
    1. Attach the `.vsix` file containing the extension
 1. Upload the `.vsix` file to the VS Code marketplace
