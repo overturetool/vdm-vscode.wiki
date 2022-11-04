@@ -57,7 +57,6 @@ When adding new client features that use the SLSP protocol, please follow the so
    1. Run `npm run enableWebpack`
    1. Run `vsce package`
    1. Run `npm run disableWebpack`
-1. Push the new `.vsix` file
 1. Merge all changes that should be included in the release to the `master` branch
 1. Create a release specific milestone and move the related issues
 1. Create a new release on Github
