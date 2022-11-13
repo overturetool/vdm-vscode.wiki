@@ -58,7 +58,7 @@ Internally, if you work with individual projects, Visual Studio Code uses an imp
 
 Alternatively, you can create an empty workspace file by closing all folders and using the `Save Workspace As...` option.
 
-After creating a workspace, it is best to close and re-open Visual Studio Code. In this example, we have called the workspace file "Examples-code.workspace":
+After creating a workspace, it is best to close and re-open Visual Studio Code. In this example, we have called the workspace file "Examples.code-workspace":
 
 ![ExampleWorkspace](https://github.com/overturetool/vdm-vscode/wiki/images/ExampleWorkspace.png)
 
