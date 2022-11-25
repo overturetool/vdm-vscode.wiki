@@ -52,6 +52,7 @@ When adding new client features that use the SLSP protocol, please follow the so
 1. Update `CHANGELOG.md`
    1. Add changes to the client from closed issues/developments
    1. Add changes from VDMJ (Ask Nick...)
+1. Close fixed issues
 1. Create a new `.vsix` file with the extension and delete the old one
    1. Run `npm install -g vsce`
    1. Run `npm run enableWebpack`
