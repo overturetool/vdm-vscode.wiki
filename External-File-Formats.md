@@ -2,7 +2,7 @@
 
 Normally, VDM source files are simple text files in whatever default encoding you normally use. But it is sometimes convenient to include VDM sources that are contained in other formats, such as Microsoft `.doc` and `.docx`, or the OpenDocument format `.odt`. This enables a VDM specification to be embedded with a larger descriptive document (perhaps in an appendix). That document can be included directly in a VSCode project rather than extracting and managing the VDM source separately.
 
-VDM VSCode includes support for `.doc`, `.docx` and `.odt` files, but other external formats like PDF can be added via extensions.
+VDM VSCode includes support for `.doc`, `.docx`, `.odt`, `.tex` and `.latex` files, but other external formats like PDF can be added via extensions.
 
 When a file with a supported format is found in the project, the VDM source is extracted and a separate plain file is created. The name of the extracted file will be `<original name>.<dialect>`. So for example a document called `FMI_Standard.docx` would create a plain file called `FMI_Standard.docx.vdmsl` if the project dialect was VDM-SL. These extracted files are then included in the project build and can be navigated, functions can be launched and debugged etc. The extracted sources will be shown as nested under the original source in the Explorer view, and the extracted source will have a comment at the top saying, `Document created from <original source> at <time>`. For example:
 
