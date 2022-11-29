@@ -21,7 +21,7 @@ Note that an ordering file defines the order of *files* rather than modules or c
 
 ## Limiting External Files
 
-Complex projects may include a large number of documentation sources (like `*.docx` or `*.tex`) mixed in with VDM sources. By default, these will be regarded as external files - that is, they will be parsed to see whether they contain embedded VDM source. If they do not contain VDM source, this is harmless, though if there are very many such files it will start to slow down the language server. The simplest way to avoid this performance hit is to locate all of the documentation files in a subfolder somewhere, and then add that subfolder to the `.vscode/vdmignore` file.
+Complex projects may include a large number of documentation sources (like `*.docx` or `*.tex`) mixed in with VDM sources. By default, these will be regarded as external files (see [here](External-File-Formats)) - that is, they will be parsed to see whether they contain embedded VDM source. If they do not contain VDM source, this is harmless, though if there are very many such files it will start to slow down the language server. The simplest way to avoid this performance hit is to locate all of the documentation files in a subfolder somewhere, and then add that subfolder to the `.vscode/vdmignore` file.
 
 In projects that cannot be restructured to have an ignorable subfolder, you can list all of the individual documentation files to ignore, but this is tedious and error prone. Therefore you can optionally create a file list called `.vscode/externals` which explicitly _includes_ just those external files and ignores any others. So this would be the (hopefully small) list of (say) `*.docx` files that include VDM source that you want to include in the project.
 
