@@ -1,15 +1,15 @@
 # Generation
-When a VDM model is being interpreted, it is possible to automatically collect test coverage information. 
+When a VDM model is being interpreted, the server will automatically collect execution coverage information. 
 Test coverage measurements help you to see how well a given test suite exercises your VDM model.
 
 To save coverage information, right-click in the editor and select `VDM > Generate Coverage`. 
 This generates new files called `<filename>.covtbl` in the project subfolder named `.generated/coverage/coverage <date>,<time>`.
 
-Some care is required to make sure you display coverage for the evaluations you require:
+Some care is required to make sure you collect and display coverage for the evaluations you require:
 
 * Coverage information is reset whenever the Language Server initializes the VDM specification (i.e. the start of a new execution session, the start of a one-shot execution, or when you run the `init` command in a session).
-* Coverage is also reset if you use the `script` command to run a series of evaluations.
 * Coverage information is recorded cumulatively whenever expressions are evaluate with the `print` command.
+* Coverage is also recorded cumulatively as combinatorial tests are executed.
 * Coverage `.covtbl` "snapshots" are written whenever you select the `VDM > Generate Coverage` menu item, and they contain the coverage recorded so far.
 * The visualization of coverage uses the snapshot `.covtbl` files.
 * You can create `covtbl` files for individual VDM source files, individual folders, or the whole project.
