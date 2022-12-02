@@ -36,3 +36,7 @@ If you want to filter the combinatorial tests based on their verdict, you can cl
 
 You can also rebuild the trace outline with the button (**Rebuild Trace Outline**), or collapse all tests with the button (**Collapse All**).
 Finally, you can also navigate to the trace (**Go to trace**).
+
+## Trace Coverage Display
+
+Execution coverage is collected cumulatively during trace execution. Typically, one or more trace executions would be performed and then the coverage information saved via the `VDM >> Generate Coverage` menu option. Using the coverage icon in an editor display will then overlay the coverage on the source file(s). See [Coverage](Coverage).
