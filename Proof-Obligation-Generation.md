@@ -43,8 +43,8 @@ This is what is marked as the PO _kind_.
 | function parameter patterns | When using a pattern as a function parameter, this ensures that all values in the parameter type for the function can match the pattern. |
 | function postcondition satisfiable | Whenever a function has a postcondition this checks that the precondition of the function implies the postcondition. |
 | function satisfiability | For all implicit function definitions this proof obligation will be generated to ensure that it is possible to find an implementation satisfying the post-conditions for all arguments satisfying the pre-conditions. |
-| legal map application | Whenever a map application is made you need to be certain that the argument is in the domain of the map. |
-| legal sequence application | Whenever a sequence application is used you need to be certain that the argument is within the indices of the sequence. |
+| map apply | Whenever a map application is made you need to be certain that the argument is in the domain of the map. |
+| sequence apply | Whenever a sequence application is used you need to be certain that the argument is within the indices of the sequence. |
 | let be st existence | Whenever a let-be-such-that expression/statement is used you need to be certain that at least one value will match the such-that expression. |
 | map compose | When composing 2 maps, ensure that the range of map2 is a subset of the domain of map1. |
 | map compatible | Mappings in VDM represent a unique relationship between the domain values and the corresponding range values. Proof obligations in this category are meant to ensure that such a unique relationship is guaranteed. |
