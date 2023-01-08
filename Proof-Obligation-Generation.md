@@ -35,6 +35,7 @@ This is what is marked as the PO _kind_.
 | Kind | Description |
 | ---- | ----------- |
 | cases exhaustive | If a cases expression does not have another clause it is necessary to ensure that the different case alternatives catch all values of the type of expression used in the case choice. |
+| equivalence relation | An obligation requiring types that define `eq` to be an equivalence relation |
 | finite map | If a type binding to a type that potentially has infinitely many elements is used inside a map comprehension, this proof obligation will be generated because all mappings in VDM must be finite. |
 | finite set | If a type binding to a type that potentially has infinitely many elements is used inside a set comprehension, this proof obligation will be generated because all sets in VDM must be finite. |
 | function apply | Whenever a function application is used you need to be certain that the list of arguments to the function satisfies the pre-condition of the function, assuming such a predicate is present. |
@@ -44,7 +45,6 @@ This is what is marked as the PO _kind_.
 | function postcondition satisfiable | Whenever a function has a postcondition this checks that the precondition of the function implies the postcondition. |
 | function satisfiability | For all implicit function definitions this proof obligation will be generated to ensure that it is possible to find an implementation satisfying the post-conditions for all arguments satisfying the pre-conditions. |
 | map apply | Whenever a map application is made you need to be certain that the argument is in the domain of the map. |
-| sequence apply | Whenever a sequence application is used you need to be certain that the argument is within the indices of the sequence. |
 | let be st existence | Whenever a let-be-such-that expression/statement is used you need to be certain that at least one value will match the such-that expression. |
 | map compose | When composing 2 maps, ensure that the range of map2 is a subset of the domain of map1. |
 | map compatible | Mappings in VDM represent a unique relationship between the domain values and the corresponding range values. Proof obligations in this category are meant to ensure that such a unique relationship is guaranteed. |
@@ -57,13 +57,20 @@ This is what is marked as the PO _kind_.
 | operation parameter patterns | When using a pattern as an operation parameter ensures that all values in the operation parameter type can match the pattern. |
 | operation post condition | Whenever an explicit operation has a post-condition there is an implicit proof obligation generated to remind the user that you have to ensure that the explicit body of the operation satisfies the post-condition for all possible inputs. |
 | operation satisfiability | For all implicit operation definitions this proof obligation will be generated to ensure that it is possible to find an implementation satisfying the post-condition for all arguments satisfying the pre-conditions. |
+| ordered | When comparing unions of types, there must be pairs of LHS/RHS types that are comparable |
 | recursive function | This proof obligation makes use of the measure construct to ensure that a recursive function will terminate. |
+| sequence apply | Whenever a sequence application is used you need to be certain that the argument is within the indices of the sequence. |
 | sequence modification | Whenever a sequence modification is used, this ensures the domain of the modification map is a subset of the indices of the sequence. |
+| set membership | To check that a value is a member of a set |
+| seq membership | To check that a value is a member of a sequence |
+| state init | An obligation requiring a state initializer to be satisfiable |
 | state invariant | If a state (including instance variables in VDM++) has an invariant, this proof obligation will be generated whenever an assignment is made to a part of the state. |
+| strict order | And obligation that requires a type with an `ord` clause to implement a strict order |
 | subtype | This proof obligation category is used whenever it is not possible to statically detect that the given value falls into the subtype required. |
+| total function | An obligation requiring total functions to define results for all arguments |
 | tuple selection | This proof obligation category is used whenever a tuple selection expression is used to guarantee that the length of the tuple is at least as long as the selector used. |
 | type compatibility | Proof obligations from this category are used to ensure that when constructing values of types that have an invariant live up to that invariant. |
-| type invariant satisfiable | Proof obligations from this category are used to ensure that invariants for elements of a particular type are satisfied. |
+| invariant satisfiability | Proof obligations from this category are used to ensure that type and state invariants are satisfiable |
 | unique existence binding | The iota expression requires one unique binding to be present and that is guaranteed by proof obligations from this category. |
 | value binding | When binding a value to a pattern, ensure that the resulting value matches the pattern. |
 | while loop termination | This kind of proof obligation is a reminder to ensure that a while loop will terminate. |
