@@ -26,11 +26,11 @@ Note that in the Proof Obligation View, each proof obligation has four component
 - **ID**: A unique number for that PO
 - **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
-- **Status**: The proof status of the PO
+- **Status**: The proof status of the PO - trivial POs may be `Proved` but others will be `Unproved`
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
-This is what marked in the table as the PO _Kind_.
+This is marked in the table as the PO _Kind_. They are listed here in alphabetical order:
 
 | Kind | Description |
 | ---- | ----------- |
@@ -45,6 +45,7 @@ This is what marked in the table as the PO _Kind_.
 | function postcondition satisfiable | Whenever a function has a postcondition this checks that the precondition of the function implies the postcondition. |
 | function satisfiability | For all implicit function definitions this proof obligation will be generated to ensure that it is possible to find an implementation satisfying the post-conditions for all arguments satisfying the pre-conditions. |
 | map apply | Whenever a map application is made you need to be certain that the argument is in the domain of the map. |
+| invariant satisfiability | Proof obligations from this category are used to ensure that type and state invariants are satisfiable |
 | let be st existence | Whenever a let-be-such-that expression/statement is used you need to be certain that at least one value will match the such-that expression. |
 | map compose | When composing 2 maps, ensure that the range of map2 is a subset of the domain of map1. |
 | map compatible | Mappings in VDM represent a unique relationship between the domain values and the corresponding range values. Proof obligations in this category are meant to ensure that such a unique relationship is guaranteed. |
@@ -70,7 +71,6 @@ This is what marked in the table as the PO _Kind_.
 | total function | An obligation requiring total functions to define results for all arguments |
 | tuple selection | This proof obligation category is used whenever a tuple selection expression is used to guarantee that the length of the tuple is at least as long as the selector used. |
 | type compatibility | Proof obligations from this category are used to ensure that when constructing values of types that have an invariant live up to that invariant. |
-| invariant satisfiability | Proof obligations from this category are used to ensure that type and state invariants are satisfiable |
 | unique existence binding | The iota expression requires one unique binding to be present and that is guaranteed by proof obligations from this category. |
 | value binding | When binding a value to a pattern, ensure that the resulting value matches the pattern. |
 | while loop termination | This kind of proof obligation is a reminder to ensure that a while loop will terminate. |
