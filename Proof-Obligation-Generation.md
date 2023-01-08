@@ -77,6 +77,6 @@ This is what marked in the table as the PO _Kind_.
 
 # Further Reading
 
-[1] [Proof in VDM](https://www.overturetool.org/publications/books/proof-in-vdm/ProofinVDM.pdf), Juan C. Bicarregui et. al.
-[2] [SYSTEMATIC SOFTWARE DEVELOPMENT USING VDM](https://www.overturetool.org/publications/books/SSDusingVDM/Jones1990.pdf), 2nd Edition, Cliff B. Jones
-[3] The VDM Language Board working group on proof obligations. See [here](https://github.com/overturetool/language/issues/33).
++ [1] [Proof in VDM](https://www.overturetool.org/publications/books/proof-in-vdm/ProofinVDM.pdf), Juan C. Bicarregui et. al.
++ [2] [SYSTEMATIC SOFTWARE DEVELOPMENT USING VDM](https://www.overturetool.org/publications/books/SSDusingVDM/Jones1990.pdf), 2nd Edition, Cliff B. Jones
++ [3] The VDM Language Board working group on proof obligations. See [here](https://github.com/overturetool/language/issues/33).
