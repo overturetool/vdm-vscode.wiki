@@ -2,12 +2,12 @@ In all VDM dialects, you can identify places where run-time errors could potenti
 The analysis of these areas can be considered as a complement to the static type checking that is performed automatically. 
 Type checking accepts _possibly_ correct specifications, but we also want to know the places where the specification could fail.
 
-Unfortunately, it is not always possible to statically check if such potential problems will occur at run-time error or not. 
-To overcome this issue we can generate _Proof Obligations_ (POs) for all the places where run-time errors could occur. 
+Unfortunately, it is not always possible to statically check if such potential problems will occur at run-time. 
+To overcome this issue we can generate _Proof Obligations_ (POs) for all the places where run-time errors _could_ occur. 
 Each PO is formulated as a predicate that must hold at a particular place in the VDM model if it is error-free, and so it may have particular context information associated with it. 
-POs can be considered as constraints that will guarantee the internal integrity of a VDM model if they are all met.
+POs can be considered as constraints that will guarantee the internal integrity of a VDM model, if they are all met.
  
-In the future, it will be possible to prove these constraints with a proof component in the IDE, but this is not yet available. 
+In the future, it will be possible to automatically prove these constraints with a proof component in the IDE, **but this is not yet available**. Until then, each PO has a fixed "Status" that is either `Proved` or `Unproved`. Trivial POs can be proved immediately, as they are generated, but more complex `Unproved` obligations would require a theorem prover to discharge them.
 
 # The Proof Obligation View
 The proof obligation generator is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
