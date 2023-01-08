@@ -24,13 +24,13 @@ And you can also filter the POs with the buttons ’Filter by status’.
 
 Note that in the Proof Obligation View, each proof obligation has four components:
 - **ID**: A unique number for that PO
-- **Kind**: The PO category (type)
+- **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
 - **Status**: The proof status of the PO
 
-# Categories
+# Categories of Obligation
 POs can be divided into different categories depending upon their nature.
-This is what is marked as the PO _kind_.
+This is what marked in the table as the PO _Kind_.
 
 | Kind | Description |
 | ---- | ----------- |
@@ -75,3 +75,8 @@ This is what is marked as the PO _kind_.
 | value binding | When binding a value to a pattern, ensure that the resulting value matches the pattern. |
 | while loop termination | This kind of proof obligation is a reminder to ensure that a while loop will terminate. |
 
+# Further Reading
+
+[1] [Proof in VDM](https://www.overturetool.org/publications/books/proof-in-vdm/ProofinVDM.pdf), Juan C. Bicarregui et. al.
+[2] [SYSTEMATIC SOFTWARE DEVELOPMENT USING VDM](https://www.overturetool.org/publications/books/SSDusingVDM/Jones1990.pdf), 2nd Edition, Cliff B. Jones
+[3] The VDM Language Board working group on proof obligations. See [here](https://github.com/overturetool/language/issues/33).
