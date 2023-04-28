@@ -75,6 +75,18 @@ The text at the top of the PlantUML file changes the look and export behaviour o
 ## Translate from UML
 To use this functionality, right-click on a PlantUML file and select **Translate to VDM**. Make sure that the file is not located in the `.generated` folder in your VS Code workspace, since this cancels the translation. To create a PlantUML VDM model, please refer to the [PlantUML Class Diagram overview](https://plantuml.com/class-diagram) as well as the [VDM-UML plugin  documentation](https://github.com/jolnd/vdm-plantuml-plugin)
 
+# Translate to/from FMI
+
+## Translate to FMI (Export as FMU) 
+
+In your VDM project folder, right-click on the explorer menu and select **VDM > Overture FMU > Export Tool Wrapper FMU**. This generates an FMU file in the '.generated.' folder.
+
+
+# Translate from FMI (Import modelDescription)
+
+Right-click on the explorer menu and select **VDM > Overture FMU > Import FMU Model description**. This generates the corresponding VDM classes in the current folder. Caveat: If you run this in an empty folder the VDM extension may not be active. You can force it to be active by creating a .vdmpp/.vdmrt file in int.
+
+
 # General Settings
 There are some options that apply generally across all translations that can be found at **File > Preferences > Settings**, they are: 
 | Setting | Description | Default Value |
