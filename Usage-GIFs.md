@@ -10,6 +10,7 @@ This page contains some animated GIFs that demonstrate the usage of the tool. Th
 * [Combinatiorial Testing](Usage-GIFs#Combinatiorial-Testing)
 * [Translation to LaTeX and Word](Usage-GIFs#Translation-to-LaTeX-and-Word)
 * [Translation from and to UML](Usage-GIFs#Translation-from-and-to-UML)
+* [Export to FMU](Usage-GIFs#Export-to-FMU)
 * [Java Code Generation](Usage-GIFs#Java-Code-Generation)
 * [Dependency Graph Generation](Usage-GIFs#Dependency-Graph-Generation)
 * [Coverage Report](Usage-GIFs#Coverage-Report)
@@ -54,6 +55,12 @@ A specification can be translated to LaTex or Word formats by accessing the edit
 # Translation from and to UML
 A VDM++ or VDM-RT specification can be translated to the PlantUML format and a `.puml` file can be translated to VDM++ by accessing the editor context menu by right-clicking in the editor.
 <br><br> <img src="https://github.com/overturetool/vdm-vscode/blob/development/documentation/gifs/uml-vdm-translation.gif" width="1000">
+
+# Export to FMU
+
+A VDM-RT specification can be exported as a tool wrapper FMU.
+<br><br> <img src="https://github.com/overturetool/vdm-vscode/blob/development/documentation/gifs/FMUExport.gif" width="1000">
+
 
 # Java Code Generation
 From a specification, you can generate Java code by accessing the editor context menu by right-clicking in the editor.
