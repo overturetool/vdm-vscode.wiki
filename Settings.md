@@ -48,9 +48,9 @@ If enabled, translates only the selected file. If disabled, translate is always 
 - `vdm-vscode.translate.isabelle.strict`
 Strict handling of certain errors (e.g. print output or not, raise VDMJ warnings as translation errors, etc.).
 - `vdm-vscode.translate.isabelle.maxErrors`
-"description": "Maximum number (default=100) of translation errors to report. This is similar to VDMJ's maxErrors",
+Maximum number (default=100) of translation errors to report. This is similar to VDMJ's maxErrors
 - `vdm-vscode.translate.isabelle.isaVersion`
-"description": "Isabelle/HOL version target for translation.",
+Isabelle/HOL version target for translation.
 - `vdm-vscode.translate.isabelle.reportVDMWarnings`
 Report VDMJ warnings as part of the plugin output.
 - `vdm-vscode.translate.isabelle.debug`
@@ -80,7 +80,7 @@ Translate VDM POs as a separate theory file associated with the recently transla
 - `vdm-vscode.translate.isabelle.createPogLocaleLemmas`
 Translate VDM POs within an Isabelle locale with separate lemmas per PO.
 - `vdm-vscode.translate.isabelle.proofStrategy`
-"description": "Proof strategy choice for the `isapog` plugin. It determines what kind of proof script the plugin will generate for the translated PO.",
+Proof strategy choice for the `isapog` plugin. It determines what kind of proof script the plugin will generate for the translated PO.
 ## Other Settings
 - `vdm-vscode.coverage.UseHeatmapColouring`
 If enabled, the number of hits (larger than zero) corresponds to a brighter green. If disabled, all sections with any number (hits larger than zero) are colored the same green.
@@ -89,7 +89,7 @@ If enabled, the latest generated coverage is utilised for overlaying. If disable
 - `vdm-vscode.encoding.showWarning`
 If enabled, shows a warning if document encoding is not UTF-8
 - `vdm-vscode.combinatorialTesting.groupSize`
-"description": "Determine the maximum group size for tests in the combinatorial testing view",
+Determine the maximum group size for tests in the combinatorial testing view
 - `vdm-vscode.codeLenses.enabled`
 Enable/disable code lenses
 - `vdm-vscode.vdmtools.path.vdmpp`
@@ -104,9 +104,9 @@ Enable colours of the view to match the current theme of the editor
 Font size to use for the relative scaling of elements in the diagram. Only used if `#vdm-vscode.other.real-timeLogViewer.scaleWithEditorFont#` is disabled
 ## Development Settings
 - `vdm-vscode.trace.server`
-"description": "Enables tracing of LSP messages between VS Code and the VDMJ language server. The trace may contain file paths, source code, and other potentially sensitive information from your project",
+Enables tracing of LSP messages between VS Code and the VDMJ language server. The trace may contain file paths, source code, and other potentially sensitive information from your project
 - `vdm-vscode.trace.debug`
-"description": "Enables tracing of DAP messages",
+Enables tracing of DAP messages
 - `vdm-vscode.server.development.experimentalServer`
 Use experimental server. True if the client should not launch the server, but connect to a server on a socket connection determined by `#vdm-vscode.server.development.experimentalServer#`.
 - `vdm-vscode.server.development.lspPort`
