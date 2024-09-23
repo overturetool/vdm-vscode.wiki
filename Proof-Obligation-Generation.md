@@ -7,7 +7,7 @@ To overcome this issue we can generate _Proof Obligations_ (POs) for all the pla
 Each PO is formulated as a predicate that must hold at a particular place in the VDM model if it is error-free, and so it may have particular context information associated with it. 
 POs can be considered as constraints that will guarantee the internal integrity of a VDM model, if they are all met.
  
-In the future, it will be possible to automatically prove these constraints with a proof component in the IDE, **but this is not yet available**. Until then, each PO has a fixed "Status" that is either `Proved` or `Unproved`. Trivial POs can be proved immediately, as they are generated, but more complex `Unproved` obligations would require a theorem prover to discharge them.
+In the future, it may be possible to automatically prove these constraints with a proof component in the IDE, but currently the tool can only perform a lightweight check of obligations, called `QuickCheck`. Each PO has an initial "Status" that is either `Proved`, `Unproved` or `Unchecked`. The `QuickCheck` button will invoke the lightweight check that may change the status to `Failed`, `Provable` or `Maybe`, indicating that the PO is definitely falsifiable, probably provable or that we cannot be certain either way.
 
 # The Proof Obligation View
 The proof obligation generator is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
@@ -15,19 +15,17 @@ VS Code will open a special Proof Obligation view.
 
 ![Proof Obligations](images/ProofObligations.png)
 
-Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt as long as
-you stay in the Proof Obligations view.
+Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt as long as you stay in the Proof Obligations view.
 
 In this view, all the information about the proof obligations is displayed and several options are available to sort the proof obligations.
-You can also quickly navigate to the location in the specification that is responsible for the proof obligation by double-clicking a proof obligation.
-You can expand or collapse all POs with the buttons `Expand all proof obligations` and `Collapse all proof obligations`,
-and you can filter the POs using `Filter by status`.
+You can also quickly navigate to the location in the specification that is responsible for the proof obligation by clicking the icon at the left of each proof obligation.
+You can expand or collapse all POs and you can perform a QuickCheck if you update the specification. You can also filter the POs using `Filter by status`. QuickCheck will only be executed on the obligations filtered.
 
 Note that in the Proof Obligation View, each proof obligation has four components:
 - **ID**: A unique number for that PO
 - **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
-- **Status**: The proof status of the PO - trivial POs may be `Proved` but others will be `Unproved`
+- **Status**: The proof status of the PO - `Unproved`, `Unchecked`, `Failed`, `Provable`, or `Maybe`.
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
@@ -81,3 +79,4 @@ This is marked in the table as the PO _Kind_. They are listed here in alphabetic
 + [1] [Proof in VDM](https://www.overturetool.org/publications/books/proof-in-vdm/ProofinVDM.pdf), Juan C. Bicarregui et. al.
 + [2] [SYSTEMATIC SOFTWARE DEVELOPMENT USING VDM](https://www.overturetool.org/publications/books/SSDusingVDM/Jones1990.pdf), 2nd Edition, Cliff B. Jones
 + [3] The VDM Language Board working group on proof obligations. See [here](https://github.com/overturetool/language/issues/33).
++ [4] [Using QuickCheck](https://github.com/nickbattle/vdmj/wiki/Using-QuickCheck)
