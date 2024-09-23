@@ -10,22 +10,24 @@ POs can be considered as constraints that will guarantee the internal integrity 
 In the future, it may be possible to automatically prove these constraints with a proof component in the IDE, but currently the tool can only perform a lightweight check of obligations, called `QuickCheck`. Each PO has an initial "Status" that is either `Proved`, `Unproved` or `Unchecked`. The `QuickCheck` button will invoke the lightweight check that may change the status to `Failed`, `Provable` or `Maybe`, indicating that the PO is definitely falsifiable, probably provable or that we cannot be certain either way.
 
 # The Proof Obligation View
-The proof obligation generator is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
-VS Code will open a special Proof Obligation view.
+The proof obligation generator (POG) is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
+VSCode will open a special Proof Obligation view.
 
 ![Proof Obligations](images/ProofObligations.png)
 
-Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt as long as you stay in the Proof Obligations view.
+Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt, as long as the Proof Obligations view remains open.
 
-In this view, all the information about the proof obligations is displayed and several options are available to sort the proof obligations.
+In this view, information about the proof obligations is displayed and several options are available to sort the proof obligations.
 You can also quickly navigate to the location in the specification that is responsible for the proof obligation by clicking the icon at the left of each proof obligation.
-You can expand or collapse all POs and you can perform a QuickCheck if you update the specification. You can also filter the POs using `Filter by status`. QuickCheck will only be executed on the obligations filtered.
+You can expand or collapse all POs and you can perform a QuickCheck if you update the specification. You can also filter the POs using `Filter`. QuickCheck will only check the obligations filtered.
 
 Note that in the Proof Obligation View, each proof obligation has four components:
 - **ID**: A unique number for that PO
 - **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
 - **Status**: The proof status of the PO - `Unproved`, `Unchecked`, `Failed`, `Provable`, or `Maybe`.
+
+After a QuickCheck, clicking on the Status may open a small sub-window with extra information at the bottom of the POG view. This information may also be displayed in-line in the editor as a warning.
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
