@@ -28,7 +28,7 @@ _Note: Dependencies can be located either in the same jar as the library or in a
 See [here](VDM-Values-in-Java) for a guide on how to use VDM values in Java.
 
 ## Including a custom library
-To include a custom library the path to the library jar must be added in the settings (`vdm-vscode.server.libraries.VDM-Libraries`) and the extension must be reloaded.
+To include a custom library the path to the library jar must be added in the settings (`vdm-vscode.server.extensionSearchPaths`) and the extension must be reloaded.
 It is expected that the user keeps included custom libraries consistent with the project's high-precision setting (`vdm-vscode.server.highPrecision`).
 
 ## Encoding
