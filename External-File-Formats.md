@@ -14,7 +14,9 @@ In order to prevent accidental modification to the extracted files, the extracti
 
 ![Read Only Warning](images/ReadOnlyFileWarning.png)
 
-Alternatively, the `files.readonlyFromPermissions` setting can be made `true`, which causes an immediate warning and override option to appear when you attempt to edit an extracted file.
+Alternatively, the `files.readonlyFromPermissions` setting can be made `true`, which causes an immediate warning (with an override option) to appear when you attempt to edit an extracted file:
+
+![Read Only Warning](images/ReadOnlyFileWarning2.png)
 
 ## Extending Supported Sources
 VDMJ allows for an arbitrary format reader to be plugged into the system. The reader have to implement the interface `ExternalFormatReader`, which requires the reader to produce a `char[]` that contains the extracted source. An example of a PDF reader can be found in the [VDMJ examples project](https://github.com/nickbattle/vdmj/tree/master/examples/pdfreader).
