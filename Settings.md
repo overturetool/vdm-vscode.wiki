@@ -4,57 +4,118 @@ Settings can be changed by using the cog wheel icon at the bottom right of the U
 
 ![Settings](images/Settings.png)
 
-## Combinatorial Testing
-- `vdm-vscode.combinatorialTesting.groupSize`: Determine the maximum group size for test groups in the Combinatorial Testing View.
-
-## Coverage
-- `vdm-vscode.coverage.OverlayLatestCoverage`: If enabled then the latest generated coverage report is utilised for overlaying. Otherwise the user is prompted for which coverage report should be used for overlaying.
-- `vdm-vscode.coverage.UseHeatmapColouring`: If enabled then the number of hits (larger than zero) for a given code section corresponds to a brighter green. Otherwise all sections with any number of hits (larger than zero) are colored the same green.
-
-## Real-time Log Viewer
-- `vdm-vscode.real-timeLogViewer.scaleWithEditorFont`: If enabled the elements of the log viewer will scale relative to the current font size of the editor. Otherwise a fixed font size of 15 will be used for the relative scaling.
-- `vdm-vscode.real-timeLogViewer.matchTheme`: If enabled colours of the log viewer will be from the current theme of the editor. Otherwise predefined colours will be used.
-- `vdm-vscode.real-timeLogViewer.fontSize`: Font size to use for the relative scaling of elements in the diagram. Only used if _Scale With Font_ is disabled.
-
-## Encoding
-- `vdm-vscode.encoding.showWarning`: If enabled, shows a warning if document encoding is not UTF-8.
-
-## Java Code Generation
-- `vdm-vscode.javaCodeGen.concurrencyMechanisms`: Generate concurrency mechanisms.
-- `vdm-vscode.javaCodeGen.disableCloning`: Disable cloning (may lead to code being generated that does not preserve the semantics of the input specification).
-- `vdm-vscode.javaCodeGen.outputPackage`: Choose output package e.g : my.code.
-- `vdm-vscode.javaCodeGen.sequencesAsStrings`: Generate character sequences as strings.
-- `vdm-vscode.javaCodeGen.skipClassesModules`: Skip classes/modules during the code generation process. Separate by ';' e.g : World;Env.
-- `vdm-vscode.javaCodeGen.vdmLocationInformation`: Generate VDM location information for code generated constructs.
-
-## Server
-- `vdm-vscode.server.classPathAdditions`: Array of folders and/or jar file paths that should be used with the language server.
-- `vdm-vscode.server.highPrecision`: Use high precision server that use more memory for variables ("on" or "off").
-- `vdm-vscode.server.JVMArguments`: Arguments for the JVM that is executing the server (e.g. -Xmx2g).
-- `vdm-vscode.server.logLevel`: Log server actions at different levels.
-- `vdm-vscode.server.strict`: Activate the VDMJ -strict flag that highlights (with warnings) where a specification is taking advantage of lenient parsing rule.
-- `vdm-vscode.server.verbose`: Activate the VDMJ -verbose flag that sends detailed information to the VDMJ console.
-
-### Development
-- `vdm-vscode.server.development.experimentalServer`: Use an experimental/external server. If enabled the client will not launch a server but instead connect to one that is running in another process. E.g. executing the VDMJ server in a debugger.
-- `vdm-vscode.server.development.lspPort`: Port used for the LSP/SLSP connection when `experimentalServer` is enabled.
-
-### Libraries
-- `vdm-vscode.server.libraries.includeDefaultLibraries`: Include the default libraries that are packaged with the extension.
-- `vdm-vscode.server.libraries.VDM-Libraries`: A list containing library jar paths. Adding a folder path will load all library jars in the folder. If using a relative path it is expected to be defined at the 'folder' settings level as the path is expected to be relative to the corresponding project.
-
-### Standard I/O
-- `vdm-vscode.server.stdio.activateStdoutLogging`: Activate logging of stdout/stderr to terminal window.
-- `vdm-vscode.server.stdio.stdioLogPath`: File path for directory that should be used to store stdout/stderr logs. If empty, terminal logging is used instead of file logging.
-
-## Trace
-- `vdm-vscode.trace.server`: Enables tracing of communication between VS Code and the VDMJ language server. The trace may contain file paths, source code, and other potentially sensitive information from your project.
-
-## Translate
-- `vdm-vscode.translate.general.allowSingleFileTranslation`: If enabled, translates only the selected file. If disabled, translate is always applied to the whole project.
-- `vdm-vscode.translate.general.storeAllTranslations`: If enabled stores each translation in a timestamped folder instead of overwriting the previouse content.
-
-### Translate to LaTeX
-- `vdm-vscode.translate.latex.insertCoverageTables`: Insert coverage tables in the Latex translation.
-- `vdm-vscode.translate.latex.markCoverage`: Mark coverage in the Latex translation.
-- `vdm-vscode.translate.latex.modelOnly`: Only model part will be included in the Latex translation, i.e., everything enclosed within `\begin{vdm_al}` and `\end{vdm_al}`.
+## Server Settings
+- `vdm-vscode.server.JVMArguments`
+JVM arguments used when launching the server.
+- `vdm-vscode.server.classPathAdditions`
+List of folder and/or file paths that should be included in the class path for the language server. Examples of things to add to the classpath are external format readers and QuickCheck strategies; to add libraries, plugins or annotations, instead use the configuration 'Server > Extension Search Paths' for better integration. [Find folders](command:vdm-vscode.addFoldersToClassPath), [Find files](command:vdm-vscode.addFilesToClassPath), or type in manually.
+- `vdm-vscode.server.highPrecision`
+Use high precision variant of VDMJ.
+- `vdm-vscode.server.strict`
+Activate the VDMJ -strict flag that highlights (with warnings) where a specification is taking advantage of lenient parsing rule.
+- `vdm-vscode.server.release`
+Activates the selected release of VDMJ, allowing VDMJ to parse specs that adhere to the this VDM release. Either "classic" or "vdm10".
+- `vdm-vscode.server.extensionSearchPaths`
+Specifies additional paths to search for VDMJ extensions, i.e. plugins, libraries and annotations. Other types of extensions are not natively supported by the extension, and will need to be added to the class path through the 'Server > Class Path Additions' configuration. The paths can either point directly to an extension jar or a directory containing multiple extension jars. [Add directories to the search path](command:vdm-vscode.addExtensionJarFolders), [Add jars to the search path](command:vdm-vscode.addExtensionJars), or type a path manually.
+- `vdm-vscode.server.plugins.enabled`
+Plugins to enable/disable. If a plugin is enabled in the User settings but explicitly disabled in the Workspace or Workspace Folder settings, the Workspace settings take precedence. This setting only affects plugins found in the search paths.
+- `vdm-vscode.server.annotations.enabled`
+Annotations to enable/disable. If an annotation is enabled in the User settings but explicitly disabled in the Workspace or Workspace Folder settings, the Workspace settings take precedence. This setting only affects annotations found in the search paths. Built-in annotations are enabled by default and must be explicitly disabled if not needed.
+## Code Generation Settings
+- `vdm-vscode.javaCodeGen.disableCloning`
+Disable cloning (may lead to code being generated that does not preserve the semantics of the input specification)
+- `vdm-vscode.javaCodeGen.sequencesAsStrings`
+Generate character sequences as strings
+- `vdm-vscode.javaCodeGen.concurrencyMechanisms`
+Generate concurrency mechanisms
+- `vdm-vscode.javaCodeGen.vdmLocationInformation`
+Generate VDM location information for code generated constructs
+- `vdm-vscode.javaCodeGen.outputPackage`
+Choose output package e.g : my.code
+- `vdm-vscode.javaCodeGen.skipClassesModules`
+Skip classes/modules during the code generation process. Separate by ';' e.g : World;Env
+## Translation Settings
+- `vdm-vscode.translate.latex.modelOnly`
+Only model part will be included in the Latex translation, i.e., everything enclosed within '\\begin{vdm_al}' and '\\end{vdm_al}'
+- `vdm-vscode.translate.latex.markCoverage`
+Mark coverage in the Latex translation
+- `vdm-vscode.translate.latex.insertCoverageTables`
+Insert coverage tables in the Latex translation
+- `vdm-vscode.translate.general.storeAllTranslations`
+Stores each translation in a timestamped folder instead of overwriting the previous content
+- `vdm-vscode.translate.general.allowSingleFileTranslation`
+If enabled, translates only the selected file. If disabled, translate is always applied to the whole project
+- `vdm-vscode.translate.isabelle.strict`
+Strict handling of certain errors (e.g. print output or not, raise VDMJ warnings as translation errors, etc.).
+- `vdm-vscode.translate.isabelle.maxErrors`
+Maximum number (default=100) of translation errors to report. This is similar to VDMJ's maxErrors
+- `vdm-vscode.translate.isabelle.isaVersion`
+Isabelle/HOL version target for translation.
+- `vdm-vscode.translate.isabelle.reportVDMWarnings`
+Report VDMJ warnings as part of the plugin output.
+- `vdm-vscode.translate.isabelle.debug`
+Report VDMJ warnings as part of the plugin output.
+- `vdm-vscode.translate.isabelle.linientInvCheck`
+Exu invariant type checks allow subtyping instead of explicit invariant/pre calls.
+- `vdm-vscode.translate.isabelle.retypecheck`
+Exu module sorting creates a new module, which you can re typecheck to ensure no VDM type errors have occured as a result of sorting.
+- `vdm-vscode.translate.isabelle.linientPost`
+Translate VDM source as an Isabelle comment alongside its translation.
+- `vdm-vscode.translate.isabelle.printVDMComments`
+Prints VDM user comments as Isabelle comments when true, or ignore them when false.
+- `vdm-vscode.translate.isabelle.printIsaComments`
+Prints Isabelle translation comments to the user (e.g., explanatory comments about translation's implicit VDM checks).
+- `vdm-vscode.translate.isabelle.runExu`
+Chooses whether to run the Exu VDM analyser prior to translation. Exu will provide information about VDM style and potential translation issues.
+- `vdm-vscode.translate.isabelle.valueAsAbbreviation`
+Translate VDM values as Isabelle abbreviations when true, and as Isabelle definitions when false.
+- `vdm-vscode.translate.isabelle.translateTypeDefMinMax`
+Translate VDM min_T or max_T when translating ordering predicates for type definitions.
+- `vdm-vscode.translate.isabelle.printVDMSource`
+Translate VDM source as an Isabelle comment immediately before its translation.
+- `vdm-vscode.translate.isabelle.printLocations`
+Translate VDM source location information as an Isabelle comment alongside its VDM source translation.
+- `vdm-vscode.translate.isabelle.runIsapog`
+Translate VDM POs as a separate theory file associated with the recently translated VDM model.
+- `vdm-vscode.translate.isabelle.createPogLocaleLemmas`
+Translate VDM POs within an Isabelle locale with separate lemmas per PO.
+- `vdm-vscode.translate.isabelle.proofStrategy`
+Proof strategy choice for the `isapog` plugin. It determines what kind of proof script the plugin will generate for the translated PO.
+## Other Settings
+- `vdm-vscode.coverage.UseHeatmapColouring`
+If enabled, the number of hits (larger than zero) corresponds to a brighter green. If disabled, all sections with any number (hits larger than zero) are colored the same green.
+- `vdm-vscode.coverage.OverlayLatestCoverage`
+If enabled, the latest generated coverage is utilised for overlaying. If disabled, it is possible to choose which coverage should be used for overlaying.
+- `vdm-vscode.encoding.showWarning`
+If enabled, shows a warning if document encoding is not UTF-8
+- `vdm-vscode.combinatorialTesting.groupSize`
+Determine the maximum group size for tests in the combinatorial testing view
+- `vdm-vscode.codeLenses.enabled`
+Enable/disable code lenses
+- `vdm-vscode.vdmtools.path.vdmpp`
+Path to VDMTools for VDM++.
+- `vdm-vscode.vdmtools.path.vdmsl`
+Path to VDMTools for VDM-SL.
+- `vdm-vscode.real-timeLogViewer.scaleWithEditorFont`
+Enable scaling of the view relative to the current font size of the editor
+- `vdm-vscode.real-timeLogViewer.matchTheme`
+Enable colours of the view to match the current theme of the editor
+- `vdm-vscode.real-timeLogViewer.fontSize`
+Font size to use for the relative scaling of elements in the diagram. Only used if `#vdm-vscode.other.real-timeLogViewer.scaleWithEditorFont#` is disabled
+## Development Settings
+- `vdm-vscode.trace.server`
+Enables tracing of LSP messages between VS Code and the VDMJ language server. The trace may contain file paths, source code, and other potentially sensitive information from your project
+- `vdm-vscode.trace.debug`
+Enables tracing of DAP messages
+- `vdm-vscode.server.development.experimentalServer`
+Use experimental server. True if the client should not launch the server, but connect to a server on a socket connection determined by `#vdm-vscode.server.development.experimentalServer#`.
+- `vdm-vscode.server.development.lspPort`
+Port used for LSP. NOTE: Only used when `#vdm-vscode.server.development.experimentalServer#` is active.
+- `vdm-vscode.server.logLevel`
+Enables logging of the VDMJ server to a file [in this folder](command:vdm-vscode.openServerLogFolder). This log can be used to diagnose server issues. The log may contain file paths, source code, and other potentially sensitive information from your project.
+- `vdm-vscode.server.stdio.activateStdoutLogging`
+Activate logging of stdout/stderr to the terminal window. NOTE: This may cause performance slowdown if specifications have many annotations.
+- `vdm-vscode.server.stdio.stdioLogPath`
+File path for the directory that should be used to store stdout/stderr logs. NOTE: If empty, terminal logging is used instead of file logging. The setting is only used when `#vdm-vscode.server.stdio.activateStdoutLogging#` is active.
+- `vdm-vscode.server.verbose`
+Activate the VDMJ -verbose flag that sends detailed information to the VDMJ console.
