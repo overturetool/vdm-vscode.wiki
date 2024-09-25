@@ -7,7 +7,9 @@ To overcome this issue we can generate _Proof Obligations_ (POs) for all the pla
 Each PO is formulated as a predicate that must hold at a particular place in the VDM model if it is error-free, and so it may have particular context information associated with it. 
 POs can be considered as constraints that will guarantee the internal integrity of a VDM model, if they are all met.
  
-In the future, it may be possible to automatically prove these constraints with a proof component in the IDE, but currently the tool can only perform a lightweight check of obligations, called `QuickCheck`. Each PO has an initial "Status" that is either `Proved`, `Unproved` or `Unchecked`. The `QuickCheck` button will invoke the lightweight check that may change the status to `Failed`, `Provable` or `Maybe`, indicating that the PO is definitely falsifiable, probably provable or that we cannot be certain either way.
+In the future, it may be possible to automatically prove these constraints with a proof component in the IDE, but currently the tool can only perform a lightweight check of obligations, called a `QuickCheck`. Each PO has an initial "Status" that is either `Proved`, `Unproved` or `Unchecked`. The `QuickCheck` button will invoke the lightweight check that may change the status to `Failed`, `Provable` or `Maybe`, indicating that the PO is definitely falsifiable, probably provable or that we cannot be certain either way.
+
+After a QuickCheck, clicking on the Status may open a small sub-window with extra information at the bottom of the POG view. This information may also be displayed in-line in the editor as a warning. In the case of `Failed` POs that have a counterexample, the sub-window may offer a `Debug example` button, which will launch an execution of the function enclosing the PO, passing the counterexample values as arguments.
 
 # The Proof Obligation View
 The proof obligation generator (POG) is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
@@ -26,8 +28,6 @@ Note that in the Proof Obligation View, each proof obligation has four component
 - **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
 - **Status**: The proof status of the PO - `Unproved`, `Unchecked`, `Failed`, `Provable`, or `Maybe`.
-
-After a QuickCheck, clicking on the Status may open a small sub-window with extra information at the bottom of the POG view. This information may also be displayed in-line in the editor as a warning.
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
