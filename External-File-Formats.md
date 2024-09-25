@@ -14,7 +14,7 @@ In order to prevent accidental modification to the extracted files, the extracti
 
 ![Read Only Warning](images/ReadOnlyFileWarning.png)
 
-Alternatively, the `files.readonlyFromPermissions` setting can be made `true`, which causes an immediate warning (with an override option) to appear when you attempt to edit an extracted file:
+Alternatively, the `files.readonlyFromPermissions` setting can be made `true`. This marks extracted files as locked, and causes an immediate warning (with an override option) to appear when you attempt to edit them:
 
 ![Read Only Warning](images/ReadOnlyFileWarning2.png)
 
