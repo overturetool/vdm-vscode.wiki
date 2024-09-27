@@ -41,26 +41,10 @@ This generates word files corresponding to the VDM specification in the project 
 
 # Translate to Isabelle
 To use this functionality, right-click on a file or folder and select **VDM > Translate to Isabelle**.
-This generates Isabelle files corresponding to the VDM specification in the project subfolder named `.generated/isabelle`.
+This generates Isabelle `*.thy` files corresponding to the VDM specification in the project subfolder named `.generated/isabelle`.
 Note: The Translate to Isabelle feature is only available for VDM-SL.
 
-## Getting the latest version
-The VDM to Isabelle translation is provided by [Leo Freitas](https://github.com/leouk) and can be found [here](https://github.com/leouk/VDM_Toolkit/tree/main/plugins/vdm2isa). 
-Thus, it may not always be up to date with his latest development.
-If you want to make sure that you have the latest version, follow the guide in the [README](https://github.com/leouk/VDM_Toolkit/tree/main/plugins/vdm2isa#readme) to compile the .jar file with the vdm2isa plugin.
-
-You can then replace the existing .jar with the new one. Or link to the new jar using the setting `vdm-vscode.server.plugins`, like:
-
-~~~
-"vdm-vscode.server.plugins": [
-    {
-        "name" : "vdm2isa alpha release",
-        "classname" : "plugins.ISAPluginSL",
-        "jar" : "the/location/where/you/put/the/jar/vdm2isa-4.4.5-SNAPSHOT-220218.jar",
-        "dialects": ["vdmsl"]
-    }
-],
-~~~
+The Isabelle translation plugin is currently being updated to allow it to be installed via a separate VSCode extension. If you need the functionality urgently, please contact the Overture team.
 
 # Translate to/from UML
 
