@@ -9,25 +9,35 @@ POs can be considered as constraints that will guarantee the internal integrity 
  
 In the future, it may be possible to automatically prove these constraints with a proof component in the IDE, but currently the tool can only perform a lightweight check of obligations, called a `QuickCheck`. Each PO has an initial "Status" that is either `Unproved` or `Unchecked`. The `QuickCheck` button will invoke the lightweight check that may change the status to `Failed`, `Provable` or `Maybe`, indicating that the PO is definitely falsifiable, probably provable or that we cannot be certain either way.
 
-After a QuickCheck, clicking on the Status may open a small sub-window with extra information at the bottom of the POG view. This information may also be displayed in-line in the editor as a warning. In the case of `Failed` POs that have a counterexample, the sub-window offers a `Debug example` button, which will launch an execution of the function enclosing the PO, passing the counterexample values as arguments. You will also see a code lens, titled "PO #nnn" that appears in the editor above the location of POs that have failed counterexamples. Clicking the code lens will also launch an execution using the counterexample arguments (you will be prompted to confirm them, like a `Launch|Debug` lens).
+After a QuickCheck, hovering over the Status will display a small hover panel with extra information. This information may also be displayed in-line in the editor as a warning. Clicking on the status of the PO may also navigate directly to the relevant PO in the view. You will also see a code lens, titled "PO #nnn" that appears in the editor above the location of POs that have failed counterexamples or witnesses. Clicking the code lens will also launch an execution using the counterexample/witness arguments (you will be prompted to confirm them, like a `Launch|Debug` lens).
 
 # The Proof Obligation View
-The proof obligation generator (POG) is invoked either on a VDM project (and then POs for all the VDM model files will be generated) or for one selected VDM file. Right-click the file in the Explorer and then select **Run Proof Obligation Generation**. 
+The proof obligation generator (POG) can be invoked in two ways:
+- **Right-click** a file in the Explorer and select **Run Proof Obligation Generation** to generate POs for that single VDM file.
+- **Editor toolbar button**: click the POG button in the editor toolbar to invoke POG on the entire VDM project (and then POs for all the VDM model files will be generated).
+
 VSCode will open a special Proof Obligation view.
 
 ![Proof Obligations](images/ProofObligations.png)
 
 Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt, as long as the Proof Obligations view remains open.
+A progress bar is displayed at the bottom of the view while generation in in progress for projects that include more than 20 POs, a `Cancel` button will also be available to interrupt the process.
 
 In this view, information about the proof obligations is displayed and several options are available to sort the proof obligations.
 You can also quickly navigate to the location in the specification that is responsible for the proof obligation by clicking the icon at the left of each proof obligation.
 You can expand or collapse all POs and you can perform a QuickCheck if you update the specification. You can also filter the POs using `Filter`. QuickCheck will only check the obligations filtered.
+
+If any POs from the server are missing from the view (e.g. when an operation generates too many alternative paths through its body), a warning indicator will be shown at the top of the view and in the editor. A `Go to definition` button will also be available to navigate to the related definition in the editor.
 
 Note that in the Proof Obligation View, each proof obligation has four components:
 - **ID**: A unique number for that PO
 - **Kind**: The PO type
 - **Name**: The name of the definition in which the proof obligation is located
 - **Status**: The proof status of the PO - `Unproved`, `Unchecked`, `Failed`, `Provable`, or `Maybe`.
+
+## Dependent Proof Obligations
+The discharge of POs depends critically on the adequacy of invariants, preconditions and postconditions. To support this process, a code lens titled `Dep POs` appears over the constraints.
+Selecting this code lens filters the Proof Obligation view to show only those POs directly affected by the chosen constraint.
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
