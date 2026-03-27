@@ -42,7 +42,7 @@ A debugging session can be initiated using the generated widgets next to executa
 
 # Proof Obligation Generation
 Proof obligation generation can be performed for a specification by accessing the editor context menu (right-clicking in the editor window). Alternatively, the explorer context menu can be used by right-clicking a VDM file in the explorer window.
-<br><br> <img src="images/POG.gif" width="1000">
+<br><br> <img src="images/ProofObligationGeneration.gif" width="1000">
 
 # Combinatiorial Testing
 Combinatorial testing can be performed for a given specification by accessing the "Combinatorial Testing" menu in the activity bar.

@@ -18,7 +18,7 @@ The proof obligation generator (POG) can be invoked in two ways:
 
 VSCode will open a special Proof Obligation view.
 
-![Proof Obligations](images/ProofObligations.png)
+![Proof Obligations](images/ProofObligationsView.png)
 
 Once you have generated POs for a VDM project for the first time, they will automatically be re-generated whenever the project is rebuilt, as long as the Proof Obligations view remains open.
 A progress bar is displayed at the bottom of the view while generation in in progress for projects that include more than 20 POs, a `Cancel` button will also be available to interrupt the process.
@@ -29,6 +29,8 @@ You can expand or collapse all POs and you can perform a QuickCheck if you updat
 
 If any POs from the server are missing from the view (e.g. when an operation generates too many alternative paths through its body), a warning indicator will be shown at the top of the view and in the editor. A `Go to definition` button will also be available to navigate to the related definition in the editor.
 
+![Missing POs](images/MissingPOs.png)
+
 Note that in the Proof Obligation View, each proof obligation has four components:
 - **ID**: A unique number for that PO
 - **Kind**: The PO type
@@ -38,6 +40,8 @@ Note that in the Proof Obligation View, each proof obligation has four component
 ## Dependent Proof Obligations
 The discharge of POs depends critically on the adequacy of invariants, preconditions and postconditions. To support this process, a code lens titled `Dep POs` appears over the constraints.
 Selecting this code lens filters the Proof Obligation view to show only those POs directly affected by the chosen constraint.
+
+![Dependent Proof Obligations](images/DepPOs.png)
 
 # Categories of Obligation
 POs can be divided into different categories depending upon their nature.
