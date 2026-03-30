@@ -71,5 +71,6 @@
   - [Formatting](Developer#Formatting)
   - [Repository Management](Developer#Repository-Management)
   - [SLSP Development](Developer#SLSP-Development)
+  - [GUI Testing Checklist](GUI-Testing-Checklist)
   - [Release Checklist](Developer#Release-Checklist)
   - [Feature Matrix](Developer#Feature-Matrix)
