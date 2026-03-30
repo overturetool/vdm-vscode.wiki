@@ -45,6 +45,53 @@ More information on this can be found in our papers: [Visual Studio Code VDM Sup
 
 When adding new client features that use the SLSP protocol, please follow the software design described in the [design section](Design#slsp-client-features).
 
+# GUI Testing Checklist
+
+Before VDM-VSCode is released it must be checked that all of the basic operations of the tool are sound. The following is a check-list for testing the GUI.
+
+* Creating projects
+  * For each type: SL, PP, RT
+    * File/New/Project
+    * Check inclusion of libraries
+  * Check creation of new files in a project
+* Editor
+  * Check for syntax errors as you type
+  * Check for type checking as you save
+  * Check editor matches Outline view and Outline navigation works
+  * Check problems appear in Problems view and link with editor
+* Execution
+  * Creation of a launcher
+  * Check entry point, remote control and Console modes
+  * Check generate coverage, including PDF output
+  * Check runtime launch settings
+  * Check output appears in Console
+* Debugging
+  * Check the layout of the perspective
+  * Create a breakpoint and check stack
+  * Check single stepping, step into, step over and stop
+  * Debug multi-threaded spec with breakpoints
+  * Check that invariant failures trap into debugger
+  * Check that deadlock traps into debugger
+  * Check variable displays at breakpoint, including history counters
+  * Try skip all breakpoints
+  * Create some "watches" and check they are evaluated at breaks
+* Combinatorial Testing
+  * Check the layout of the perspective
+  * Perform a basic CT test and check results
+  * Perform a large CT test and check nesting of results
+  * Perform a CT test with filtering and check results
+* Proof Obligations
+  * Check the layout of the perspective
+  * Generate a reasonable set of POs and check display
+  * Check linked navigation in Editor view
+  * Check QuickCheck results and navigation
+* Workspace Settings
+  * Check VDMTools integration
+* Code Generation
+  * Check basic generation works
+* Miscellaneous
+  * Check basic VSCode functions, like Find in Files, Search etc.
+
 # Release Checklist
 1. Update VDMJ jars based on the `master` and `highprecision` branches. Write to Nick to make sure that everything has been merged.
 1. Check that the wiki is up-to-date (remember to update [Usage GIFs](Usage-GIFs) and [Settings](Settings))
