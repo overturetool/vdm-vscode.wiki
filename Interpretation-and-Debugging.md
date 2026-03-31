@@ -7,6 +7,8 @@ The first part of the dialog does not apply to VDM (you cannot open and run an i
 
 ![Debugging Console](images/DebuggingConsole.png)
 
+Note that if the interpreter is started without first opening a VDM file, a full typecheck of the project will be triggered automatically before the session begins. For large projects, this may take a few seconds, but the interpreter will start as normal once the typecheck completes.
+
 In this state, you may enter commands (the `help` command is a good start) which are submitted to the interpreter. The most important of these is the `print` command (which can be abbreviated to `p`). The syntax is `print <expression>` and this is the usual way in which evaluations are started. The result of an expression evaluation is returned to the console, along with an indication of how long it took.
 
 Note that the `>` prompt has command line recall, using the up-arrow key, which allows you to easily re-run commands or edit previous commands.
