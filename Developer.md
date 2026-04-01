@@ -65,6 +65,7 @@ Before VDM-VSCode is released it must be checked that all of the basic operation
   * Check generate coverage, including PDF output
   * Check runtime launch settings
   * Check output appears in Console
+  * Check the RemoteControl (Conway) example project
 * Debugging
   * Check the layout of the perspective
   * Create a breakpoint and check stack
@@ -75,16 +76,19 @@ Before VDM-VSCode is released it must be checked that all of the basic operation
   * Check variable displays at breakpoint, including history counters
   * Try skip all breakpoints
   * Create some "watches" and check they are evaluated at breaks
+  * Try some function, and conditional breakpoints
 * Combinatorial Testing
   * Check the layout of the perspective
   * Perform a basic CT test and check results
   * Perform a large CT test and check nesting of results
   * Perform a CT test with filtering and check results
+  * Debug a failed/successful test
 * Proof Obligations
   * Check the layout of the perspective
-  * Generate a reasonable set of POs and check display
+  * Generate a reasonable set of POs and check display, including "cancel"
   * Check linked navigation in Editor view
-  * Check QuickCheck results and navigation
+  * Check QuickCheck results and navigation, including "cancel"
+  * Run QuickCheck over the example suite and check for errors
 * Workspace Settings
   * Check VDMTools integration
 * Code Generation
