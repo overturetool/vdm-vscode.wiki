@@ -54,6 +54,8 @@ Before VDM-VSCode is released it must be checked that all of the basic operation
     * File/New/Project
     * Check inclusion of libraries
   * Check creation of new files in a project
+  * Check vdmignore file behaviour
+  * Check delete of files in a project
 * Editor
   * Check for syntax errors as you type
   * Check for type checking as you save
@@ -94,7 +96,7 @@ Before VDM-VSCode is released it must be checked that all of the basic operation
 * Code Generation
   * Check basic generation works
 * Miscellaneous
-  * Check basic VSCode functions, like Find in Files, Search etc.
+  * Check basic VSCode functions, like Find in Files, Search, F12, Shift-F12, type hierarchy etc.
 
 # Release Checklist
 1. Update VDMJ jars based on the `master` and `highprecision` branches. Write to Nick to make sure that everything has been merged.
