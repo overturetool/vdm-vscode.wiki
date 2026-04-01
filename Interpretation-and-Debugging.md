@@ -43,7 +43,7 @@ To edit a breakpoint's options, either right-click the breakpoint in the editor 
 ![Breakpoint Options](images/BreakpointOptions.png)
 
 # Function Breakpoints
-In addition to line breakpoints, you can set **function breakpoints** by clicking the `+` button in the Breakpoints panel header and typing a function name. The debugger will then stop whenever that function or operation is entered, without needing to know which line it is on.
+In addition to line breakpoints, you can set **function breakpoints** by clicking the `+` button in the Breakpoints panel header and typing a function name. The debugger will then stop whenever that function or operation is entered, without needing to know which line it is on. The default module or class will be assumed, but if you have a multi-module project, you can specify the full name of the function, like ``Utils`nat2str``. Note that function breakpoint markers (red triangles) will only appear when you in an active debug session.
 
 ![Function Breakpoints](images/FunctionBreakpoints.png)
 
