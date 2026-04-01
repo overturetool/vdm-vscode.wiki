@@ -70,6 +70,8 @@ In general, multiple launch configurations can be created in `launch.json` and s
 
 Note that the result of the evaluation is shown immediately ("Example(5) = 123") and the session is automatically disconnected. If there were breakpoints set, `F5` would respect them and stop. Alternatively, you can run with CTRL+F5 (or use the `Run` menu) to ignore breakpoints.
 
+Launch configurations also support **curried functions** and **polymorphic functions**. Launch and Debug lenses appear above both just like normal functions. When activated, you will be prompted to enter each argument group separately for curried functions, and to enter type parameters for polymorphic functions. Both can also be supplied in the `command` field (e.g. `p f(x)(y)` for curried and `p f[nat](x)` for polymorphic).
+
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
 These appear above their respective definitions.
