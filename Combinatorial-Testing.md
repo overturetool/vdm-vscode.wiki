@@ -30,7 +30,7 @@ If you want to add filtering options, which will reduce the number of executed t
 | Reset                 | Reset all the filter options |
 | OK                    | Confirm Changes |
 
-The filter options are used when you execute the test trace with the button (**Filtered Evaluation**).
+The filter options are used when you execute the test trace with the button (**Filtered Evaluation**), available at the level of individual tests, so on the ``E`T1`` level in the example above.
 
 If you want to filter the combinatorial tests based on their verdict, you can click on (**Show selected tests**) and select one or many options between: ’Passed’, ’Failed’, ’Inconclusive’ and ’Filtered’.
 
