@@ -27,6 +27,26 @@ You can see that the top frame has an Argument of `a: 1`. There is a call stack 
 
 Normally, you would close an interpreter/debug session with the `quit` command (or just `q`), or you can click the red stop button.
 
+# Breakpoint Options
+To edit a breakpoint's options, either right-click the breakpoint in the editor gutter and select **Edit Breakpoint**, or click the pencil icon next to it in the Breakpoints panel. Four options are available:
+
+- **Expression/Hit Count**: Both of these fields accept either a boolean VDM expression (e.g. `a > 5`) or a hit count condition. Hit count conditions use the following syntax:
+  - `= 123` - stop exactly on the 123rd hit
+  - `> 123` - stop after more than 123 hits
+  - `>= 123` - stop on the 123rd hit and every one after
+  - `mod 123` - stop on every 123rd hit (i.e. every multiple of 123)
+
+- **Log Message**: Logs a message to the Debug Console instead of stopping. You can embed VDM expressions in `{curly braces}`, e.g. `Current value is {a}`, and they will be evaluated and substituted in the output.
+
+- **Wait for Breakpoint**: Pauses execution at this breakpoint until another specified breakpoint is hit first.
+
+![Breakpoint Options](images/BreakpointOptions.png)
+
+# Function Breakpoints
+In addition to line breakpoints, you can set **function breakpoints** by clicking the `+` button in the Breakpoints panel header and typing a function name. The debugger will then stop whenever that function or operation is entered, without needing to know which line it is on.
+
+![Function Breakpoints](images/FunctionBreakpoints.png)
+
 # Configuring Launches
 The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To enable this, you can add a configuration in a file called `launch.json`.
 
