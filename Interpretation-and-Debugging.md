@@ -1,3 +1,23 @@
+# Quick Interpreter
+The Quick Interpreter allows you to evaluate VDM-SL expressions without loading a specification. This is useful for quick calculations and experimentation.
+
+To open it, use the command palette and run `VDM: Open Quick Interpreter` or click `Open Quick Interpreter` from the VDM submenu.
+A terminal will open showing the working directory and a `>` prompt, where you can type VDM-SL expressions:
+
+![QuickInterpreter Start](images/QI-start.png)
+
+One of the most useful commands is `print` (abbreviated `p`), which evaluates a VDM-SL expression and prints the result. For example:
+
+![QuickInterpreter Example](images/QI-example.png)
+
+Note that the `>` prompt has **command recall** using the up and down arrow keys, which allows you to easily re-run or edit previous commands. Left and right arrow keys allow you to move within the current line.
+
+Since no specification is loaded, the interpreter is only useful for **pure expression evaluation**. Commands that operate on a specification (such as `modules`, `files`, `coverage`, `pog`, etc.) will typically return no result. Type `help` to see all available commands.
+
+Note that some commands (e.g. `assert` and `script`) read from files relative to the working directory shown at startup.
+
+The Quick Interpreter uses the standard precision VDMJ jar by default, or the high precision jar if the active project has `vdm-vscode.server.highPrecision` set to `true`. Any JVM arguments configured in `vdm-vscode.server.JVMArguments` are also respected.
+
 # Starting the Interpreter
 As long as you use the executable subset of VDM, you can test your specifications by running them in an interpreter, which will also allow you to debug them. To start the VDM interpreter, click on the `Run & Debug` icon on the activity bar (on the left of the UI, or type CTRL-SHIFT-D). If you have not run any projects in your workspace before, you will see a page like this:
 
