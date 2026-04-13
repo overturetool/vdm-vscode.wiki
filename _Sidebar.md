@@ -14,6 +14,7 @@
   - [Code Completion](Editor-Features#Code-Completion)
 - [Including and Excluding Project Files](Including-and-Excluding-Project-Files)
 - [Interpretation and Debugging](Interpretation-and-Debugging)
+  - [Quick Interpreter](Interpretation-and-Debugging#quick-interpreter)
   - [Starting the Interpreter](Interpretation-and-Debugging#Starting-the-Interpreter)
   - [Configuring Launches](Interpretation-and-Debugging#Configuring-Launches)
   - [Launch and Debug Lenses](Interpretation-and-Debugging#Launch-and-Debug-Lenses)
