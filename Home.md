@@ -9,5 +9,6 @@ The project has been made possible by many contributors from the VDM community, 
 * Nick Battle [@nickbattle](https://github.com/nickbattle)
 * Hugo D. Macedo [@idhugoid](https://github.com/idhugoid)
 * Leo Freitas [@leouk](https://github.com/leouk)
+* Carlo Rende [@c4rlo14](https://github.com/c4rlo14)
 
 Thank you so much!
