@@ -118,7 +118,7 @@ Before VDM-VSCode is released it must be checked that all of the basic operation
    1. Target: `main`
    1. Write a description that links to the milestone and shows the highlights of that release
    1. Attach the `.vsix` file containing the extension
-1. Upload the `.vsix` file to the VS Code marketplace
+1. Upload the `.vsix` file to the VS Code marketplace. To do this you need to be **added as a member** to the publisher (*overturetool*) organisation on the marketplace (contact Nick Battle).
 
 # Feature Matrix
 | Feature                            | Overture | VDMJ/VDM VSCode |
