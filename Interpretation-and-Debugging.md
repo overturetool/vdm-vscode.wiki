@@ -94,6 +94,70 @@ Note that the result of the evaluation is shown immediately ("Example(5) = 123")
 
 Launch configurations also support **curried functions** and **polymorphic functions**. Launch and Debug lenses appear above both just like normal functions. When activated, you will be prompted to enter each argument group separately for curried functions, and to enter type parameters for polymorphic functions. Both can also be supplied in the `command` field (e.g. `p f(x)(y)` for curried and `p f[nat](x)` for polymorphic).
 
+# Configuring Launches via the Configure Project Panel
+All launch configuration options are available through the **Configure Project** panel, which can be opened via:
+- The gear icon in the editor bar when a VDM file is active;
+- The command palette: **VDM: Open VDM Settings Panel**;
+- Right-clicking a VDM file or folder in the Explorer.
+
+Navigate to the **Launch** tab to manage your launch configurations.
+
+![Configure Project Panel & Launch](images/ProjectConfig.png)
+
+## Creating a new launch configuration
+Click **Add Configuration** to open the template picker. You can choose from a set of predefined templates (see below), or select **Blank Configuration** to build one from scratch by toggling exactly the fields you need.
+
+Once created, click on a configuration card to expand it and edit its fields.
+
+![Add Configuration](images/AddConfig.png)
+
+## Field Reference
+| **Field** | **Description** |
+| ----- | ----------- |
+| **Name**  | Shown in the *Run & Debug* dropdown. **Required**. |
+| **No Debug** | Disable breakpoints and stepping. |
+| **Default Module or Class** | The default module or class if not specified in *Command*. |
+| **Command** | Expression to evaluate and exit, e.g. `p MyModule`/`Run()`. Same as typing at the interpreter prompt. |
+| **Trace** | Log the Debug Adapter Protocol (for diagnostics). |
+| **Remote Control** | Hand control to a remote controller script. |
+| **Enable Logging** | Log real-time events. VDM-RT only. |
+
+The **Advanced** sections within each configuration card exposes:
+- **Settings** – run-time check toggles (dynamic type checks, invariants, pre/post-conditions, measure checks) and precision level.
+- **VDMJ Property Overrides** – a subset of VDMJ properties that can be tuned per launch (scheduler timeslices, RT durations, interpreter limits, etc.).
+- **Params** – free-form key-value pairs passed through to the interpreter.
+
+## Common Examples
+
+### Start the console with a specific default module
+Create a new configuration using the **VDM: Console** template. Set **Default Module or Class** to your module name (e.g. `MyModule`). Leave everything else at its default.
+
+### Run an operation end exit, no debugging
+Use the **VDM: Entry Point (VDM-SL)** or **VDM: Entry Point (VDM++/-RT)** template. Enable **No Debug**, set **Default Module or Class**, and set **Command** to the expression to evaluate, e.g.: ``p MyModule`Run()`` or for VDM++/-RT: `p new Test1(1,2).Run()[nat](3)`.
+
+### Loosen a VDMJ property for a specific launch
+Create any configuration, expand its **Advanced** section, and scroll to **VDMJ Property Overrides**. Edit the relevant property, e.g. set `vdmj.in.powerset_limit` to `40`. This only affects this launch, it does not change the project-wide VDMJ properties.
+
+### Run with all interpretation checks disabled (faster execution)
+Use the **VDM: With Checks Disabled** template, which pre-fills the **Settings** sections with all checks turned off.
+
+### Run using a remote controller
+Use the **VDM: Remote Control** template and set the **Remote Control** field to the fully qualified class name of your controller, e.g. `com.example.MyController`.
+
+### Run VDM-RT with real-time logging
+Use the **VDM: RT with Logging** template, which enables the **Enable Logging** toggle.
+
+## Multiple Configurations
+You can have as many configurations as you like, they all appear in the *Run & Debug* dropdown in VS Code. Each function or operation in your specification also gets a **Launch | Debug** code lens that generates a configuration automatically.
+
+## Scoping to a subset of modules
+Launch configurations do not control which files are parsed or type-checked, that is determined at the project level before any launch runs. To restrict which files are included in a project, use:
+- `.vscode/vdmignore` – exclude files or folders matching patterns (like `.gitignore`).
+- `.vscode/ordering` – an explicit whitelist of files to include, in a specific order.
+- `.vscode/externals` – for non-VDM source files that embed VDM (`.docx`, `.tex`, etc.).
+
+See [Including and Excluding Project Files](Including-and-Excluding-Project-Files) for details. Note that these apply to the whole project, not per launch configuration. There is currently no way to load a different subset of modules for each launch entry.
+
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
 These appear above their respective definitions.
