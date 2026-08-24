@@ -17,6 +17,7 @@
   - [Quick Interpreter](Interpretation-and-Debugging#quick-interpreter)
   - [Starting the Interpreter](Interpretation-and-Debugging#Starting-the-Interpreter)
   - [Configuring Launches](Interpretation-and-Debugging#Configuring-Launches)
+  - [Configuring Launches via the Configure Project Panel](Interpretation-and-Debugging#configuring-launches-via-the-configure-project-panel)
   - [Launch and Debug Lenses](Interpretation-and-Debugging#Launch-and-Debug-Lenses)
   - [Advanced Launch Configurations](Interpretation-and-Debugging#Advanced-Launch-Configurations)
 - [Including Libraries](Including-Libraries)
