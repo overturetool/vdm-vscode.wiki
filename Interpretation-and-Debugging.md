@@ -71,9 +71,9 @@ Note that function breakpoint markers (red triangles) will only appear when you 
 
 # Configuring Launches via the Configure Project Panel
 All launch configuration options are available through the **Configure Project** panel, which can be opened via:
-- The gear icon in the editor bar when a VDM file is active;
-- The command palette: **VDM: Open VDM Settings Panel**;
-- Right-clicking a VDM file or folder in the Explorer.
+- The spanner 🔧 icon in the editor bar when a VDM file is active;
+- The command palette: **VDM: Configure Project**;
+- Right-clicking a VDM file or folder in the Explorer and then selecting **Configure Project...**.
 
 Navigate to the **Launch** tab to manage your launch configurations.
 
@@ -210,7 +210,10 @@ Launch configurations also support **curried functions** and **polymorphic funct
 # Launch and Debug Lenses
 To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
 These appear above their respective definitions.
-When pressing `Launch` or `Debug` a launch configuration is generated and launched immediately.
+When pressing `Launch` or `Debug` a prompt will pop up, asking whether to save the configuration or not. You can select:
+- **Just run, don't save** to launch the chosen operation or function once, without saving the configuration to `.vscode/launch.json`;
+- **Save this configuration to launch.json** to save the launch configuration to `.vscode/launch.json` and launched it immediately.
+
 If the operation/function has parameters you will be prompted to input these, the same applies if the class that the operation belongs to has a constructor that takes parameters. 
 
 **Example of a lens-generated launch configuration**
