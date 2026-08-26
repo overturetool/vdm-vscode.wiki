@@ -69,31 +69,6 @@ Note that function breakpoint markers (red triangles) will only appear when you 
 
 ![Function Breakpoints](images/FunctionBreakpoints.png)
 
-# Configuring Launches
-The example above requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To enable this, you can add a configuration in a file called `launch.json`.
-
-There are code lenses [described below](#Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
-
-To create a launch configuration, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
-
-![Debugging Launch](images/DebuggingLaunchJSON.png)
-
-The default settings are those used to launch the console as before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
-
-![Debugging Example](images/DebuggingLaunchExample.png)
-
-This will write the `launch.json` file into the `Example/.vscode` folder, and that in turn will make the option appear in the drop-down menu at the top of the `Run and Debug` panel. You will also notice that the default `Run and Debug` panel no longer offers to create a `launch.json` file or run a default console. Rather, it shows the debugger views (Variables, Call Stack and so on).
-
-![Debugging Example Menu](images/DebuggingExampleMenu.png)
-
-In general, multiple launch configurations can be created in `launch.json` and selected from this menu. The `F5` key automatically (re-)runs the last selected launch configuration (or you can use the `Run` menu). So with our "Example(5)" example above, pressing `F5` will produce the following:
-
-![DebuggingF5Execution](images/DebuggingF5Execution.png)
-
-Note that the result of the evaluation is shown immediately ("Example(5) = 123") and the session is automatically disconnected. If there were breakpoints set, `F5` would respect them and stop. Alternatively, you can run with CTRL+F5 (or use the `Run` menu) to ignore breakpoints.
-
-Launch configurations also support **curried functions** and **polymorphic functions**. Launch and Debug lenses appear above both just like normal functions. When activated, you will be prompted to enter each argument group separately for curried functions, and to enter type parameters for polymorphic functions. Both can also be supplied in the `command` field (e.g. `p f(x)(y)` for curried and `p f[nat](x)` for polymorphic).
-
 # Configuring Launches via the Configure Project Panel
 All launch configuration options are available through the **Configure Project** panel, which can be opened via:
 - The gear icon in the editor bar when a VDM file is active;
@@ -122,78 +97,8 @@ Once created, click on a configuration card to expand it and edit its fields.
 | **Remote Control** | Hand control to a remote controller script. |
 | **Enable Logging** | Log real-time events. VDM-RT only. |
 
-The **Advanced** sections within each configuration card exposes:
-- **Settings** – run-time check toggles (dynamic type checks, invariants, pre/post-conditions, measure checks) and precision level.
-- **VDMJ Property Overrides** – a subset of VDMJ properties that can be tuned per launch (scheduler timeslices, RT durations, interpreter limits, etc.).
-- **Params** – free-form key-value pairs passed through to the interpreter.
-
-## Common Examples
-
-### Start the console with a specific default module
-Create a new configuration using the **VDM: Console** template. Set **Default Module or Class** to your module name (e.g. `MyModule`). Leave everything else at its default.
-
-### Run an operation end exit, no debugging
-Use the **VDM: Entry Point (VDM-SL)** or **VDM: Entry Point (VDM++/-RT)** template. Enable **No Debug**, set **Default Module or Class**, and set **Command** to the expression to evaluate, e.g.: ``p MyModule`Run()`` or for VDM++/-RT: `p new Test1(1,2).Run()[nat](3)`.
-
-### Loosen a VDMJ property for a specific launch
-Create any configuration, expand its **Advanced** section, and scroll to **VDMJ Property Overrides**. Edit the relevant property, e.g. set `vdmj.in.powerset_limit` to `40`. This only affects this launch, it does not change the project-wide VDMJ properties.
-
-### Run with all interpretation checks disabled (faster execution)
-Use the **VDM: With Checks Disabled** template, which pre-fills the **Settings** sections with all checks turned off.
-
-### Run using a remote controller
-Use the **VDM: Remote Control** template and set the **Remote Control** field to the fully qualified class name of your controller, e.g. `com.example.MyController`.
-
-### Run VDM-RT with real-time logging
-Use the **VDM: RT with Logging** template, which enables the **Enable Logging** toggle.
-
-## Multiple Configurations
-You can have as many configurations as you like, they all appear in the *Run & Debug* dropdown in VS Code. Each function or operation in your specification also gets a **Launch | Debug** code lens that generates a configuration automatically.
-
-## Scoping to a subset of modules
-Launch configurations do not control which files are parsed or type-checked, that is determined at the project level before any launch runs. To restrict which files are included in a project, use:
-- `.vscode/vdmignore` – exclude files or folders matching patterns (like `.gitignore`).
-- `.vscode/ordering` – an explicit whitelist of files to include, in a specific order.
-- `.vscode/externals` – for non-VDM source files that embed VDM (`.docx`, `.tex`, etc.).
-
-See [Including and Excluding Project Files](Including-and-Excluding-Project-Files) for details. Note that these apply to the whole project, not per launch configuration. There is currently no way to load a different subset of modules for each launch entry.
-
-# Launch and Debug Lenses
-To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
-These appear above their respective definitions.
-When pressing `Launch` or `Debug` a launch configuration is generated and launched immediately.
-If the operation/function has parameters you will be prompted to input these, the same applies if the class that the operation belongs to has a constructor that takes parameters. 
-
-**Example of a lens-generated launch configuration**
-~~~
-{
-  "name": "Lens config: Debug Test1`Run",
-  "type": "vdm",
-  "request": "launch",
-  "noDebug": false,
-  "defaultName": "Test1",
-  "command": "p new Test1().Run()"
-}
-~~~
-
-Notice that the `name` starts with `Lens config:` if you remove this the launch configuration will not be overwritten the next time you activate a lens.
-
-# Advanced Launch Configurations
+## Advanced Launch Configurations
 In addition to the default entries, you can add advanced entries for various settings and properties.
-
-## Default Entries
-- **Name**: Name of the launch configuration which is displayed in the debug tab.
-- **Type**: Type of launch configuration. **Should always be `"vdm"`**.
-- **Request**: Request type. **Should always be `"launch"`**.
-- **No Debug**: An optional flag to disable debugging. If enabled (true), breakpoints etc. are disabled.
-- **Default Name**: The default module/class name to use, if not specified in the command.
-- **Command**: The command to execute in the VDMJ interpreter. If empty the interpreter console is launched.
-
-## Additional Entries
-A number of additional entries can be added to the launch configuration as needed. These are:
-- **Trace**: Enables logging of the Debug Adapter Protocol.
-- **Remote control**: Delegates the control of the interpreter, thus the remote controller is in charge of the execution or debug session.
-- **Settings**: Grouping of entries described below.
 
 ### The Settings Entry
 This entry is a grouping of a number of settings entries.
@@ -242,5 +147,82 @@ vdmj.in.powerset_limit
 vdmj.in.typebind_limit
 ~~~
 
-
 You can find out more about VDMJ properties [here](Changing-VDMJ-Properties).
+
+## Common Examples
+
+### Start the console with a specific default module
+Create a new configuration using the **VDM: Console** template. Set **Default Module or Class** to your module name (e.g. `MyModule`). Leave everything else at its default.
+
+### Run an operation end exit, no debugging
+Use the **VDM: Entry Point (VDM-SL)** or **VDM: Entry Point (VDM++/-RT)** template. Enable **No Debug**, set **Default Module or Class**, and set **Command** to the expression to evaluate, e.g.: ``p MyModule`Run()`` or for VDM++/-RT: `p new Test1(1,2).Run()[nat](3)`.
+
+### Loosen a VDMJ property for a specific launch
+Create any configuration, expand its **Advanced** section, and scroll to **VDMJ Property Overrides**. Edit the relevant property, e.g. set `vdmj.in.powerset_limit` to `40`. This only affects this launch, it does not change the project-wide VDMJ properties.
+
+### Run with all interpretation checks disabled (faster execution)
+Use the **VDM: With Checks Disabled** template, which pre-fills the **Settings** sections with all checks turned off.
+
+### Run using a remote controller
+Use the **VDM: Remote Control** template and set the **Remote Control** field to the fully qualified class name of your controller, e.g. `com.example.MyController`.
+
+### Run VDM-RT with real-time logging
+Use the **VDM: RT with Logging** template, which enables the **Enable Logging** toggle.
+
+## Multiple Configurations
+You can have as many configurations as you like, they all appear in the *Run & Debug* dropdown in VS Code. Each function or operation in your specification also gets a **Launch | Debug** code lens that generates a configuration automatically.
+
+## Scoping to a subset of modules
+Launch configurations do not control which files are parsed or type-checked, that is determined at the project level before any launch runs. To restrict which files are included in a project, use:
+- `.vscode/vdmignore` – exclude files or folders matching patterns (like `.gitignore`).
+- `.vscode/ordering` – an explicit whitelist of files to include, in a specific order.
+- `.vscode/externals` – for non-VDM source files that embed VDM (`.docx`, `.tex`, etc.).
+
+See [Including and Excluding Project Files](Including-and-Excluding-Project-Files) for details. Note that these apply to the whole project, not per launch configuration. There is currently no way to load a different subset of modules for each launch entry.
+
+# Configuring Launches Manually
+While the Configure Project panel is the recommended way to manage launch configurations, you can also edit `.vscode/launch.json` if you prefer.
+
+The example in [Starting the Interpreter](Interpretation-and-Debugging#starting-the-interpreter) requires you to type `print` commands for each new execution that you want. This is sometimes useful if you know that you want to make a series of different executions in one session. But it is also very common to repeatedly execute a single function or operation, passing fixed argument values. To manually enable this, you can add a configuration in a file called `launch.json`.
+
+There are code lenses [described below](#Launch-and-Debug-Lenses) that enable you to do this very simply. But the following discussion shows you what the lenses do and how to achieve the same effect manually, to enable the full power of launch configurations.
+
+To manually create a launch configuration, you can choose the "create a launch.json file" option in the `Run and Debug` panel, which will ask which project you want the file to apply to (or whether it applies to the whole workspace - ie. any project). It is usual to have one launch.json file per project, and this is written into the `.vscode` subfolder in the project. You will also be invited to "Select a debugger", with "VDM (SL, PP or RT)" suggested - select this one. This will then create a template `launch.json` file for you.
+
+![Debugging Launch](images/DebuggingLaunchJSON.png)
+
+The default settings are those used to launch the console as before, but it is possible to add a "command" option, which is the same as the `print <expression>` command that you could use in the console. This will then automatically run that command and then quit the session. The name of the launch can also be changed to be sensible. For example:
+
+![Debugging Example](images/DebuggingLaunchExample.png)
+
+This will write the `launch.json` file into the `Example/.vscode` folder, and that in turn will make the option appear in the drop-down menu at the top of the `Run and Debug` panel as well as in the `Launch` section of the Configure Project panel. You will also notice that the default `Run and Debug` panel no longer offers to create a `launch.json` file or run a default console. Rather, it shows the debugger views (Variables, Call Stack and so on).
+
+![Debugging Example Menu](images/DebuggingExampleMenu.png)
+
+In general, multiple launch configurations can be created in `launch.json` and selected from this menu. The `F5` key automatically (re-)runs the last selected launch configuration (or you can use the `Run` menu). So with our "Example(5)" example above, pressing `F5` will produce the following:
+
+![DebuggingF5Execution](images/DebuggingF5Execution.png)
+
+Note that the result of the evaluation is shown immediately ("Example(5) = 123") and the session is automatically disconnected. If there were breakpoints set, `F5` would respect them and stop. Alternatively, you can run with CTRL+F5 (or use the `Run` menu) to ignore breakpoints.
+
+Launch configurations also support **curried functions** and **polymorphic functions**. Launch and Debug lenses appear above both just like normal functions. When activated, you will be prompted to enter each argument group separately for curried functions, and to enter type parameters for polymorphic functions. Both can also be supplied in the `command` field (e.g. `p f(x)(y)` for curried and `p f[nat](x)` for polymorphic).
+
+# Launch and Debug Lenses
+To make execution and debugging easy using the extension we have added code lenses for all public operations and functions.
+These appear above their respective definitions.
+When pressing `Launch` or `Debug` a launch configuration is generated and launched immediately.
+If the operation/function has parameters you will be prompted to input these, the same applies if the class that the operation belongs to has a constructor that takes parameters. 
+
+**Example of a lens-generated launch configuration**
+~~~
+{
+  "name": "Lens config: Debug Test1`Run",
+  "type": "vdm",
+  "request": "launch",
+  "noDebug": false,
+  "defaultName": "Test1",
+  "command": "p new Test1().Run()"
+}
+~~~
+
+Notice that the `name` starts with `Lens config:` if you remove this the launch configuration will not be overwritten the next time you activate a lens.
